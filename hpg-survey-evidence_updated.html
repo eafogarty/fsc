@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HPG Survey Evidence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single-column evidence report. Summary figures first, then one section per survey,
+   each with its method, charts and how results were used; gaps and sources close the page. */
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --fg: #1d2025;
+  --muted: #5b6069;
+  --line: #dfe2e6;
+  --grid: #eceef1;
+  --accent: #2370cd;
+  --accent-soft: #e3eefb;
+  --low: #9dc8f7;
+  --s1: #84b9f3; --s2: #338ced; --s3: #0f4a96;          /* ordinal: not at all → significantly */
+  --s1-ink: #1d2025; --s2-ink: #ffffff; --s3-ink: #ffffff;
+  --display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121315; --surface: #191919; --fg: #e8eaed; --muted: #a3a8b0; --line: #2c2f34; --grid: #24272b;
+  --accent: #519ced; --accent-soft: #1b2a3d; --low: #1757ac;
+  --s1: #1757ac; --s2: #338ced; --s3: #9dc8f7; --s1-ink: #ffffff; --s2-ink: #ffffff; --s3-ink: #121315;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121315; --surface: #191919; --fg: #e8eaed; --muted: #a3a8b0; --line: #2c2f34; --grid: #24272b;
+  --accent: #519ced; --accent-soft: #1b2a3d; --low: #1757ac;
+  --s1: #1757ac; --s2: #338ced; --s3: #9dc8f7; --s1-ink: #ffffff; --s2-ink: #ffffff; --s3-ink: #121315;
+  color-scheme: dark }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 32px 48px; }
+.wrap { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(1.7rem, 1.3rem + 1.5vw, 2.4rem); font-weight: 700; }
+h2 { font-size: 1.35rem; font-weight: 600; }
+h3 { font-size: 1rem; font-weight: 600; }
+p { margin: 0; max-width: 72ch; }
+.eyebrow { font-family: var(--mono); font-size: 0.78rem; color: var(--accent); letter-spacing: 0.04em; text-transform: uppercase; }
+.muted { color: var(--muted); }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+header { display: flex; flex-direction: column; gap: 8px; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
+.tile b { font-family: var(--display); font-size: 1.9rem; font-weight: 700; color: var(--accent); line-height: 1.1; }
+.tile span { font-size: 0.84rem; }
+.tile small { font-size: 0.75rem; color: var(--muted); }
+
+section { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.method { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px 20px; font-size: 0.86rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 10px 0; }
+.method dt { color: var(--muted); font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.method dd { margin: 0; }
+.fig { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.fig .sub { font-size: 0.86rem; color: var(--muted); }
+.src { font-size: 0.78rem; color: var(--muted); }
+
+.outcome { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 16px 32px; align-items: center; }
+@media (max-width: 640px) { .outcome { grid-template-columns: minmax(0, 1fr); } }
+.big { font-family: var(--display); font-size: clamp(3rem, 2rem + 4vw, 4.5rem); font-weight: 700; color: var(--accent); line-height: 1; }
+ul.jobs { margin: 6px 0 0; padding-left: 1.1em; display: flex; flex-direction: column; gap: 4px; }
+
+/* horizontal bar chart */
+.hbar { display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr); gap: 7px 12px; align-items: center; font-size: 0.88rem; }
+@media (max-width: 600px) { .hbar { grid-template-columns: minmax(0, 1fr); gap: 2px 0; } .hbar .lab { margin-top: 6px; } }
+.hbar .track { position: relative; height: 24px; background: repeating-linear-gradient(90deg, var(--grid) 0 1px, transparent 1px calc(100% / 6)); border-radius: 0 4px 4px 0; }
+.hbar.pct .track { background: repeating-linear-gradient(90deg, var(--grid) 0 1px, transparent 1px 25%); }
+.hbar .bar { position: absolute; left: 0; top: 2px; bottom: 2px; background: var(--accent); border-radius: 0 4px 4px 0; display: flex; align-items: center; justify-content: flex-end; padding-right: 8px;
+  color: #fff; font-family: var(--mono); font-size: 0.8rem; font-weight: 500; }
+.hbar .bar.low { background: var(--low); color: var(--fg); }
+.hbar .note { position: absolute; top: 50%; transform: translateY(-50%); font-size: 0.76rem; color: var(--muted); white-space: nowrap; padding-left: 8px; }
+@media (max-width: 600px) { .hbar .note { position: static; transform: none; display: block; white-space: normal; padding: 2px 0 0; } }
+.axis { display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr); gap: 12px; font-family: var(--mono); font-size: 0.72rem; color: var(--muted); }
+.axis .ticks { display: flex; justify-content: space-between; }
+@media (max-width: 600px) { .axis { grid-template-columns: minmax(0, 1fr); } .axis > span:first-child { display: none; } }
+
+/* stacked bars */
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.82rem; }
+.legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; margin-right: 6px; vertical-align: -1px; }
+.stack { display: grid; grid-template-columns: minmax(0, 15em) minmax(0, 1fr) 3.4em; gap: 7px 12px; align-items: center; font-size: 0.88rem; }
+@media (max-width: 600px) { .stack { grid-template-columns: minmax(0, 1fr) 3em; } .stack .lab { grid-column: 1 / -1; margin-top: 6px; } }
+.segs { display: flex; height: 24px; gap: 2px; }
+.segs div { display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 0.76rem; min-width: 0; overflow: hidden; }
+.segs div:first-child { border-radius: 4px 0 0 4px; } .segs div:last-child { border-radius: 0 4px 4px 0; }
+.n { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
+.grp { grid-column: 1 / -1; font-weight: 600; margin-top: 10px; }
+.stack .lab.sublab, .hbar .lab.sublab { color: var(--muted); font-size: 0.84rem; padding-left: 12px; }
+.hbar .bar.cur { background: var(--s1); color: var(--s1-ink); }
+@media (max-width: 600px) { .stack .lab.sublab, .hbar .lab.sublab { grid-column: auto; margin-top: 0; padding-left: 0; } .stack .lab.sublab { grid-column: 1 / -1; } }
+
+.used { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.used div { border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; font-size: 0.9rem; }
+.used b { display: block; font-family: var(--display); font-weight: 600; }
+
+details { font-size: 0.85rem; }
+summary { cursor: pointer; color: var(--accent); }
+summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tblwrap { overflow-x: auto; margin-top: 8px; }
+table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 0.84rem; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.r, th.r { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+thead th { color: var(--muted); font-weight: 600; font-size: 0.78rem; }
+ul.plain { margin: 0; padding-left: 1.1em; display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; max-width: 80ch; }
+footer { font-size: 0.8rem; color: var(--muted); }
+a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="eyebrow">Department of History, Politics, and Geography · Farmingdale State College</span>
+    <h1>HPG Survey Evidence</h1>
+    <p class="muted">Results from the department's graduate, alumni and student surveys, gathered for the 2018–2023 Five-Year Self-Study and shared as evidence for the Middle States self-study. They cover post-graduation outcomes for GIS majors, what alumni and current students took from HPG courses, how well course scheduling and format meet student needs, and interest in a proposed Public Administration and Public Policy degree, along with how the department used the results.</p>
+  </header>
+
+  <div class="tiles" aria-label="Key figures">
+    <div class="tile"><b>100%</b><span>of responding GIS graduates in GIS jobs or GIS graduate study</span><small>4 of 4 · 2023</small></div>
+    <div class="tile"><b>6.0<span style="font-size:1rem">/7</span></b><span>GIS graduates' rating of career preparation</span><small>mean · 2023</small></div>
+    <div class="tile"><b>7.0<span style="font-size:1rem">/7</span></b><span>GIS graduates' rating of instructor feedback and help</span><small>all strongly agreed</small></div>
+    <div class="tile"><b>91%</b><span>of alumni say an HPG course improved how they understand and critique information</span><small>n = 35 · 2024</small></div>
+    <div class="tile"><b>71%</b><span>of alumni say an HPG course helped prepare for or advance their career</span><small>n = 34 · 2024</small></div>
+  </div>
+
+  <section aria-labelledby="gis-h">
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <span class="eyebrow">Survey 1 · Program outcomes</span>
+      <h2 id="gis-h">GIS (BS) Graduate Survey, 2023</h2>
+    </div>
+    <dl class="method">
+      <div><dt>Who</dt><dd>All graduates of the GIS (BS) program</dd></div>
+      <div><dt>When</dt><dd>2023</dd></div>
+      <div><dt>Response</dt><dd>4 of 9 graduates (44%)</dd></div>
+      <div><dt>Scale</dt><dd>1 (worst) to 7 (best)</dd></div>
+    </dl>
+
+    <div class="fig">
+      <h3>Every responding graduate is working or studying in GIS</h3>
+      <div class="outcome">
+        <div><div class="big">4 of 4</div><p class="muted" style="margin-top:6px">employed in GIS or enrolled in GIS-related graduate study. The program had 9 graduates through Spring 2023.</p></div>
+        <div><strong>Positions reported</strong>
+          <ul class="jobs">
+            <li>GIS Technician, Nassau County</li>
+            <li>GIS Analyst, Ancestry.com</li>
+            <li>GIS Associate, EN Engineering</li>
+            <li>GIS Intern, Town of Huntington, while in graduate study in urban planning at Hunter College</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="fig">
+      <h3>Graduates rate instruction highest and cohort connection lowest</h3>
+      <p class="sub">Mean rating, 4 respondents. Bars start at 1, the lowest possible rating.</p>
+      <div class="hbar" id="gisbars"></div>
+      <div class="axis"><span></span><span class="ticks"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></span></div>
+      <details><summary>Show as a table</summary><div class="tblwrap"><table id="gistbl"></table></div></details>
+    </div>
+
+    <div class="fig">
+      <h3>How the results were used</h3>
+      <div class="used">
+        <div><b>Open-source software</b>Graduates lose access to ArcGIS after graduation, so the program added QGIS and R to several courses.</div>
+        <div><b>Peer community</b>Cohort connection scored lowest (4.5), so the program began virtual student meet-ups in Spring 2024.</div>
+      </div>
+    </div>
+    <p class="src">Source: HPG Five-Year Self-Study Report, 2018–2023, section E.2 and Appendix D.</p>
+  </section>
+
+  <section aria-labelledby="alum-h">
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <span class="eyebrow">Survey 2 · Course effectiveness</span>
+      <h2 id="alum-h">HPG Course Survey, January 2024: alumni and current students</h2>
+    </div>
+    <dl class="method">
+      <div><dt>Who</dt><dd>Farmingdale alumni (2018–2023) and current students, all majors</dd></div>
+      <div><dt>About</dt><dd>The HPG course(s) they took</dd></div>
+      <div><dt>Response</dt><dd>Alumni 33–40, current students 97–110 per question</dd></div>
+      <div><dt>Tool</dt><dd>Qualtrics, same questions for both groups</dd></div>
+    </dl>
+    <p>Nearly every Farmingdale student takes at least one History, Politics or Geography course, so this survey shows what students across the college take away from the department's teaching. The same questions went to alumni and to current students, so the two groups can be compared. It does not measure outcomes for HPG majors.</p>
+
+    <div class="fig">
+      <h3>Both groups say HPG courses built lasting skills</h3>
+      <p class="sub">Share answering each statement about the HPG course they took. Current students report somewhat stronger effects than alumni looking back.</p>
+      <div class="legend"><span><i style="background:var(--s1)"></i>Not at all</span><span><i style="background:var(--s2)"></i>Somewhat</span><span><i style="background:var(--s3)"></i>Significantly</span></div>
+      <div class="stack" id="skills"></div>
+      <details><summary>Show as a table</summary><div class="tblwrap"><table id="skilltbl"></table></div></details>
+    </div>
+
+    <div class="fig">
+      <h3>The course experience rates well with both groups</h3>
+      <p class="sub">Share agreeing with each statement.</p>
+      <div class="legend"><span><i style="background:var(--accent)"></i>Alumni</span><span><i style="background:var(--s1)"></i>Current students</span></div>
+      <div class="hbar pct" id="expbars"></div>
+      <div class="axis"><span></span><span class="ticks"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></span></div>
+      <details><summary>Show as a table</summary><div class="tblwrap"><table id="exptbl"></table></div></details>
+      <p class="src">Interest in the subject, alumni: 35.3% plan to study the topics more on their own, 26.5% took or might take another course, and 8.8% changed career direction into the field. Current students: 29.6%, 29.6% and 8.2%.</p>
+    </div>
+    <p class="src">Source: HPG Five-Year Self-Study Report, 2018–2023, sections A.2 and C.1–C.2; Appendix B ("HPG Self Study 2018-2023 – Current" and "HPG Self Study 2018-2023 Alum," Qualtrics reports dated January 26, 2024).</p>
+  </section>
+
+  <section aria-labelledby="mod-h">
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <span class="eyebrow">Survey 3 · Scheduling and course format</span>
+      <h2 id="mod-h">HPG Student Course-Format Survey, Fall 2021</h2>
+    </div>
+    <dl class="method">
+      <div><dt>Who</dt><dd>Students enrolled in HIS, POL, GEO and GIS courses</dd></div>
+      <div><dt>When</dt><dd>Fall 2021</dd></div>
+      <div><dt>Response</dt><dd>361 students from more than 20 majors, including 19 GIS majors</dd></div>
+      <div><dt>Tool</dt><dd>Qualtrics</dd></div>
+    </dl>
+    <p>The department designed this survey to check whether the number, variety and format (in person, hybrid or online) of its courses met student needs.</p>
+    <div class="fig">
+      <h3>What students said</h3>
+      <ul class="plain">
+        <li>More than half ranked in-person classes as their first choice, and almost a third ranked asynchronous online classes last. Registration data point the other way: online sections fill faster than in-person ones, so the department is studying the difference further.</li>
+        <li>About half said instructor engagement and their own learning were about the same online as in person.</li>
+        <li>Nearly a third (121 students) said they feel much less engaged with classmates in online courses. The department identified peer-to-peer engagement as the area to improve.</li>
+        <li>GIS majors, in a fully online program, were the exception: most ranked online classes first, and fewer than 10% said they had less interaction with instructors online.</li>
+      </ul>
+    </div>
+    <p class="src">Source: HPG Five-Year Self-Study Report, 2018–2023, sections C.1, E.2.a and F.2; Appendix C.</p>
+  </section>
+
+  <section aria-labelledby="pa-h">
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <span class="eyebrow">Survey 4 · Demand for a new program</span>
+      <h2 id="pa-h">Interest in a proposed BS in Public Administration and Public Policy</h2>
+    </div>
+    <dl class="method">
+      <div><dt>Who</dt><dd>Alumni (2018–2023) and students in four Fall 2023 First Year Experience sections</dd></div>
+      <div><dt>When</dt><dd>January 2024</dd></div>
+      <div><dt>Response</dt><dd>33 alumni; 50 first-year students</dd></div>
+      <div><dt>Tool</dt><dd>Qualtrics</dd></div>
+    </dl>
+    <p>The department drafted the program announcement for a Public Administration and Public Policy major and submitted it to the Provost's Office in early 2020. To gauge demand, the 2024 surveys asked alumni whether they would have considered the major and asked first-year students whether they would be interested in it. First-year students were also asked about a proposed Digital Humanities degree.</p>
+
+    <div class="fig">
+      <h3>About one in five would definitely be interested, and a third more want to learn more</h3>
+      <p class="sub">Share of respondents. Combined across both groups: 18% definitely interested, 34% maybe (n = 83).</p>
+      <div class="legend"><span><i style="background:var(--s1)"></i>Would not be interested</span><span><i style="background:var(--s2)"></i>Maybe, need to learn more</span><span><i style="background:var(--s3)"></i>Definitely interested</span></div>
+      <div class="stack" id="pa"></div>
+      <details><summary>Show as a table</summary><div class="tblwrap"><table id="patbl"></table></div></details>
+    </div>
+
+    <div class="fig">
+      <h3>Program development so far</h3>
+      <ul class="plain">
+        <li><strong>Early 2020:</strong> the department submitted the program announcement, the first stage of the proposal, to the Provost's Office.</li>
+        <li><strong>Existing coursework:</strong> POL 264 Public Administration was offered but did not fill the first time, and it has not been offered again until there is demonstrated demand.</li>
+        <li><strong>Course planning:</strong> the Professional Communications department asked HPG not to develop a proposed Political Communication course, planned as a requirement for the major, because it overlapped their discipline.</li>
+        <li><strong>Staffing:</strong> the department was searching for a second tenure-track political scientist in 2023–24. The self-study says the new programs will require more full-time faculty.</li>
+        <li><strong>Recruiting plan:</strong> drawing on the GIS launch, the self-study expects Public Administration to be easier to fill because it is a better-known field, but it notes the program will still need active recruiting. The department also expects some current Science, Technology, and Society majors to enroll.</li>
+      </ul>
+      <p class="src">These documents cover the program through early 2024. Its current approval status isn't included here.</p>
+    </div>
+    <p class="src">Source: HPG Five-Year Self-Study Report, 2018–2023, sections C.3, D.1.b, F.2–F.3 and VII; Appendix B ("HPG Self Study 2018-2023 Alum," Q16); Appendix E (April 2020 response); Appendix F ("Public Administration Interest Survey," January 2024).</p>
+  </section>
+
+  <section aria-labelledby="use-h">
+    <h2 id="use-h">How the department used the results</h2>
+    <div class="tblwrap"><table>
+      <thead><tr><th>What the surveys showed</th><th>What the department did</th><th>Survey</th></tr></thead>
+      <tbody>
+        <tr><td>GIS graduates lose access to ArcGIS after graduating and want to keep practicing</td><td>Added open-source QGIS and R to several GIS courses</td><td>1</td></tr>
+        <tr><td>GIS graduates rated cohort connection lowest (4.5 of 7); a third of HPG students felt much less engaged with classmates online</td><td>Began virtual GIS student meet-ups in Spring 2024; named peer engagement beyond discussion boards as the area to improve</td><td>1, 3</td></tr>
+        <tr><td>Students prefer in-person classes, yet online sections fill first</td><td>Kept close to half of HPG sections hybrid or online and flagged the difference for further study</td><td>3</td></tr>
+        <tr><td>Students noted gaps in the department's course coverage</td><td>Developed new courses such as African History</td><td>Annual assessment</td></tr>
+        <tr><td>About half of alumni and first-year students were interested or possibly interested in a Public Administration degree</td><td>Used as evidence of demand in planning the Public Administration and Public Policy program</td><td>4</td></tr>
+        <tr><td>Previous external reviewers (2019) found the student survey response rate low</td><td>Surveyed more students, for more purposes, than in any earlier review period</td><td>All</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Source: HPG Five-Year Self-Study Report, 2018–2023, sections B.3.d, C.1, E.2.d, F.1–F.2 and VII; Appendix E.</p>
+  </section>
+
+  <section aria-labelledby="ms-h">
+    <h2 id="ms-h">Where this evidence fits in the Middle States standards</h2>
+    <p class="muted">Suggested mapping for the self-study working groups.</p>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Standard</th><th>Evidence on this page</th></tr></thead>
+      <tbody>
+        <tr><td>I. Mission and Goals</td><td>Department Goal 5 is to graduate workforce-ready GIS students; 4 of 4 responding graduates work or study in GIS</td></tr>
+        <tr><td>III. Design and Delivery of the Student Learning Experience</td><td>Alumni and student ratings of critical thinking, information use, research and writing; GIS ratings of instruction and clarity</td></tr>
+        <tr><td>IV. Support of the Student Experience</td><td>Schedule fit, course format, ease of registration, and the 2021 course-format survey</td></tr>
+        <tr><td>V. Educational Effectiveness Assessment</td><td>Graduate outcomes, regular surveys of students and alumni, and documented changes made from the results</td></tr>
+        <tr><td>VI. Planning, Resources, and Institutional Improvement</td><td>Interest surveys used to plan the Public Administration and Public Policy program</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="gap-h">
+    <h2 id="gap-h">Limits of this evidence</h2>
+    <ul class="plain">
+      <li>The GIS survey has four respondents, so each one is 25% of the result.</li>
+      <li>GIS graduates since Spring 2023 have not yet been surveyed.</li>
+      <li>The course survey covers HPG courses taken by students in every major. It shows course effectiveness, not career placement of HPG majors.</li>
+      <li>The 2021 course-format results are reported here as the self-study summarizes them; the item-level counts are not in the report.</li>
+      <li>The surveys were each run once, for the 2018–2023 self-study, so they show a single point in time rather than a trend.</li>
+      <li>Program-interest answers measure stated interest, not likely enrollment, and the first-year sample comes from four sections of one course.</li>
+    </ul>
+  </section>
+
+  <footer>Prepared by Emily A. Fogarty from the HPG Five-Year Self-Study Report, 2018–2023. Percentages are of respondents to each question.</footer>
+</div>
+
+<script>
+(function () {
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  // GIS graduate survey, Appendix D (means of 4 responses)
+  const GIS = [
+    ["Instructors gave sufficient communication, feedback and help", 7.0],
+    ["Class format and expectations were clear", 7.0],
+    ["Coursework balanced challenge and reward", 6.75],
+    ["Easy to register for needed classes", 6.5],
+    ["Enough variety in course offerings", 6.25],
+    ["Classes prepared me for my career", 6.0],
+    ["Online format worked well for me", 5.75],
+    ["Able to bond with cohort and classmates", 4.5]
+  ];
+  document.getElementById("gisbars").innerHTML = GIS.map(([l, v]) => {
+    const w = (v - 1) / 6 * 100, low = v < 5;
+    return `<span class="lab">${esc(l)}</span><div class="track" title="${esc(l)}: ${v} of 7">
+      <div class="bar${low ? " low" : ""}" style="width:${w}%">${v.toFixed(v % 1 ? 2 : 1).replace(/0$/, "").replace(/\.$/, ".0")}</div>
+      ${low ? `<span class="note" style="left:${w}%">Lowest item; led to virtual meet-ups</span>` : ""}</div>`;
+  }).join("");
+  document.getElementById("gistbl").innerHTML = `<thead><tr><th>Statement</th><th class="r">Mean (1–7)</th></tr></thead><tbody>${GIS.map(([l, v]) => `<tr><td>${esc(l)}</td><td class="r">${v}</td></tr>`).join("")}</tbody>`;
+
+  // Course survey, Appendix B: [statement, [n, not, somewhat, significantly] alumni, [...] current students]
+  const SK = [
+    ["Improved my ability to understand and critique information", [35, 8.57, 42.86, 48.57], [98, 6.12, 26.53, 67.35]],
+    ["Improved my understanding of the world", [35, 8.57, 45.71, 45.71], [98, 5.10, 24.49, 70.41]],
+    ["Required finding and using relevant information resources", [34, 8.82, 44.12, 47.06], [97, 2.06, 29.90, 68.04]],
+    ["Improved my written communication", [35, 14.29, 34.29, 51.43], [98, 9.18, 32.65, 58.16]],
+    ["Required research (observation, hypothesis, analysis)", [35, 11.43, 54.29, 34.29], [98, 10.20, 23.47, 66.33]],
+    ["Helped me prepare for or advance my career", [34, 29.41, 44.12, 26.47], [98, 22.45, 45.92, 31.63]]
+  ];
+  const NAMES = ["Not at all", "Somewhat", "Significantly"];
+
+  // Program-interest surveys: [group, n, would not, maybe, definitely]
+  const PA = [
+    ["Alumni, 2018–2023: would have considered a Public Administration major", 33, 45.45, 30.30, 24.24],
+    ["First-year students: interested in Public Administration", 50, 50.00, 36.00, 14.00],
+    ["Both groups combined: Public Administration", 83, 48.19, 33.73, 18.07],
+    ["First-year students: interested in Digital Humanities (comparison)", 50, 48.00, 40.00, 12.00]
+  ];
+  const PANAMES = ["Would not be interested", "Maybe", "Definitely interested"];
+  document.getElementById("pa").innerHTML = PA.map(([l, n, ...v]) => `<span class="lab">${esc(l)}</span>
+    <div class="segs">${v.map((p, i) => `<div style="flex:${p};background:var(--s${i + 1});color:var(--s${i + 1}-ink)" title="${esc(l)}: ${PANAMES[i]} ${p.toFixed(1)}%">${p >= 10 ? Math.round(p) + "%" : ""}</div>`).join("")}</div>
+    <span class="n">n=${n}</span>`).join("");
+  document.getElementById("patbl").innerHTML = `<thead><tr><th>Group and question</th><th class="r">n</th><th class="r">Would not</th><th class="r">Maybe</th><th class="r">Definitely</th></tr></thead><tbody>${PA.map(([l, n, ...v]) => `<tr><td>${esc(l)}</td><td class="r">${n}</td>${v.map(p => `<td class="r">${p.toFixed(1)}%</td>`).join("")}</tr>`).join("")}</tbody>`;
+  const segRow = (lab, l, [n, ...v]) => `<span class="lab sublab">${lab}</span>
+    <div class="segs">${v.map((p, i) => `<div style="flex:${p};background:var(--s${i + 1});color:var(--s${i + 1}-ink)" title="${esc(l)} (${lab}): ${NAMES[i]} ${p.toFixed(1)}%">${p >= 10 ? Math.round(p) + "%" : ""}</div>`).join("")}</div>
+    <span class="n">n=${n}</span>`;
+  document.getElementById("skills").innerHTML = SK.map(([l, al, cu]) => `<span class="grp">${esc(l)}</span>${segRow("Alumni", l, al)}${segRow("Current students", l, cu)}`).join("");
+  document.getElementById("skilltbl").innerHTML = `<thead><tr><th>Statement</th><th>Group</th><th class="r">n</th><th class="r">Not at all</th><th class="r">Somewhat</th><th class="r">Significantly</th></tr></thead><tbody>${SK.map(([l, al, cu]) => [["Alumni", al], ["Current students", cu]].map(([g, [n, ...v]]) => `<tr><td>${esc(l)}</td><td>${g}</td><td class="r">${n}</td>${v.map(p => `<td class="r">${p.toFixed(1)}%</td>`).join("")}</tr>`).join("")).join("")}</tbody>`;
+
+  // [statement, alumni %, alumni n, current %, current n]
+  const EXP = [
+    ["Teaching techniques were excellent or acceptable", 87.5, 40, 87.3, 110],
+    ["Course fit my schedule perfectly", 85.0, 40, 82.7, 110],
+    ["Course format (in person, online or hybrid) was exactly what I needed", 82.5, 40, 80.6, 108],
+    ["Course fully covered fundamentally important concepts", 68.6, 35, 77.6, 98],
+    ["Attention to social justice issues was about right", 66.7, 33, 85.7, 98],
+    ["Remember it as a good class or a favorite experience at Farmingdale", 78.8, 33, 88.8, 98],
+    ["Went on to more study of the subject, or changed career direction", 70.6, 34, 67.3, 98]
+  ];
+  const pct = v => (v % 1 ? v.toFixed(1) : v.toFixed(0)) + "%";
+  document.getElementById("expbars").innerHTML = EXP.map(([l, a, an, c, cn]) => `<span class="grp">${esc(l)}</span>
+    <span class="lab sublab">Alumni <span class="n">n=${an}</span></span><div class="track" title="${esc(l)}, alumni: ${a}%"><div class="bar" style="width:${a}%">${pct(a)}</div></div>
+    <span class="lab sublab">Current students <span class="n">n=${cn}</span></span><div class="track" title="${esc(l)}, current students: ${c}%"><div class="bar cur" style="width:${c}%">${pct(c)}</div></div>`).join("");
+  document.getElementById("exptbl").innerHTML = `<thead><tr><th>Statement</th><th class="r">Alumni</th><th class="r">n</th><th class="r">Current</th><th class="r">n</th></tr></thead><tbody>${EXP.map(([l, a, an, c, cn]) => `<tr><td>${esc(l)}</td><td class="r">${a}%</td><td class="r">${an}</td><td class="r">${c}%</td><td class="r">${cn}</td></tr>`).join("")}</tbody>`;
+})();
+</script>
+</body>
+</html>
