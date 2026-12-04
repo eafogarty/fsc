@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UHS Dashboard Home</title>
+<style>
+:root{--bg:#f6f7f8;--card:#ffffff;--border:#dfe3e6;--fg:#1d2125;--muted:#5f6b75;--accent:#006747;color-scheme:light}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#111213;--card:#191919;--border:#2e3236;--fg:#efefef;--muted:#9c9c9c;--accent:#3fbf8f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111213;--card:#191919;--border:#2e3236;--fg:#efefef;--muted:#9c9c9c;--accent:#3fbf8f;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;padding:40px 16px}
+main{max-width:760px;margin:0 auto}
+h1{font-size:26px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+a.card{display:block;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;color:var(--fg);text-decoration:none}
+a.card:hover{border-color:var(--accent)}
+a.card h2{font-size:17px;margin:0 0 6px;color:var(--accent)}
+a.card p{margin:0;color:var(--muted);font-size:14px}
+section{margin-top:28px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+section h2{font-size:16px;margin:0 0 8px}
+section p,section li{color:var(--muted);font-size:14px}
+ul{margin:6px 0 0;padding-left:20px}
+footer{margin-top:24px;color:var(--muted);font-size:12.5px}
+</style>
+</head>
+<body>
+<main>
+<h1>University in the High School (UHS) Dashboards</h1>
+<p class="sub">Farmingdale State College · draft for review</p>
+
+<div class="cards">
+  <a class="card" href="UHS_Long_Island_Dashboard.html">
+    <h2>Long Island dashboard →</h2>
+    <p>Public high schools in Nassau and Suffolk, UHS partner schools and their courses, distance from FSC, and Census context by school district.</p>
+  </a>
+  <a class="card" href="UHS_Statewide_Dashboard.html">
+    <h2>Statewide dashboard →</h2>
+    <p>The same view for every public high school in New York State, including partners in New York City and the Hudson Valley.</p>
+  </a>
+</div>
+
+<section>
+  <h2>Instructor observations and professional development</h2>
+  <p>Both dashboards include a section that tracks, for each UHS course, instructor credentials, orientation, classroom observations by FSC faculty liaisons, and professional development. It fills in from the UHS Program Tracker workbook:</p>
+  <ul>
+    <li><b>Instructors</b> tab: who teaches which course, at which school, each year</li>
+    <li><b>Observations</b> tab: each visit or review by an FSC faculty liaison</li>
+    <li><b>PD_Log</b> tab: each professional development activity, with hours</li>
+  </ul>
+  <p>No instructor data is entered yet, so that section currently shows these setup steps.</p>
+</section>
+
+<footer>Data: NCES Common Core of Data 2024-25 (as reported by NYSED), U.S. Census Bureau boundary files, SAIPE 2024 and ACS 5-year estimates, and FSC's UHS web pages. Prepared by Emily A. Fogarty, Department of History, Politics and Geography.</footer>
+</main>
+</body>
+</html>
