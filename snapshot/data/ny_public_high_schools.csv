@@ -1,0 +1,1183 @@
+ncessch,school,district,city,county,region,lat,lon,grade12,miles_to_fsc,charter,district_median_income,district_pct_bach_plus,ccd_year
+360000104498,James A Green Junior-Senior High School,Dolgeville Central School District,Dolgeville,,Rest of NYS,43.104,-74.779,70,176.5,0,75431.0,17.7,2024
+360000204500,Sauquoit Valley High School,Sauquoit Valley Central School District,Sauquoit,,Rest of NYS,42.9879,-75.2545,70,180.7,0,92285.0,32.9,2024
+360000304543,Edwards-Knox Junior-Senior High School,Edwards-Knox Central School District,Hermon,,Rest of NYS,44.36395,-75.20114,36,265.2,0,65873.0,16.5,2024
+360000404545,Mohonasen Senior High School,Rotterdam-Mohonasen Central School District,Schenectady,,Rest of NYS,42.76888,-73.95695,221,141.7,0,85901.0,31.5,2024
+360000500282,Broadalbin-Perth Junior-Senior High School,Broadalbin-Perth Central School District,Broadalbin,,Rest of NYS,43.0546,-74.1888,144,163.6,0,78269.0,25.8,2024
+360000701357,Jasper-Troupsburg Junior-Senior High School,Jasper-Troupsburg Central School District,Greenwood,,Rest of NYS,42.1331,-77.65076,25,239.0,0,63400.0,19.6,2024
+360000800193,Bellport Senior High School,South Country Central School District,Brookhaven,Suffolk,Long Island,40.7745,-72.9229,359,26.6,0,109879.0,35.5,2024
+360000904669,Saranac High School,Saranac Central School District,Saranac,,Rest of NYS,44.666,-73.73,108,270.6,0,86737.0,26.2,2024
+360001000566,Cobleskill-Richmondville High School,Cobleskill-Richmondville Central School District,Richmondville,,Rest of NYS,42.6526,-74.5281,100,142.8,0,64884.0,27.4,2024
+360001101020,Wayland-Cohocton High School,Wayland-Cohocton Central School District,Wayland,,Rest of NYS,42.5634,-77.60045,82,249.4,0,71295.0,18.7,2024
+360001201092,Bolivar-Richburg Junior-Senior High School,Bolivar-Richburg Central School District,Bolivar,,Rest of NYS,42.0661,-78.16018,50,262.0,0,53832.0,16.6,2024
+360001301199,Oneida Senior High School,Oneida City School District,Oneida,,Rest of NYS,43.0809,-75.6539,130,197.4,0,66055.0,26.4,2024
+360001401425,Waterloo High School,Waterloo Central School District,Waterloo,,Rest of NYS,42.9135,-76.87,106,231.9,0,59761.0,21.1,2024
+360001500053,Allegany-Limestone Middle-High School,Allegany-Limestone Central School District,Allegany,,Rest of NYS,42.13204,-78.50416,86,280.2,0,66028.0,30.6,2024
+360001600111,Averill Park High School,Averill Park Central School District,Averill Park,,Rest of NYS,42.64467,-73.57264,238,130.7,0,122132.0,41.7,2024
+360001801936,Chautauqua Lake Secondary School,Chautauqua Lake Central School District,Mayville,,Rest of NYS,42.2581,-79.5147,49,332.3,0,68456.0,39.3,2024
+360001901976,Unadilla Valley Secondary School,Unadilla Valley Central School District,New Berlin,,Rest of NYS,42.58123,-75.33446,45,160.1,0,62440.0,17.8,2024
+360002000326,Campbell-Savona Junior/Senior High School,Campbell-Savona Central School District,Campbell,,Rest of NYS,42.2361,-77.2002,65,220.8,0,65045.0,15.1,2024
+360002101704,Mattituck Junior-Senior High School,Mattituck-Cutchogue Union Free School District,Mattituck,Suffolk,Long Island,40.99554,-72.5276,92,50.0,0,131648.0,48.7,2024
+360002301358,Sullivan West High School At Lake Huntington,Sullivan West Central School District,Lake Huntington,,Rest of NYS,41.6911,-74.9903,78,103.9,0,79533.0,42.5,2024
+360002404324,Cattaraugus-Little Valley High School,Cattaraugus-Little Valley Central School District,Cattaraugus,,Rest of NYS,42.33387,-78.85969,54,301.9,0,62734.0,16.9,2024
+360004204466,Bronx Preparatory Charter School,Bronx Preparatory Charter School,Bronx,Bronx,NYC,40.839,-73.9001,91,25.4,1,80483.0,41.6,2024
+360005304411,John V Lindsay Wildcat Academy Charter School,John V Lindsay Wildcat Academy Charter School,New York,New York (Manhattan),NYC,40.70537,-74.01599,86,31.0,1,80483.0,41.6,2024
+360007600624,Lower East Side Preparatory High School,New York City Geographic District # 1,New York,New York (Manhattan),NYC,40.7201,-73.986,153,29.4,0,80483.0,41.6,2024
+360007600695,East Side Community School,New York City Geographic District # 1,New York,New York (Manhattan),NYC,40.7292,-73.9824,92,29.1,0,80483.0,41.6,2024
+360007603352,Cascades High School,New York City Geographic District # 1,New York,New York (Manhattan),NYC,40.7224,-73.9906,23,29.6,0,80483.0,41.6,2024
+360007603680,University Neighborhood High School,New York City Geographic District # 1,New York,New York (Manhattan),NYC,40.7123,-73.9841,110,29.3,0,80483.0,41.6,2024
+360007605614,Orchard Collegiate Academy,New York City Geographic District # 1,New York,New York (Manhattan),NYC,40.7133,-73.9861,56,29.4,0,80483.0,41.6,2024
+360007605621,Bard High School Early College,New York City Geographic District # 1,New York,New York (Manhattan),NYC,40.7183,-73.9761,123,28.9,0,80483.0,41.6,2024
+360007606296,Forsythe Satellite Academy,New York City Geographic District # 1,New York,New York (Manhattan),NYC,40.7224,-73.9906,33,29.6,0,80483.0,41.6,2024
+360007700116,High School For Environmental Studies,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.76791,-73.98838,243,29.4,0,80483.0,41.6,2024
+360007700582,Landmark High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.74334,-74.00259,70,30.1,0,80483.0,41.6,2024
+360007700584,Manhattan Village Academy,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.742,-73.9923,116,29.6,0,80483.0,41.6,2024
+360007700585,Vanguard High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7655,-73.9597,96,27.9,0,80483.0,41.6,2024
+360007700586,Manhattan International High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7655,-73.9597,88,27.9,0,80483.0,41.6,2024
+360007700595,Unity Center For Urban Technologies,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.74646,-73.9811,62,29.0,0,80483.0,41.6,2024
+360007700637,Liberty High School Academy For Newcomers,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7418,-74.0002,109,30.0,0,80483.0,41.6,2024
+360007700649,High School 560 City-As-School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7291,-74.0062,361,30.4,0,80483.0,41.6,2024
+360007700668,Satellite Academy High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7475,-73.9906,52,29.5,0,80483.0,41.6,2024
+360007700691,High School For Health Professions & Human Services,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7326,-73.9826,343,29.1,0,80483.0,41.6,2024
+360007700692,Leadership & Public Service High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.70908,-74.01246,78,30.8,0,80483.0,41.6,2024
+360007700700,High School Of Economics & Finance,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7093,-74.0124,181,30.8,0,80483.0,41.6,2024
+360007701297,Talent Unlimited High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7655,-73.9598,94,27.9,0,80483.0,41.6,2024
+360007701299,Jacqueline Kennedy-Onassis High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7577,-73.9833,67,29.1,0,80483.0,41.6,2024
+360007701713,Repertory Company High School For Theatre Arts,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7561,-73.9844,56,29.2,0,80483.0,41.6,2024
+360007701720,Institute For Collaborative Education,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7326,-73.9826,69,29.1,0,80483.0,41.6,2024
+360007701723,Professional Performing Arts High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7614,-73.9886,114,29.4,0,80483.0,41.6,2024
+360007701911,Art And Design High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7591,-73.96591,345,28.2,0,80483.0,41.6,2024
+360007701934,Chelsea Career And Technical Education High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7246,-74.00501,82,30.3,0,80483.0,41.6,2024
+360007701949,High School Of Fashion Industries (The),New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7456,-73.9965,331,29.8,0,80483.0,41.6,2024
+360007702034,Murry Bergtraum High School For Business Careers,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7112,-74.0015,31,30.2,0,80483.0,41.6,2024
+360007702856,Baruch College Campus High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.74192,-73.98592,123,29.3,0,80483.0,41.6,2024
+360007702857,Nyc Lab High School For Collaborative Studies,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7425,-74.0025,109,30.1,0,80483.0,41.6,2024
+360007702862,School Of The Future High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7391,-73.9854,105,29.3,0,80483.0,41.6,2024
+360007702871,Nyc Museum School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7425,-74.0025,130,30.1,0,80483.0,41.6,2024
+360007702877,Stuyvesant High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7178,-74.0138,805,30.8,0,80483.0,41.6,2024
+360007702914,Humanities Preparatory Academy,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.74334,-74.00259,79,30.1,0,80483.0,41.6,2024
+360007703646,Urban Academy Laboratory High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7655,-73.9597,36,27.9,0,80483.0,41.6,2024
+360007703705,High School For Climate Justice (The),New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7833,-73.9459,76,27.2,0,80483.0,41.6,2024
+360007704410,Clinton School (The),New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.73615,-73.99232,122,29.6,0,80483.0,41.6,2024
+360007704454,American Sign Language & English Secondary School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7383,-73.9814,46,29.0,0,80483.0,41.6,2024
+360007704729,Richard R Green High School Of Teaching,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.70543,-74.01294,96,30.9,0,80483.0,41.6,2024
+360007704778,Manhattan Comprehensive Night And Day High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7327,-73.9843,48,29.2,0,80483.0,41.6,2024
+360007705084,Eleanor Roosevelt High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7703,-73.9533,138,27.6,0,80483.0,41.6,2024
+360007705085,Millennium High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7047,-74.0113,143,30.8,0,80483.0,41.6,2024
+360007705499,New Design High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7174,-73.9894,104,29.6,0,80483.0,41.6,2024
+360007705500,Manhattan Bridges High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7655,-73.9929,93,29.6,0,80483.0,41.6,2024
+360007705522,Harvey Milk High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7298,-73.9924,19,29.7,0,80483.0,41.6,2024
+360007705532,High School For Dual Language And Asian Studies,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7174,-73.9894,84,29.6,0,80483.0,41.6,2024
+360007705560,Urban Assembly New York Harbor School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.69084,-74.02047,121,31.4,0,80483.0,41.6,2024
+360007705566,Independence High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.768,-73.9889,54,29.4,0,80483.0,41.6,2024
+360007705622,Food And Finance High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7656,-73.9929,100,29.6,0,80483.0,41.6,2024
+360007705623,Essex Street Academy,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7174,-73.9894,79,29.6,0,80483.0,41.6,2024
+360007705624,High School Of Hospitality Management,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7656,-73.9929,37,29.6,0,80483.0,41.6,2024
+360007705625,Pace High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7164,-73.9934,117,29.8,0,80483.0,41.6,2024
+360007705626,Urban Assembly School Of Design And Construction,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7655,-73.9929,60,29.6,0,80483.0,41.6,2024
+360007705764,Urban Assembly School Of Business For Young Women,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.70543,-74.01294,26,30.9,0,80483.0,41.6,2024
+360007705769,Facing History School (The),New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7656,-73.9929,65,29.6,0,80483.0,41.6,2024
+360007705770,Urban Assembly Academy Of Government And Law,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7174,-73.9894,60,29.6,0,80483.0,41.6,2024
+360007705771,Lower Manhattan Arts Academy,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7174,-73.9894,73,29.6,0,80483.0,41.6,2024
+360007705772,James Baldwin School-A School For Expeditionary Lrning,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.74334,-74.00259,47,30.1,0,80483.0,41.6,2024
+360007706065,Nyc Ischool,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7246,-74.00501,100,30.3,0,80483.0,41.6,2024
+360007706077,Gramercy Arts High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7355,-73.98744,111,29.4,0,80483.0,41.6,2024
+360007706105,High School For Language And Diplomacy (The),New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7355,-73.98744,25,29.4,0,80483.0,41.6,2024
+360007706108,Manhattan Business Academy,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.74334,-74.00259,99,30.1,0,80483.0,41.6,2024
+360007706125,Quest To Learn,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.74334,-74.00259,59,30.1,0,80483.0,41.6,2024
+360007706126,Business Of Sports School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7638,-73.99063,80,29.5,0,80483.0,41.6,2024
+360007706169,Emma Lazarus High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7165,-73.9937,1,29.8,0,80483.0,41.6,2024
+360007706178,Manhattan Academy For Arts And Languages,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7465,-73.9811,49,29.0,0,80483.0,41.6,2024
+360007706191,International High School At Union Square,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7355,-73.98744,93,29.4,0,80483.0,41.6,2024
+360007706193,Hudson High School Of Learning Technologies,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.74334,-74.00259,63,30.1,0,80483.0,41.6,2024
+360007706207,Murray Hill Academy,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7465,-73.9811,48,29.0,0,80483.0,41.6,2024
+360007706251,Urban Assembly Gateway School For Technology,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7638,-73.99063,94,29.5,0,80483.0,41.6,2024
+360007706309,Union Square Academy For Health Sciences,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7355,-73.98744,86,29.4,0,80483.0,41.6,2024
+360007706361,Harvest Collegiate High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7359,-73.9959,91,29.8,0,80483.0,41.6,2024
+360007706363,Academy For Software Engineering,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7355,-73.98744,93,29.4,0,80483.0,41.6,2024
+360007706372,Urban Assembly-Early Coll Hs Emer Md,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7113,-74.0017,64,30.2,0,80483.0,41.6,2024
+360007706373,Stephen T Mather Building Arts And Craftmanship High School,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7638,-73.99063,80,29.5,0,80483.0,41.6,2024
+360007706463,Urban Assembly Maker Academy,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7113,-74.0017,127,30.2,0,80483.0,41.6,2024
+360007706466,Manhattan Early College School For Advertising,New York City Geographic District # 2,New York,New York (Manhattan),NYC,40.7113,-74.0017,108,30.2,0,80483.0,41.6,2024
+360007800592,Beacon High School,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.76133,-73.99599,352,29.8,0,80483.0,41.6,2024
+360007800687,Wadleigh Perf And Visual Arts,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.80263,-73.95413,69,27.8,0,80483.0,41.6,2024
+360007802919,Young Women'S Leadership School,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.79713,-73.96679,63,28.4,0,80483.0,41.6,2024
+360007804458,Fiorello H Laguardia High School,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.7742,-73.9859,457,29.3,0,80483.0,41.6,2024
+360007805113,High School For Law Advocacy And Community Justice,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.7749,-73.9856,98,29.3,0,80483.0,41.6,2024
+360007805114,High School Of Arts And Technology,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.7749,-73.9856,84,29.3,0,80483.0,41.6,2024
+360007805505,Manhattan/Hunter Science High School,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.7749,-73.9856,108,29.3,0,80483.0,41.6,2024
+360007805627,Frederick Douglass Academy Ii Secondary School,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.80263,-73.95413,41,27.8,0,80483.0,41.6,2024
+360007805630,Urban Assembly School For Media Studies,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.7749,-73.9856,68,29.3,0,80483.0,41.6,2024
+360007806145,Innovation Diploma Plus,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.7858,-73.9742,34,28.7,0,80483.0,41.6,2024
+360007806146,Global Learning Collaborative (The),New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.7858,-73.9742,101,28.7,0,80483.0,41.6,2024
+360007806148,Urban Assembly School For Green Careers (The),New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.7858,-73.9742,37,28.7,0,80483.0,41.6,2024
+360007806185,Frank Mccourt High School,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.7858,-73.9742,97,28.7,0,80483.0,41.6,2024
+360007806547,West End Secondary School,New York City Geographic District # 3,New York,New York (Manhattan),NYC,40.77257,-73.98833,108,29.4,0,80483.0,41.6,2024
+360007900593,Park East High School,New York City Geographic District # 4,New York,New York (Manhattan),NYC,40.7902,-73.9441,87,27.2,0,80483.0,41.6,2024
+360007900619,Edward A Reynolds West Side High School,New York City Geographic District # 4,New York,New York (Manhattan),NYC,40.79298,-73.94718,63,27.3,0,80483.0,41.6,2024
+360007900638,Central Park East High School,New York City Geographic District # 4,New York,New York (Manhattan),NYC,40.7937,-73.94868,115,27.4,0,80483.0,41.6,2024
+360007902929,Heritage School (The),New York City Geographic District # 4,New York,New York (Manhattan),NYC,40.792,-73.9468,63,27.3,0,80483.0,41.6,2024
+360007904518,Manhattan Center For Science & Mathematics,New York City Geographic District # 4,New York,New York (Manhattan),NYC,40.7941,-73.9331,342,26.6,0,80483.0,41.6,2024
+360007906003,Esperanza Preparatory Academy,New York City Geographic District # 4,New York,New York (Manhattan),NYC,40.79283,-73.94228,81,27.1,0,80483.0,41.6,2024
+360007906603,Judith S Kaye School (The),New York City Geographic District # 4,New York,New York (Manhattan),NYC,40.78394,-73.94513,42,27.2,0,80483.0,41.6,2024
+360008005528,Harlem Village Academy North Charter School,Harlem Village Academy North Charter School,New York,New York (Manhattan),NYC,40.8214,-73.9411,52,27.3,1,80483.0,41.6,2024
+360008100701,Frederick Douglass Academy,New York City Geographic District # 5,New York,New York (Manhattan),NYC,40.82429,-73.9365,118,27.1,0,80483.0,41.6,2024
+360008105115,Thurgood Marshall Academy For Learning & Social Change,New York City Geographic District # 5,New York,New York (Manhattan),NYC,40.8153,-73.9443,70,27.4,0,80483.0,41.6,2024
+360008105116,High School Mathematics Science And Engineering At Ccny,New York City Geographic District # 5,New York,New York (Manhattan),NYC,40.8215,-73.949,153,27.7,0,80483.0,41.6,2024
+360008105639,Mott Hall High School,New York City Geographic District # 5,New York,New York (Manhattan),NYC,40.81726,-73.9475,37,27.6,0,80483.0,41.6,2024
+360008105758,Harlem Renaissance High School,New York City Geographic District # 5,New York,New York (Manhattan),NYC,40.8078,-73.94,78,27.1,0,80483.0,41.6,2024
+360008105934,Urban Assembly School For The Performing Arts,New York City Geographic District # 5,New York,New York (Manhattan),NYC,40.8154,-73.9553,34,28.0,0,80483.0,41.6,2024
+360008105944,Columbia Secondary School,New York City Geographic District # 5,New York,New York (Manhattan),NYC,40.8108,-73.9561,104,28.0,0,80483.0,41.6,2024
+360008106379,Eagle Academy For Young Men Of Harlem,New York City Geographic District # 5,New York,New York (Manhattan),NYC,40.8173,-73.9473,39,27.6,0,80483.0,41.6,2024
+360008106380,Urban Assembly School For Global Commerce (The),New York City Geographic District # 5,New York,New York (Manhattan),NYC,40.807,-73.9387,27,27.0,0,80483.0,41.6,2024
+360008301265,Gregorio Luperon High School For Science And Mathematics,New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.83836,-73.93855,161,27.4,0,80483.0,41.6,2024
+360008303681,College Academy (The),New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.8557,-73.9262,48,27.0,0,80483.0,41.6,2024
+360008303685,High School For Media & Communications,New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.8557,-73.9262,96,27.0,0,80483.0,41.6,2024
+360008303691,High School For Law & Public Service,New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.8557,-73.9262,86,27.0,0,80483.0,41.6,2024
+360008303692,High School For Health Careers & Sciences,New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.8557,-73.9262,99,27.0,0,80483.0,41.6,2024
+360008304305,A Philip Randolph Campus High School,New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.8183,-73.9501,249,27.7,0,80483.0,41.6,2024
+360008305784,City College Academy Of The Arts,New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.861,-73.9301,82,27.3,0,80483.0,41.6,2024
+360008305878,Community Health Academy Of The Heights,New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.83346,-73.94234,90,27.5,0,80483.0,41.6,2024
+360008306099,High School For Excellence And Innovation,New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.86559,-73.92488,34,27.1,0,80483.0,41.6,2024
+360008306490,Inwood Early College For Health And Information Technologies,New York City Geographic District # 6,New York,New York (Manhattan),NYC,40.86559,-73.92488,71,27.1,0,80483.0,41.6,2024
+360008400749,University Heights Secondary School-Bronx Community College,New York City Geographic District # 7,Bronx,Bronx,NYC,40.81806,-73.91154,136,25.7,0,80483.0,41.6,2024
+360008400757,Hostos-Lincoln Academy Of Science,New York City Geographic District # 7,Bronx,Bronx,NYC,40.81482,-73.91209,63,25.7,0,80483.0,41.6,2024
+360008401338,Health Opportunities High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.8159,-73.9301,49,26.7,0,80483.0,41.6,2024
+360008401909,Alfred E Smith Career And Technical Education High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.81858,-73.9196,85,26.1,0,80483.0,41.6,2024
+360008405180,Community School For Social Justice,New York City Geographic District # 7,Bronx,Bronx,NYC,40.8159,-73.9301,35,26.7,0,80483.0,41.6,2024
+360008405187,Mott Haven Village Preparatory High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.81806,-73.91154,36,25.7,0,80483.0,41.6,2024
+360008405189,Bronx Leadership Academy Ii High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.82212,-73.92352,81,26.4,0,80483.0,41.6,2024
+360008405504,Urban Assembly Bronx Academy Of Letters (The),New York City Geographic District # 7,Bronx,Bronx,NYC,40.8137,-73.9259,67,26.4,0,80483.0,41.6,2024
+360008405512,Careers In Sports High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.82212,-73.92352,68,26.4,0,80483.0,41.6,2024
+360008405521,Laboratory School Of Finance And Technology (The):  X223,New York City Geographic District # 7,Bronx,Bronx,NYC,40.8136,-73.9203,92,26.1,0,80483.0,41.6,2024
+360008405650,South Bronx Preparatory - A College Board School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.8136,-73.9203,94,26.1,0,80483.0,41.6,2024
+360008405873,International Community High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.81011,-73.91821,71,26.0,0,80483.0,41.6,2024
+360008405988,Jill Chaifetz Transfer High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.819,-73.9055,30,25.4,0,80483.0,41.6,2024
+360008406056,Bronx Haven High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.81858,-73.9196,29,26.1,0,80483.0,41.6,2024
+360008406253,Bronx Design And Construction Academy,New York City Geographic District # 7,Bronx,Bronx,NYC,40.81858,-73.9196,34,26.1,0,80483.0,41.6,2024
+360008406352,Mott Haven Community High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.81043,-73.9074,73,25.4,0,80483.0,41.6,2024
+360008406383,Hero High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.81043,-73.9074,168,25.4,0,80483.0,41.6,2024
+360008406714,Bronx  Legacy High School,New York City Geographic District # 7,Bronx,Bronx,NYC,40.82212,-73.92352,45,26.4,0,80483.0,41.6,2024
+360008501964,Herbert H Lehman High School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.8401,-73.8392,223,22.3,0,80483.0,41.6,2024
+360008502968,Longwood Preparatory Academy,New York City Geographic District # 8,Bronx,Bronx,NYC,40.8177,-73.8979,77,25.0,0,80483.0,41.6,2024
+360008505186,Gotham Collaborative High School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.822,-73.8558,50,22.9,0,80483.0,41.6,2024
+360008505652,Bronx Studio School For Writers And Artists,New York City Geographic District # 8,Bronx,Bronx,NYC,40.82042,-73.89293,61,24.8,0,80483.0,41.6,2024
+360008505653,Women'S Academy Of Excellence,New York City Geographic District # 8,Bronx,Bronx,NYC,40.81505,-73.8561,46,22.8,0,80483.0,41.6,2024
+360008505654,Millenium Art Academy,New York City Geographic District # 8,Bronx,Bronx,NYC,40.822,-73.8558,79,22.9,0,80483.0,41.6,2024
+360008505659,Renaissance High School For Musical Theater And The Arts,New York City Geographic District # 8,Bronx,Bronx,NYC,40.8401,-73.8392,93,22.3,0,80483.0,41.6,2024
+360008505983,Bronx Community High School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.822,-73.8558,30,22.9,0,80483.0,41.6,2024
+360008505984,Antonia Pantoja Preparatory Academy - A College Board School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.822,-73.8558,58,22.9,0,80483.0,41.6,2024
+360008505985,Archimedes Acad-Math Sci Tech,New York City Geographic District # 8,Bronx,Bronx,NYC,40.81505,-73.8561,76,22.8,0,80483.0,41.6,2024
+360008506221,Bronx Bridges High School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.822,-73.8558,78,22.9,0,80483.0,41.6,2024
+360008506258,Bronx Arena High School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.82092,-73.88068,39,24.2,0,80483.0,41.6,2024
+360008506326,Westchester Square Academy,New York City Geographic District # 8,Bronx,Bronx,NYC,40.8401,-73.8392,94,22.3,0,80483.0,41.6,2024
+360008506357,Bronx Compass High School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.822,-73.8558,93,22.9,0,80483.0,41.6,2024
+360008506386,Pelham Lab High School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.8401,-73.8392,49,22.3,0,80483.0,41.6,2024
+360008506387,Schuylerville Preparatory High School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.8401,-73.8392,82,22.3,0,80483.0,41.6,2024
+360008506388,Bronx River High School,New York City Geographic District # 8,Bronx,Bronx,NYC,40.8401,-73.8392,106,22.3,0,80483.0,41.6,2024
+360008506772,Virtual Innovator'S Academy,New York City Geographic District # 8,Bronx,Bronx,NYC,40.82342,-73.90763,3,25.6,0,80483.0,41.6,2024
+360008600795,Bronx Leadership Academy High School,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8434,-73.9031,79,25.6,0,80483.0,41.6,2024
+360008602961,Bronx School For Law Government And Justice,New York City Geographic District # 9,Bronx,Bronx,NYC,40.82751,-73.91902,92,26.2,0,80483.0,41.6,2024
+360008604879,Bronx International High School,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8272,-73.904,118,25.4,0,80483.0,41.6,2024
+360008605176,Bronx High School Of Business,New York City Geographic District # 9,Bronx,Bronx,NYC,40.83977,-73.91137,47,26.0,0,80483.0,41.6,2024
+360008605177,Bronx High School For Medical Science,New York City Geographic District # 9,Bronx,Bronx,NYC,40.83977,-73.91137,41,26.0,0,80483.0,41.6,2024
+360008605547,High School For Violin And Dance,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8272,-73.904,18,25.4,0,80483.0,41.6,2024
+360008605666,Comprehensive Model School Project Ms 327,New York City Geographic District # 9,Bronx,Bronx,NYC,40.84315,-73.91618,101,26.3,0,80483.0,41.6,2024
+360008605668,Frederick Douglass Academy Iii Secondary School,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8337,-73.904,62,25.5,0,80483.0,41.6,2024
+360008605669,Bronx Collegiate Academy,New York City Geographic District # 9,Bronx,Bronx,NYC,40.83977,-73.91137,98,26.0,0,80483.0,41.6,2024
+360008605670,Eagle Academy For Young Men,New York City Geographic District # 9,Bronx,Bronx,NYC,40.84529,-73.89725,56,25.4,0,80483.0,41.6,2024
+360008605673,Urban Assembly School For Applied Math And Science (The),New York City Geographic District # 9,Bronx,Bronx,NYC,40.8396,-73.9019,83,25.5,0,80483.0,41.6,2024
+360008605693,Morris Academy For Collaborative Studies,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8272,-73.904,116,25.4,0,80483.0,41.6,2024
+360008605791,Eximius College Preparatory Academy:  A College Board School,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8339,-73.9027,87,25.5,0,80483.0,41.6,2024
+360008605793,Mott Hall Bronx High School,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8396,-73.9019,73,25.5,0,80483.0,41.6,2024
+360008605794,Bronx Center For Science And Mathematics,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8339,-73.9027,84,25.5,0,80483.0,41.6,2024
+360008605861,Validus Preparatory Academy,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8396,-73.9019,53,25.5,0,80483.0,41.6,2024
+360008605865,Bronx Early College Academy For Teaching And Learning,New York City Geographic District # 9,Bronx,Bronx,NYC,40.82821,-73.91758,68,26.2,0,80483.0,41.6,2024
+360008605882,Dreamyard Preparatory School,New York City Geographic District # 9,Bronx,Bronx,NYC,40.83977,-73.91137,52,26.0,0,80483.0,41.6,2024
+360008605981,Academy For Language And Technology,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8495,-73.9157,85,26.4,0,80483.0,41.6,2024
+360008606329,Claremont International High School,New York City Geographic District # 9,Bronx,Bronx,NYC,40.83977,-73.91137,92,26.0,0,80483.0,41.6,2024
+360008606345,Young Women'S Leadership School Of The Bronx,New York City Geographic District # 9,Bronx,Bronx,NYC,40.8486,-73.9087,70,26.0,0,80483.0,41.6,2024
+360008606395,New Directions Secondary School,New York City Geographic District # 9,Bronx,Bronx,NYC,40.83977,-73.91137,24,26.0,0,80483.0,41.6,2024
+360008701922,Bronx High School Of Science (The),New York City Geographic District #10,Bronx,Bronx,NYC,40.8784,-73.8908,752,25.7,0,80483.0,41.6,2024
+360008701940,Dewitt Clinton High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.88129,-73.88745,271,25.6,0,80483.0,41.6,2024
+360008702513,Riverdale/Kingsbridge Academy (Ms/Hs 141),New York City Geographic District #10,Bronx,Bronx,NYC,40.8881,-73.9144,130,27.1,0,80483.0,41.6,2024
+360008704473,In-Tech Academy (Ms/Hs 368),New York City Geographic District #10,Bronx,Bronx,NYC,40.87897,-73.91188,106,26.8,0,80483.0,41.6,2024
+360008705181,High School For Teaching And The Professions,New York City Geographic District #10,Bronx,Bronx,NYC,40.87031,-73.89707,77,25.8,0,80483.0,41.6,2024
+360008705182,Belmont Preparatory High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.8597,-73.8884,68,25.2,0,80483.0,41.6,2024
+360008705183,Fordham High School For The Arts,New York City Geographic District #10,Bronx,Bronx,NYC,40.8597,-73.8884,83,25.2,0,80483.0,41.6,2024
+360008705184,Fordham Leadership Academy,New York City Geographic District #10,Bronx,Bronx,NYC,40.8597,-73.8884,69,25.2,0,80483.0,41.6,2024
+360008705185,Bronx High School For Law And Community Service,New York City Geographic District #10,Bronx,Bronx,NYC,40.8597,-73.8884,79,25.2,0,80483.0,41.6,2024
+360008705188,Marble Hill High School Of International Studies,New York City Geographic District #10,Bronx,Bronx,NYC,40.87785,-73.91355,105,26.8,0,80483.0,41.6,2024
+360008705190,High School Of American Studies At Lehman College,New York City Geographic District #10,Bronx,Bronx,NYC,40.8748,-73.8951,113,25.8,0,80483.0,41.6,2024
+360008705496,Bronx Theatre High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.87785,-73.91355,56,26.8,0,80483.0,41.6,2024
+360008705556,Celia Cruz Bronx High School Of Music (The),New York City Geographic District #10,Bronx,Bronx,NYC,40.87031,-73.89707,91,25.8,0,80483.0,41.6,2024
+360008705557,Discovery High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.87031,-73.89707,97,25.8,0,80483.0,41.6,2024
+360008705674,West Bronx Academy For The Future,New York City Geographic District #10,Bronx,Bronx,NYC,40.8597,-73.8884,81,25.2,0,80483.0,41.6,2024
+360008705676,Bronx Engineering And Technology Academy,New York City Geographic District #10,Bronx,Bronx,NYC,40.87785,-73.91355,98,26.8,0,80483.0,41.6,2024
+360008705677,Marie Curie High School-Nursing,New York City Geographic District #10,Bronx,Bronx,NYC,40.8756,-73.9012,53,26.2,0,80483.0,41.6,2024
+360008705678,Bronx School Of Law And Finance,New York City Geographic District #10,Bronx,Bronx,NYC,40.87785,-73.91355,86,26.8,0,80483.0,41.6,2024
+360008705760,Providing Urban Learners Success In Education High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.8483,-73.8936,18,25.2,0,80483.0,41.6,2024
+360008705796,Theatre Arts Production Company School,New York City Geographic District #10,Bronx,Bronx,NYC,40.8544,-73.8972,79,25.5,0,80483.0,41.6,2024
+360008705799,Kingsbridge International High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.87031,-73.89707,44,25.8,0,80483.0,41.6,2024
+360008705938,International School For Liberal Arts,New York City Geographic District #10,Bronx,Bronx,NYC,40.87031,-73.89707,86,25.8,0,80483.0,41.6,2024
+360008705943,Knowledge And Power Prep Academy International High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.8597,-73.8884,94,25.2,0,80483.0,41.6,2024
+360008706010,English Language Learners-Inter Supp,New York City Geographic District #10,Bronx,Bronx,NYC,40.87785,-73.91355,49,26.8,0,80483.0,41.6,2024
+360008706247,Crotona International High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.85546,-73.88252,84,24.8,0,80483.0,41.6,2024
+360008706364,High School For Energy And Technology,New York City Geographic District #10,Bronx,Bronx,NYC,40.85546,-73.88252,68,24.8,0,80483.0,41.6,2024
+360008706396,Bronx Academy For Software Engineering (Base),New York City Geographic District #10,Bronx,Bronx,NYC,40.85546,-73.88252,78,24.8,0,80483.0,41.6,2024
+360008706397,Bronx Collaborative High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.88129,-73.88746,105,25.6,0,80483.0,41.6,2024
+360008706398,World View High School,New York City Geographic District #10,Bronx,Bronx,NYC,40.88129,-73.88746,144,25.6,0,80483.0,41.6,2024
+360008801963,Harry S Truman High School,New York City Geographic District #11,Bronx,Bronx,NYC,40.8742,-73.8327,401,22.8,0,80483.0,41.6,2024
+360008805179,Bronx High School For The Visual Arts,New York City Geographic District #11,Bronx,Bronx,NYC,40.8516,-73.8645,98,23.8,0,80483.0,41.6,2024
+360008805541,Pelham Preparatory Academy,New York City Geographic District #11,Bronx,Bronx,NYC,40.86001,-73.86036,101,23.8,0,80483.0,41.6,2024
+360008805543,High School For Contemporary Arts,New York City Geographic District #11,Bronx,Bronx,NYC,40.87531,-73.8616,90,24.2,0,80483.0,41.6,2024
+360008805568,Bronx Aerospace High School,New York City Geographic District #11,Bronx,Bronx,NYC,40.87531,-73.8616,78,24.2,0,80483.0,41.6,2024
+360008805680,Bronx Health Sciences High School,New York City Geographic District #11,Bronx,Bronx,NYC,40.8742,-73.8327,79,22.8,0,80483.0,41.6,2024
+360008805683,Bronx Lab School,New York City Geographic District #11,Bronx,Bronx,NYC,40.87531,-73.8616,71,24.2,0,80483.0,41.6,2024
+360008805684,High School Of Computers And Technology,New York City Geographic District #11,Bronx,Bronx,NYC,40.87531,-73.8616,94,24.2,0,80483.0,41.6,2024
+360008805685,Collegiate Institute For Math And Science,New York City Geographic District #11,Bronx,Bronx,NYC,40.86001,-73.86036,127,23.8,0,80483.0,41.6,2024
+360008805686,Bronx Academy Of Health Careers,New York City Geographic District #11,Bronx,Bronx,NYC,40.87531,-73.8616,64,24.2,0,80483.0,41.6,2024
+360008805687,Astor Collegiate Academy,New York City Geographic District #11,Bronx,Bronx,NYC,40.86001,-73.86036,88,23.8,0,80483.0,41.6,2024
+360008805803,New World High School,New York City Geographic District #11,Bronx,Bronx,NYC,40.88801,-73.85256,41,24.1,0,80483.0,41.6,2024
+360008805804,Bronxwood Preparatory Academy (The),New York City Geographic District #11,Bronx,Bronx,NYC,40.88801,-73.85256,82,24.1,0,80483.0,41.6,2024
+360008805810,Acad-Scholarship & Entrepreneurship,New York City Geographic District #11,Bronx,Bronx,NYC,40.88801,-73.85256,101,24.1,0,80483.0,41.6,2024
+360008806245,High School For Language And Innovation,New York City Geographic District #11,Bronx,Bronx,NYC,40.86001,-73.86036,92,23.8,0,80483.0,41.6,2024
+360008806270,Bronxdale High School,New York City Geographic District #11,Bronx,Bronx,NYC,40.86001,-73.86036,89,23.8,0,80483.0,41.6,2024
+360009000744,Bronx Regional High School,New York City Geographic District #12,Bronx,Bronx,NYC,40.82343,-73.89845,49,25.1,0,80483.0,41.6,2024
+360009001327,Fannie Lou Hamer Freedom High School,New York City Geographic District #12,Bronx,Bronx,NYC,40.8312,-73.8857,115,24.6,0,80483.0,41.6,2024
+360009001332,Wings Academy,New York City Geographic District #12,Bronx,Bronx,NYC,40.8415,-73.8752,53,24.2,0,80483.0,41.6,2024
+360009001767,High School Of World Cultures,New York City Geographic District #12,Bronx,Bronx,NYC,40.83185,-73.87861,63,24.2,0,80483.0,41.6,2024
+360009005679,East Bronx Academy For The Future,New York City Geographic District #12,Bronx,Bronx,NYC,40.8369,-73.8877,92,24.8,0,80483.0,41.6,2024
+360009005689,Bronx Latin School,New York City Geographic District #12,Bronx,Bronx,NYC,40.8273,-73.9002,75,25.3,0,80483.0,41.6,2024
+360009005792,Explorations Academy High School,New York City Geographic District #12,Bronx,Bronx,NYC,40.83617,-73.89065,66,24.9,0,80483.0,41.6,2024
+360009005805,Mott Hall V,New York City Geographic District #12,Bronx,Bronx,NYC,40.83209,-73.87733,90,24.2,0,80483.0,41.6,2024
+360009005809,Metropolitan High School (The),New York City Geographic District #12,Bronx,Bronx,NYC,40.82772,-73.897,25,25.1,0,80483.0,41.6,2024
+360009006030,Pan American International High School At Monroe,New York City Geographic District #12,Bronx,Bronx,NYC,40.83185,-73.87861,44,24.2,0,80483.0,41.6,2024
+360009006160,Cinema School (The),New York City Geographic District #12,Bronx,Bronx,NYC,40.83209,-73.87733,74,24.2,0,80483.0,41.6,2024
+360009006163,Bronx Career And College Preparatory High School,New York City Geographic District #12,Bronx,Bronx,NYC,40.8273,-73.9002,23,25.3,0,80483.0,41.6,2024
+360009006218,Arturo A Schomburg Satellite Academy Bronx,New York City Geographic District #12,Bronx,Bronx,NYC,40.82343,-73.89845,56,25.1,0,80483.0,41.6,2024
+360009006275,Bronx Envision Academy,New York City Geographic District #12,Bronx,Bronx,NYC,40.83617,-73.89065,54,24.9,0,80483.0,41.6,2024
+360009006276,Metropolitan Soundview High School (The),New York City Geographic District #12,Bronx,Bronx,NYC,40.83185,-73.87861,77,24.2,0,80483.0,41.6,2024
+360009006773,Bard High School Early College Bronx,New York City Geographic District #12,Bronx,Bronx,NYC,40.83617,-73.89065,23,24.9,0,80483.0,41.6,2024
+360009100867,Science Skills Center High School,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6974,-73.9847,99,29.5,0,80483.0,41.6,2024
+360009101371,Brooklyn International High School,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6974,-73.9847,75,29.5,0,80483.0,41.6,2024
+360009101928,Brooklyn Technical High School,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6889,-73.9766,1579,29.1,0,80483.0,41.6,2024
+360009101955,George Westinghouse Career And Technical Ed High School,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.69521,-73.98559,119,29.5,0,80483.0,41.6,2024
+360009102315,Benjamin Banneker Academy,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6955,-73.9689,129,28.7,0,80483.0,41.6,2024
+360009102781,Dr Susan S Mckinney Secondary School Of The Arts,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6968,-73.97607,35,29.0,0,80483.0,41.6,2024
+360009105508,Bedford Academy High School,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6853,-73.9539,85,28.0,0,80483.0,41.6,2024
+360009105563,Brooklyn Academy High School,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6848,-73.9468,27,27.6,0,80483.0,41.6,2024
+360009105698,Urban Assembly School For Law And Justice (The),New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.69467,-73.98844,100,29.7,0,80483.0,41.6,2024
+360009105812,Urban Assembly School For Music And Art,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6974,-73.9847,27,29.5,0,80483.0,41.6,2024
+360009105927,Gotham Professional Arts Academy,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6786,-73.96174,69,28.5,0,80483.0,41.6,2024
+360009105928,Urban Assembly Institute Of Math And Science For Young Women,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.69467,-73.98844,54,29.7,0,80483.0,41.6,2024
+360009105962,Brooklyn Community Arts And Media High School (Bcam),New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6925,-73.9583,114,28.1,0,80483.0,41.6,2024
+360009106029,Brooklyn High School For Leadership And Community Service,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.6925,-73.9583,49,28.1,0,80483.0,41.6,2024
+360009106164,City Polytechnic High School,New York City Geographic District #13,Brooklyn,Kings (Brooklyn),NYC,40.69521,-73.98559,127,29.5,0,80483.0,41.6,2024
+360009201377,Digital Arts And Cinema Technology High School,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.68527,-73.99356,67,30.1,0,80483.0,41.6,2024
+360009203389,Cobble Hill School Of American Studies,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.6849,-73.9909,80,29.9,0,80483.0,41.6,2024
+360009204497,Brooklyn High School Of The Arts,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.6838,-73.9804,218,29.4,0,80483.0,41.6,2024
+360009204889,John Jay School For Law,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.6695,-73.9791,108,29.5,0,80483.0,41.6,2024
+360009204890,Boerum Hill School For International Studies (The),New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.68527,-73.99356,72,30.1,0,80483.0,41.6,2024
+360009205243,South Brooklyn Community High School,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.6771,-74.0119,34,31.1,0,80483.0,41.6,2024
+360009205497,Brooklyn Collaborative Studies,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.6797,-74.0019,92,30.5,0,80483.0,41.6,2024
+360009205529,Park Slope Collegiate,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.6695,-73.9791,82,29.5,0,80483.0,41.6,2024
+360009205531,Cyberarts Studio Academy,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.6695,-73.9791,80,29.5,0,80483.0,41.6,2024
+360009205930,Khalil Gibran International Academy,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.68638,-73.97965,19,29.3,0,80483.0,41.6,2024
+360009206111,Sunset Park High School,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.6554,-74.0043,327,31.0,0,80483.0,41.6,2024
+360009206279,Brooklyn Frontiers High School,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.69,-73.9893,35,29.8,0,80483.0,41.6,2024
+360009206292,Millennium Brooklyn High School,New York City Geographic District #15,Brooklyn,Kings (Brooklyn),NYC,40.6695,-73.9791,172,29.5,0,80483.0,41.6,2024
+360009401921,Boys And Girls High School,New York City Geographic District #16,Brooklyn,Kings (Brooklyn),NYC,40.6789,-73.9314,106,26.9,0,80483.0,41.6,2024
+360009404079,Brooklyn High School For Law And Technology,New York City Geographic District #16,Brooklyn,Kings (Brooklyn),NYC,40.6887,-73.9209,138,26.3,0,80483.0,41.6,2024
+360009406122,Brooklyn Academy Of Global Finance (The),New York City Geographic District #16,Brooklyn,Kings (Brooklyn),NYC,40.69127,-73.93345,49,26.9,0,80483.0,41.6,2024
+360009406408,Research And Service High School,New York City Geographic District #16,Brooklyn,Kings (Brooklyn),NYC,40.6789,-73.9314,34,26.9,0,80483.0,41.6,2024
+360009406509,Nelson Mandela High School,New York City Geographic District #16,Brooklyn,Kings (Brooklyn),NYC,40.6789,-73.9314,25,26.9,0,80483.0,41.6,2024
+360009500882,Medgar Evers College Preparatory School,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.667,-73.9514,195,28.1,0,80483.0,41.6,2024
+360009501937,Clara Barton High School,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.66912,-73.9618,249,28.6,0,80483.0,41.6,2024
+360009505510,High School For Public Service-Heroes Of Tomorrow,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.6593,-73.9432,97,27.8,0,80483.0,41.6,2024
+360009505514,Brooklyn School For Music & Theater,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.67,-73.9615,46,28.6,0,80483.0,41.6,2024
+360009505516,Science Technology & Research Early College,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.64942,-73.95818,136,28.7,0,80483.0,41.6,2024
+360009505523,Brooklyn Academy Of Science And The Environment,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.67,-73.9615,79,28.6,0,80483.0,41.6,2024
+360009505712,International High School At Prospect Heights,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.67,-73.9615,73,28.6,0,80483.0,41.6,2024
+360009505713,High School For Global Citizenship (The),New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.67,-73.9615,49,28.6,0,80483.0,41.6,2024
+360009505714,High School For Youth And Community Development At Erasmus,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.64942,-73.95818,128,28.7,0,80483.0,41.6,2024
+360009505715,High School For Service And Learning At Erasmus,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.64942,-73.95818,50,28.7,0,80483.0,41.6,2024
+360009505762,Brownsville Academy High School,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.66624,-73.92392,34,26.7,0,80483.0,41.6,2024
+360009505885,Academy Of Hospitality And Tourism,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.64942,-73.95818,108,28.7,0,80483.0,41.6,2024
+360009505916,Acad For College Prep And Career Exp,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.64942,-73.95818,61,28.7,0,80483.0,41.6,2024
+360009505994,Aspirations Diploma Plus High School,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.66624,-73.92392,20,26.7,0,80483.0,41.6,2024
+360009506200,Academy For Health Careers,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.67593,-73.93925,55,27.4,0,80483.0,41.6,2024
+360009506273,Pathways In Technology Early College High School (P-Tech),New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.67593,-73.93925,161,27.4,0,80483.0,41.6,2024
+360009506300,Brooklyn Institute For Liberal Arts,New York City Geographic District #17,Brooklyn,Kings (Brooklyn),NYC,40.6593,-73.9432,139,27.8,0,80483.0,41.6,2024
+360009605956,Brooklyn Community High School For Excellence And Equity,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.63345,-73.91733,56,27.0,0,80483.0,41.6,2024
+360009605957,Kurt Hahn Expeditionary Learning School,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.64819,-73.92224,48,27.0,0,80483.0,41.6,2024
+360009605961,Brooklyn Bridge Academy,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.63345,-73.91733,35,27.0,0,80483.0,41.6,2024
+360009605964,It Takes A Village Academy,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.64819,-73.92224,68,27.0,0,80483.0,41.6,2024
+360009605966,Brooklyn Theatre Arts High School,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.63345,-73.91733,42,27.0,0,80483.0,41.6,2024
+360009605967,Victory Collegiate High School,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.63345,-73.91733,73,27.0,0,80483.0,41.6,2024
+360009606009,Olympus Academy,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.64584,-73.8984,63,25.8,0,80483.0,41.6,2024
+360009606023,High School For Medical Professions,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.64065,-73.89864,91,25.9,0,80483.0,41.6,2024
+360009606042,Cultural Academy For The Arts And Sciences,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.64819,-73.92224,73,27.0,0,80483.0,41.6,2024
+360009606052,Urban Action Academy,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.64065,-73.89864,23,25.9,0,80483.0,41.6,2024
+360009606054,Academy For Conservation And The Environment,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.63345,-73.91733,78,27.0,0,80483.0,41.6,2024
+360009606059,High School For Innovation In Advertising And Media,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.64065,-73.89864,69,25.9,0,80483.0,41.6,2024
+360009606152,East Brooklyn Community High School,New York City Geographic District #18,Brooklyn,Kings (Brooklyn),NYC,40.65985,-73.9206,56,26.7,0,80483.0,41.6,2024
+360009700827,Ebc High School For Public Service-Bushwick,New York City Geographic District #32,Brooklyn,Kings (Brooklyn),NYC,40.6947,-73.9292,133,26.6,0,80483.0,41.6,2024
+360009705537,All City Leadership Secondary School,New York City Geographic District #32,Brooklyn,Kings (Brooklyn),NYC,40.69765,-73.91307,60,25.7,0,80483.0,41.6,2024
+360009705552,Academy Of Urban Planning And Engineering (The),New York City Geographic District #32,Brooklyn,Kings (Brooklyn),NYC,40.69702,-73.91142,97,25.7,0,80483.0,41.6,2024
+360009705555,Brooklyn School For Social Justice (The),New York City Geographic District #32,Brooklyn,Kings (Brooklyn),NYC,40.69702,-73.91142,71,25.7,0,80483.0,41.6,2024
+360009705562,Bushwick Leaders High School For Academic Excellence,New York City Geographic District #32,Brooklyn,Kings (Brooklyn),NYC,40.69532,-73.92752,96,26.5,0,80483.0,41.6,2024
+360009705725,Bushwick Community High School,New York City Geographic District #32,Brooklyn,Kings (Brooklyn),NYC,40.69553,-73.91541,25,25.9,0,80483.0,41.6,2024
+360009705866,Academy For Excellence In Leadership,New York City Geographic District #32,Brooklyn,Kings (Brooklyn),NYC,40.69702,-73.91142,66,25.7,0,80483.0,41.6,2024
+360009706274,Brooklyn School For Math And Research (The),New York City Geographic District #32,Brooklyn,Kings (Brooklyn),NYC,40.69702,-73.91142,70,25.7,0,80483.0,41.6,2024
+360009801791,Robert F Wagner Jr Secondary School For Arts And Technology,New York City Geographic District #24,Long Island City,Queens,NYC,40.7425,-73.9365,114,26.7,0,80483.0,41.6,2024
+360009801915,Aviation Career And Technical Education High School,New York City Geographic District #24,Long Island City,Queens,NYC,40.7433,-73.9294,442,26.3,0,80483.0,41.6,2024
+360009801959,Grover Cleveland High School,New York City Geographic District #24,Ridgewood,Queens,NYC,40.7116,-73.909,379,25.4,0,80483.0,41.6,2024
+360009802038,Newtown High School,New York City Geographic District #24,Elmhurst,Queens,NYC,40.74059,-73.87417,595,23.4,0,80483.0,41.6,2024
+360009802860,Queens Technical High School,New York City Geographic District #24,Long Island City,Queens,NYC,40.7419,-73.9282,202,26.2,0,80483.0,41.6,2024
+360009803154,High School For Arts And Business,New York City Geographic District #24,Corona,Queens,NYC,40.7377,-73.8535,163,22.3,0,80483.0,41.6,2024
+360009804895,Middle College High School At Laguardia Community College,New York City Geographic District #24,Long Island City,Queens,NYC,40.74342,-73.93349,90,26.5,0,80483.0,41.6,2024
+360009804896,International High School At Laguardia Community College,New York City Geographic District #24,Long Island City,Queens,NYC,40.74342,-73.93349,115,26.5,0,80483.0,41.6,2024
+360009805828,Academy Of Finance And Enterprise,New York City Geographic District #24,Long Island City,Queens,NYC,40.7448,-73.9369,204,26.7,0,80483.0,41.6,2024
+360009805829,High School Of Applied Communications,New York City Geographic District #24,Long Island City,Queens,NYC,40.7448,-73.9369,96,26.7,0,80483.0,41.6,2024
+360009806004,Bard High School Early College Queens,New York City Geographic District #24,Long Island City,Queens,NYC,40.7448,-73.9369,172,26.7,0,80483.0,41.6,2024
+360009806028,Civic Leadership Academy,New York City Geographic District #24,Elmhurst,Queens,NYC,40.7434,-73.8714,137,23.3,0,80483.0,41.6,2024
+360009806066,Voyages Preparatory,New York City Geographic District #24,Elmhurst,Queens,NYC,40.7434,-73.8714,49,23.3,0,80483.0,41.6,2024
+360009806084,Pan American International High School,New York City Geographic District #24,Elmhurst,Queens,NYC,40.7434,-73.8714,134,23.3,0,80483.0,41.6,2024
+360009806278,Maspeth High School,New York City Geographic District #24,Elmhurst,Queens,NYC,40.72907,-73.88764,228,24.2,0,80483.0,41.6,2024
+360009806432,International High School For Health Sciences,New York City Geographic District #24,Elmhurst,Queens,NYC,40.74059,-73.87417,69,23.4,0,80483.0,41.6,2024
+360009806544,Rose M Singer Center,New York City Geographic District #24,East Elmhurst,Bronx,NYC,40.79055,-73.88289,4,24.0,0,80483.0,41.6,2024
+360009901917,Bayside High School,New York City Geographic District #26,Bayside,Queens,NYC,40.7714,-73.781,480,18.5,0,80483.0,41.6,2024
+360009901919,Benjamin N Cardozo High School,New York City Geographic District #26,Bayside,Queens,NYC,40.752,-73.7566,678,17.2,0,80483.0,41.6,2024
+360009901953,Francis Lewis High School,New York City Geographic District #26,Fresh Meadows,Queens,NYC,40.7406,-73.7935,984,19.2,0,80483.0,41.6,2024
+360009902030,Martin Van Buren High School,New York City Geographic District #26,Queens Village,Queens,NYC,40.7336,-73.7393,259,16.4,0,80483.0,41.6,2024
+360009905536,Queens High School Of Teaching Liberal Arts And Sciences,New York City Geographic District #26,Bellerose,Queens,NYC,40.7443,-73.729,211,15.8,0,80483.0,41.6,2024
+360009906468,Business Technology Early College High School,New York City Geographic District #26,Queens Village,Queens,NYC,40.7339,-73.7397,154,16.4,0,80483.0,41.6,2024
+360010001414,Queens Gateway To Health Sciences Secondary School,New York City Geographic District #28,Jamaica,Queens,NYC,40.71851,-73.80596,80,20.0,0,80483.0,41.6,2024
+360010001951,Forest Hills High School,New York City Geographic District #28,Forest Hills,Queens,NYC,40.7298,-73.845,838,21.9,0,80483.0,41.6,2024
+360010001965,Hillcrest High School,New York City Geographic District #28,Jamaica,Queens,NYC,40.7094,-73.8023,372,19.9,0,80483.0,41.6,2024
+360010002881,Thomas A Edison Career And Technical Education High School,New York City Geographic District #28,Jamaica,Queens,NYC,40.7162,-73.7989,478,19.6,0,80483.0,41.6,2024
+360010005297,Queens High School For The Sciences At York College,New York City Geographic District #28,Jamaica,Queens,NYC,40.701,-73.7985,129,19.8,0,80483.0,41.6,2024
+360010005534,Hs For Law Enforcement And Public Safety,New York City Geographic District #28,Jamaica,Queens,NYC,40.6858,-73.7835,111,19.2,0,80483.0,41.6,2024
+360010005832,Young Women'S Leadership School-Queens,New York City Geographic District #28,Jamaica,Queens,NYC,40.70845,-73.80421,67,20.0,0,80483.0,41.6,2024
+360010005935,York Early College Academy,New York City Geographic District #28,Jamaica,Queens,NYC,40.69714,-73.78655,75,19.2,0,80483.0,41.6,2024
+360010006005,Queens Collegiate - A College Board School,New York City Geographic District #28,Jamaica,Queens,NYC,40.7144,-73.79821,88,19.6,0,80483.0,41.6,2024
+360010006174,Hillside Arts & Letters Academy,New York City Geographic District #28,Jamaica,Queens,NYC,40.7144,-73.79821,97,19.6,0,80483.0,41.6,2024
+360010006182,Queens Satellite High School For Opportunity,New York City Geographic District #28,Jamaica,Queens,NYC,40.70822,-73.79966,49,19.7,0,80483.0,41.6,2024
+360010006188,Metropolitan Expeditionary Learning School,New York City Geographic District #28,Forest Hills,Queens,NYC,40.70846,-73.85589,107,22.7,0,80483.0,41.6,2024
+360010006209,Queens Metropolitan High School,New York City Geographic District #28,Forest Hills,Queens,NYC,40.70846,-73.85589,242,22.7,0,80483.0,41.6,2024
+360010006213,High School For Community Leadership,New York City Geographic District #28,Jamaica,Queens,NYC,40.7144,-73.79821,118,19.6,0,80483.0,41.6,2024
+360010006283,Jamaica Gateway To The Sciences,New York City Geographic District #28,Jamaica,Queens,NYC,40.7144,-73.79821,129,19.6,0,80483.0,41.6,2024
+360010101408,Math/Science Research/Tech Magnet,New York City Geographic District #29,Cambria Heights,Queens,NYC,40.6982,-73.7462,128,17.1,0,80483.0,41.6,2024
+360010101413,Health Arts Robotics And Technology High School,New York City Geographic District #29,Cambria Heights,Queens,NYC,40.6982,-73.7462,110,17.1,0,80483.0,41.6,2024
+360010105733,Excelsior Preparatory High School,New York City Geographic District #29,Springfield Gardens,Queens,NYC,40.6684,-73.7578,114,18.3,0,80483.0,41.6,2024
+360010105734,George Washington Carver High School For The Sciences,New York City Geographic District #29,Springfield Gardens,Queens,NYC,40.6684,-73.7578,126,18.3,0,80483.0,41.6,2024
+360010105833,Queens Preparatory Academy,New York City Geographic District #29,Springfield Gardens,Queens,NYC,40.6684,-73.7578,70,18.3,0,80483.0,41.6,2024
+360010105834,Pathways College Preparatory School:  A College Board School,New York City Geographic District #29,Saint Albans,Queens,NYC,40.7056,-73.7529,88,17.4,0,80483.0,41.6,2024
+360010105875,Preparatory Academy For Writers:  A College Board School,New York City Geographic District #29,Springfield Gardens,Queens,NYC,40.6684,-73.7578,99,18.3,0,80483.0,41.6,2024
+360010106190,Eagle Academy For Young Men Iii,New York City Geographic District #29,Jamaica,Queens,NYC,40.69154,-73.77851,60,18.9,0,80483.0,41.6,2024
+360010106220,Cambria Heights Academy,New York City Geographic District #29,Hollis,Queens,NYC,40.71163,-73.77096,84,18.2,0,80483.0,41.6,2024
+360010106440,Institute For Health Professions At Cambria Heights,New York City Geographic District #29,Cambria Heights,Queens,NYC,40.6984,-73.7461,119,17.1,0,80483.0,41.6,2024
+360010106508,Benjamin Franklin Hs-Fin Info Tech,New York City Geographic District #29,Cambria Heights,Queens,NYC,40.69869,-73.74626,82,17.1,0,80483.0,41.6,2024
+360010201821,Atlas,New York City Geographic District #30,Long Island City,Queens,NYC,40.7515,-73.93697,130,26.7,0,80483.0,41.6,2024
+360010202022,Long Island City High School,New York City Geographic District #30,Long Island City,Queens,NYC,40.7656,-73.9331,301,26.5,0,80483.0,41.6,2024
+360010202562,Academy Of American Studies,New York City Geographic District #30,Long Island City,Queens,NYC,40.75225,-73.93642,323,26.7,0,80483.0,41.6,2024
+360010202887,William Cullen Bryant High School,New York City Geographic District #30,Long Island City,Queens,NYC,40.7578,-73.9107,495,25.3,0,80483.0,41.6,2024
+360010204894,Frank Sinatra School Of The Arts High School,New York City Geographic District #30,Long Island City,Queens,NYC,40.75633,-73.92527,217,26.1,0,80483.0,41.6,2024
+360010205511,Information Technology High School,New York City Geographic District #30,Long Island City,Queens,NYC,40.7485,-73.9467,173,27.2,0,80483.0,41.6,2024
+360010205735,Baccalaureate School For Global Education,New York City Geographic District #30,Long Island City,Queens,NYC,40.755,-73.927,86,26.2,0,80483.0,41.6,2024
+360010205948,Young Womens Leadership School - Astoria,New York City Geographic District #30,Long Island City,Queens,NYC,40.7713,-73.9243,67,26.0,0,80483.0,41.6,2024
+360010206070,Academy For Careers In Television And Film,New York City Geographic District #30,Long Island City,Queens,NYC,40.74272,-73.95937,130,27.9,0,80483.0,41.6,2024
+360010206443,Energy Tech High School,New York City Geographic District #30,Long Island City,Queens,NYC,40.75672,-73.9327,134,26.5,0,80483.0,41.6,2024
+360010300962,Concord High School,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.6109,-74.0869,49,36.0,0,80483.0,41.6,2024
+360010301939,Curtis High School,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.6453,-74.0816,375,35.1,0,80483.0,41.6,2024
+360010302035,New Dorp High School,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.57,-74.1072,729,37.9,0,80483.0,41.6,2024
+360010302850,Port Richmond High School,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.6347,-74.1426,454,38.4,0,80483.0,41.6,2024
+360010302861,Ralph R Mckee Career And Technical Education High School,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.64281,-74.07946,126,35.0,0,80483.0,41.6,2024
+360010302878,Susan E Wagner High School,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.5976,-74.1252,739,38.2,0,80483.0,41.6,2024
+360010302883,Tottenville High School,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.5271,-74.1926,902,43.1,0,80483.0,41.6,2024
+360010304186,Staten Island Technical High School,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.5681,-74.1163,357,38.4,0,80483.0,41.6,2024
+360010305835,Csi High School For International Studies,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.582,-74.1588,144,40.2,0,80483.0,41.6,2024
+360010306024,Gaynor Mccown Expeditionary Learning School,New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.582,-74.1587,128,40.2,0,80483.0,41.6,2024
+360010306522,Eagle Academy For Young Men Of Staten Island (The),New York City Geographic District #31,Staten Island,Richmond (Staten Island),NYC,40.62038,-74.08105,22,35.5,0,80483.0,41.6,2024
+360010605603,Western New York Maritime Charter School,Western New York Maritime Charter School,Buffalo,,Rest of NYS,42.83846,-78.82444,64,313.6,1,50041.0,31.2,2024
+360010905641,Opportunity Charter School,Opportunity Charter School,New York,New York (Manhattan),NYC,40.8018,-73.9556,71,27.9,1,80483.0,41.6,2024
+360011505705,Williamsburg Charter High School,Williamsburg Charter High School,Brooklyn,Kings (Brooklyn),NYC,40.70355,-73.93588,264,26.9,1,80483.0,41.6,2024
+360011900892,El Puente Academy For Peace And Justice,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.70567,-73.95554,40,27.9,0,80483.0,41.6,2024
+360011901913,A-Tech High School,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.7223,-73.9533,70,27.6,0,80483.0,41.6,2024
+360011902291,Juan Morel Campos Secondary School,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.7039,-73.9534,59,27.8,0,80483.0,41.6,2024
+360011903074,Progress High School For Professional Careers,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.7119,-73.9395,94,27.0,0,80483.0,41.6,2024
+360011903078,East Williamsburg Scholars Academy,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.7119,-73.9395,95,27.0,0,80483.0,41.6,2024
+360011903091,High School For Enterprise Business & Technology (The),New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.7119,-73.9395,122,27.0,0,80483.0,41.6,2024
+360011905699,Brooklyn Preparatory High School,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.7155,-73.9549,121,27.8,0,80483.0,41.6,2024
+360011905703,Williamsburg High School For Architecture And Design,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.7155,-73.9549,149,27.8,0,80483.0,41.6,2024
+360011905704,Williamsburg Preparatory School,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.7155,-73.9549,160,27.8,0,80483.0,41.6,2024
+360011905896,Williamsburg High School Of Art And Technology (The),New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.70984,-73.94414,99,27.2,0,80483.0,41.6,2024
+360011905929,Brooklyn Latin School (The),New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.70984,-73.94414,193,27.2,0,80483.0,41.6,2024
+360011905933,Lyons Community School,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.70984,-73.94414,64,27.2,0,80483.0,41.6,2024
+360011906033,Young Women'S Leadership School Of Brooklyn,New York City Geographic District #14,Brooklyn,Kings (Brooklyn),NYC,40.70905,-73.93888,45,27.0,0,80483.0,41.6,2024
+360012000813,East New York Family Academy,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.66121,-73.88668,82,24.9,0,80483.0,41.6,2024
+360012001941,Transit Tech Career And Technical Education High School,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.6786,-73.8756,126,24.1,0,80483.0,41.6,2024
+360012002889,W H Maxwell Career And Technical Education High School,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.6736,-73.8959,95,25.2,0,80483.0,41.6,2024
+360012005716,Fdny-Captain Vernon A Richards Hs,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.6669,-73.8949,91,25.2,0,80483.0,41.6,2024
+360012005718,Performing Arts And Technology High School,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.6669,-73.8949,77,25.2,0,80483.0,41.6,2024
+360012005719,World Academy For Total Community Health High School,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.6669,-73.8949,45,25.2,0,80483.0,41.6,2024
+360012005884,Academy For Young Writers,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.65738,-73.87406,63,24.3,0,80483.0,41.6,2024
+360012005931,Multicultural High School,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.69299,-73.86911,65,23.5,0,80483.0,41.6,2024
+360012006031,Cypress Hills Collegiate Preparatory School,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.69299,-73.86911,95,23.5,0,80483.0,41.6,2024
+360012006045,Brooklyn Lab School,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.69299,-73.86911,115,23.5,0,80483.0,41.6,2024
+360012006046,Academy Of Innovative Technology,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.69299,-73.86911,77,23.5,0,80483.0,41.6,2024
+360012006118,School For Classics High School,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.6705,-73.8745,85,24.1,0,80483.0,41.6,2024
+360012006339,Spring Creek Community School,New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.65738,-73.87406,57,24.3,0,80483.0,41.6,2024
+360012006484,Urban Assembly School For Collaborative Healthcare (The),New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.69299,-73.86911,79,23.5,0,80483.0,41.6,2024
+360012006724,East New York Arts And Civics High School (The),New York City Geographic District #19,Brooklyn,Kings (Brooklyn),NYC,40.66009,-73.88577,37,24.9,0,80483.0,41.6,2024
+360012105242,Teachers Preparatory High School,New York City Geographic District #23,Brooklyn,Kings (Brooklyn),NYC,40.6655,-73.9121,49,26.1,0,80483.0,41.6,2024
+360012105721,Brooklyn Collegiate: A College Board School,New York City Geographic District #23,Brooklyn,Kings (Brooklyn),NYC,40.67448,-73.91326,109,26.0,0,80483.0,41.6,2024
+360012105722,Frederick Douglass Academy Vii High School,New York City Geographic District #23,Brooklyn,Kings (Brooklyn),NYC,40.6655,-73.9121,61,26.1,0,80483.0,41.6,2024
+360012105997,Brooklyn Democracy Academy,New York City Geographic District #23,Brooklyn,Kings (Brooklyn),NYC,40.65571,-73.90675,56,26.0,0,80483.0,41.6,2024
+360012106064,Metropolitan Diploma Plus High School,New York City Geographic District #23,Brooklyn,Kings (Brooklyn),NYC,40.65571,-73.90675,66,26.0,0,80483.0,41.6,2024
+360012106078,Eagle Academy For Young Men Ii,New York City Geographic District #23,Brooklyn,Kings (Brooklyn),NYC,40.67812,-73.91589,108,26.1,0,80483.0,41.6,2024
+360012200954,Robert F Kennedy Community High School,New York City Geographic District #25,Flushing,Queens,NYC,40.7254,-73.8113,133,20.2,0,80483.0,41.6,2024
+360012201950,Flushing High School,New York City Geographic District #25,Flushing,Queens,NYC,40.7651,-73.8276,317,21.0,0,80483.0,41.6,2024
+360012202014,John Bowne High School,New York City Geographic District #25,Flushing,Queens,NYC,40.7387,-73.8243,560,20.8,0,80483.0,41.6,2024
+360012204485,Townsend Harris High School,New York City Geographic District #25,Flushing,Queens,NYC,40.735,-73.8213,376,20.7,0,80483.0,41.6,2024
+360012205503,Queens Academy High School,New York City Geographic District #25,Flushing,Queens,NYC,40.7657,-73.8284,88,21.0,0,80483.0,41.6,2024
+360012205727,Flushing International High School,New York City Geographic District #25,Flushing,Queens,NYC,40.7602,-73.8185,79,20.5,0,80483.0,41.6,2024
+360012205830,Queens School Of Inquiry (The),New York City Geographic District #25,Flushing,Queens,NYC,40.7242,-73.8091,87,20.1,0,80483.0,41.6,2024
+360012205869,World Journalism Preparatory:  A College Board School,New York City Geographic District #25,Flushing,Queens,NYC,40.7649,-73.7898,82,19.0,0,80483.0,41.6,2024
+360012205879,East-West School Of International Studies,New York City Geographic District #25,Flushing,Queens,NYC,40.7496,-73.8216,94,20.6,0,80483.0,41.6,2024
+360012205980,North Queens Community High School,New York City Geographic District #25,Flushing,Queens,NYC,40.72069,-73.81952,20,20.7,0,80483.0,41.6,2024
+360012206434,Veritas Academy,New York City Geographic District #25,Flushing,Queens,NYC,40.7649,-73.8268,149,20.9,0,80483.0,41.6,2024
+360012206435,Queens High School For Language Studies,New York City Geographic District #25,Flushing,Queens,NYC,40.7651,-73.8265,109,20.9,0,80483.0,41.6,2024
+360012301912,August Martin High School,New York City Geographic District #27,Jamaica,Queens,NYC,40.67493,-73.78308,146,19.4,0,80483.0,41.6,2024
+360012302013,John Adams High School,New York City Geographic District #27,Ozone Park,Queens,NYC,40.6787,-73.837,549,22.1,0,80483.0,41.6,2024
+360012302863,Richmond Hill High School,New York City Geographic District #27,Richmond Hill,Queens,NYC,40.695,-73.8335,375,21.7,0,80483.0,41.6,2024
+360012305730,Frederick Douglass Academy Vi High School,New York City Geographic District #27,Far Rockaway,Queens,NYC,40.6018,-73.7635,66,20.5,0,80483.0,41.6,2024
+360012305731,Channel View School For Research,New York City Geographic District #27,Rockaway Park,Queens,NYC,40.58661,-73.82346,201,23.8,0,80483.0,41.6,2024
+360012305831,Scholars' Academy,New York City Geographic District #27,Rockaway Park,Queens,NYC,40.5845,-73.8255,138,23.9,0,80483.0,41.6,2024
+360012305899,High School-Construction Trades Engineering & Architecture,New York City Geographic District #27,Ozone Park,Queens,NYC,40.6895,-73.8412,247,22.1,0,80483.0,41.6,2024
+360012305999,Queens High School For Information Research And Technology,New York City Geographic District #27,Far Rockaway,Queens,NYC,40.6018,-73.7635,129,20.5,0,80483.0,41.6,2024
+360012306047,Robert H Goddard Hs-Comm/Tech,New York City Geographic District #27,Ozone Park,Queens,NYC,40.6712,-73.8455,142,22.6,0,80483.0,41.6,2024
+360012306079,Academy Of Medical Technology - A College Board School,New York City Geographic District #27,Far Rockaway,Queens,NYC,40.6018,-73.7635,117,20.5,0,80483.0,41.6,2024
+360012306194,Rockaway Park High School For Environmental Sustainability,New York City Geographic District #27,Rockaway Park,Queens,NYC,40.58661,-73.82346,56,23.8,0,80483.0,41.6,2024
+360012306277,Rockaway Collegiate High School,New York City Geographic District #27,Rockaway Park,Queens,NYC,40.58661,-73.82346,78,23.8,0,80483.0,41.6,2024
+360012306437,Voyages Prep-South Queens,New York City Geographic District #27,Jamaica,Queens,NYC,40.67493,-73.78308,27,19.4,0,80483.0,41.6,2024
+360012306528,Epic High School - North,New York City Geographic District #27,South Richmond Hill,Queens,NYC,40.69293,-73.82912,105,21.5,0,80483.0,41.6,2024
+360012306535,Epic High School-South,New York City Geographic District #27,South Ozone Park,Queens,NYC,40.67538,-73.81663,97,21.1,0,80483.0,41.6,2024
+360012400426,Canisteo-Greenwood High School,Canisteo-Greenwood Csd,Canisteo,,Rest of NYS,42.2656,-77.6093,87,240.6,0,63400.0,19.6,2024
+360012504241,Eastport-South Manor Junior Senior High School,Eastport-South Manor Csd,Manorville,Suffolk,Long Island,40.8311,-72.8237,272,32.1,0,137523.0,34.9,2024
+360012706487,Mohawk Valley Psychiatric Center For Children & Youth,New York State Office Mental Health (Omh),Utica,,Rest of NYS,43.10028,-75.26036,4,187.5,0,52484.0,22.4,2024
+360012706505,Elmira Psychiatric Center,New York State Office Mental Health (Omh),Elmira,,Rest of NYS,42.09088,-76.79472,1,197.7,0,55578.0,21.6,2024
+360012706521,Saint Lawrence Psychiatric Center Children & Youth Services,New York State Office Mental Health (Omh),Ogdensburg,,Rest of NYS,44.72536,-75.43622,2,292.7,0,64423.0,17.9,2024
+360013106465,Highland Residential Center,New York State Office Of Children And Family Services (Ocfs),Highland,,Rest of NYS,41.76101,-73.98354,7,75.3,0,91682.0,44.3,2024
+360013106472,Maccormick Secure Center,New York State Office Of Children And Family Services (Ocfs),Brooktondale,,Rest of NYS,42.32696,-76.31864,5,185.0,0,71623.0,69.7,2024
+360013106475,Goshen Secure Center,New York State Office Of Children And Family Services (Ocfs),Goshen,,Rest of NYS,41.36539,-74.38548,6,65.4,0,116029.0,40.4,2024
+360013106497,Industry Limited Secure School,New York State Office Of Children And Family Services (Ocfs),Rush,,Rest of NYS,43.00234,-77.71813,16,270.2,0,84376.0,44.8,2024
+360013106513,Taberg Residential Center,New York State Office Of Children And Family Services (Ocfs),Taberg,,Rest of NYS,43.3457,-75.66843,3,212.8,0,77592.0,20.9,2024
+360013106514,Finger Lakes Residential Center,New York State Office Of Children And Family Services (Ocfs),Lansing,,Rest of NYS,42.54656,-76.49706,5,201.3,0,100603.0,58.3,2024
+360013106519,Brookwood Secure Center For Youth,New York State Office Of Children And Family Services (Ocfs),Claverack,,Rest of NYS,42.21146,-73.75576,4,102.0,0,69574.0,35.6,2024
+360013106699,Harriet Tubman Residential Center,New York State Office Of Children And Family Services (Ocfs),Auburn,,Rest of NYS,42.9458,-76.50335,1,219.2,0,57473.0,25.5,2024
+360013500806,Ps 373 Brooklyn Transition Center,Nyc Special Schools - District 75,Brooklyn,Kings (Brooklyn),NYC,40.6992,-73.9451,1,27.4,0,80483.0,41.6,2024
+360013501923,Ps 721 Stephen Mcsweeney School,Nyc Special Schools - District 75,Bronx,Bronx,NYC,40.8427,-73.8389,9,22.4,0,80483.0,41.6,2024
+360013501926,Ps 811 Connie Lekas School,Nyc Special Schools - District 75,Brooklyn,Kings (Brooklyn),NYC,40.5911,-73.9388,2,29.1,0,80483.0,41.6,2024
+360013502026,Ps 721 Manhattan Occupational Training Center,Nyc Special Schools - District 75,New York,New York (Manhattan),NYC,40.7291,-74.0062,4,30.4,0,80483.0,41.6,2024
+360013502079,Ps 12 Lewis And Clark School,Nyc Special Schools - District 75,Bronx,Bronx,NYC,40.84039,-73.84442,3,22.6,0,80483.0,41.6,2024
+360013502827,Ps 371 Lillian L Rashkis,Nyc Special Schools - District 75,Brooklyn,Kings (Brooklyn),NYC,40.6542,-74.0053,25,31.1,0,80483.0,41.6,2024
+360013502844,Ps 811,Nyc Special Schools - District 75,Bronx,Bronx,NYC,40.8308,-73.8871,23,24.6,0,80483.0,41.6,2024
+360013502859,John F Kennedy Jr School,Nyc Special Schools - District 75,Elmhurst,Queens,NYC,40.7358,-73.868,6,23.1,0,80483.0,41.6,2024
+360013502864,Richard H Hungerford School (The),Nyc Special Schools - District 75,Staten Island,Richmond (Staten Island),NYC,40.60905,-74.10435,1,36.9,0,80483.0,41.6,2024
+360013502870,Manhattan School For Career Development,Nyc Special Schools - District 75,New York,New York (Manhattan),NYC,40.7257,-73.9879,21,29.4,0,80483.0,41.6,2024
+360013504319,Ps 753 School For Career Development,Nyc Special Schools - District 75,Brooklyn,Kings (Brooklyn),NYC,40.68265,-73.96907,31,28.8,0,80483.0,41.6,2024
+360013504481,Queens Transition Center,Nyc Special Schools - District 75,Jamaica,Queens,NYC,40.6837,-73.8012,22,20.2,0,80483.0,41.6,2024
+360013504521,Ps 176,Nyc Special Schools - District 75,Bronx,Bronx,NYC,40.87513,-73.83325,24,22.8,0,80483.0,41.6,2024
+360013504522,Jm Rapport School For Career Development,Nyc Special Schools - District 75,Bronx,Bronx,NYC,40.81115,-73.90954,9,25.5,0,80483.0,41.6,2024
+360015101916,High School Of Telecommunication Arts And Technology,New York City Geographic District #20,Brooklyn,Kings (Brooklyn),NYC,40.6368,-74.0234,275,32.3,0,80483.0,41.6,2024
+360015101947,Franklin Delano Roosevelt High School,New York City Geographic District #20,Brooklyn,Kings (Brooklyn),NYC,40.6212,-73.9826,712,30.5,0,80483.0,41.6,2024
+360015101952,Fort Hamilton High School,New York City Geographic District #20,Brooklyn,Kings (Brooklyn),NYC,40.6274,-74.0389,874,33.2,0,80483.0,41.6,2024
+360015102036,New Utrecht High School,New York City Geographic District #20,Brooklyn,Kings (Brooklyn),NYC,40.6136,-74.0031,654,31.7,0,80483.0,41.6,2024
+360015105955,Urban Assembly School For Leadership And Empowerment,New York City Geographic District #20,Brooklyn,Kings (Brooklyn),NYC,40.6348,-73.982,84,30.2,0,80483.0,41.6,2024
+360015201906,Abraham Lincoln High School,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.58237,-73.96808,535,30.7,0,80483.0,41.6,2024
+360015201943,Edward R Murrow High School,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.6199,-73.959,716,29.4,0,80483.0,41.6,2024
+360015202888,William E Grady Career And Technical Education High School,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.58332,-73.96347,129,30.5,0,80483.0,41.6,2024
+360015203107,Brooklyn Studio Secondary School,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.6049,-73.9947,129,31.5,0,80483.0,41.6,2024
+360015204312,John Dewey High School,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.5877,-73.9816,510,31.3,0,80483.0,41.6,2024
+360015205823,International High School At Lafayette,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.59381,-73.98583,98,31.3,0,80483.0,41.6,2024
+360015205826,Rachel Carson High School For Coastal Studies,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.58271,-73.9722,136,30.9,0,80483.0,41.6,2024
+360015205827,High School Of Sports Management,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.593,-73.9861,105,31.3,0,80483.0,41.6,2024
+360015205926,Kingsborough Early College School,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.593,-73.9861,112,31.3,0,80483.0,41.6,2024
+360015205940,Life Academy High School For Film And Music,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.593,-73.9861,61,31.3,0,80483.0,41.6,2024
+360015205941,Leaders High School,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.593,-73.9861,99,31.3,0,80483.0,41.6,2024
+360015205942,Liberation Diploma Plus,New York City Geographic District #21,Brooklyn,Kings (Brooklyn),NYC,40.5771,-73.9857,49,31.7,0,80483.0,41.6,2024
+360015300829,Brooklyn College Academy,New York City Geographic District #22,Brooklyn,Kings (Brooklyn),NYC,40.6492,-73.9719,146,29.5,0,80483.0,41.6,2024
+360015300871,Leon M Goldstein High School For The Sciences,New York City Geographic District #22,Brooklyn,Kings (Brooklyn),NYC,40.5804,-73.935,212,29.2,0,80483.0,41.6,2024
+360015302009,James Madison High School,New York City Geographic District #22,Brooklyn,Kings (Brooklyn),NYC,40.61,-73.9479,804,29.1,0,80483.0,41.6,2024
+360015302032,Midwood High School,New York City Geographic District #22,Brooklyn,Kings (Brooklyn),NYC,40.6328,-73.9524,919,28.8,0,80483.0,41.6,2024
+360015306422,Origins High School,New York City Geographic District #22,Brooklyn,Kings (Brooklyn),NYC,40.59356,-73.9367,112,28.9,0,80483.0,41.6,2024
+360015306423,Professional Pathways High School,New York City Geographic District #22,Brooklyn,Kings (Brooklyn),NYC,40.59356,-73.9367,63,28.9,0,80483.0,41.6,2024
+360015805847,Democracy Preparatory Charter School,Democracy Preparatory Charter School,New York,New York (Manhattan),NYC,40.81329,-73.93777,101,27.0,1,80483.0,41.6,2024
+360016305923,International Leadership Charter  High School,International Leadership Charter  High School,Bronx,Bronx,NYC,40.881,-73.90927,66,26.7,1,80483.0,41.6,2024
+360016705891,New Heights Academy Charter School,New Heights Academy Charter School,New York,New York (Manhattan),NYC,40.8288,-73.9454,102,27.6,1,80483.0,41.6,2024
+360094505946,Green Tech High Charter School,Green Tech High Charter School,Albany,,Rest of NYS,42.64254,-73.77092,60,131.5,1,61986.0,45.3,2024
+360094806058,Northside Charter High School,Northside Charter High School,Brooklyn,Kings (Brooklyn),NYC,40.71973,-73.94835,91,27.4,1,80483.0,41.6,2024
+360095906073,Nyc Charter Hs - Aeci,Nyc Charter Hs - Aeci,Bronx,Bronx,NYC,40.82188,-73.9106,98,25.7,1,80483.0,41.6,2024
+360096306039,University Prep Charter High School,University Prep Charter High School,Bronx,Bronx,NYC,40.81482,-73.91209,87,25.7,1,80483.0,41.6,2024
+360099006102,New Roots Charter School,New Roots Charter School,Ithaca,,Rest of NYS,42.44018,-76.49928,40,197.1,1,71623.0,69.7,2024
+360099806114,Summit Academy Charter School,Summit Academy Charter School,Brooklyn,Kings (Brooklyn),NYC,40.67762,-74.00483,39,30.7,1,80483.0,41.6,2024
+360100606202,Albany Leadership Charter School For Girls,Albany Leadership Charter School For Girls,Albany,,Rest of NYS,42.64666,-73.77711,55,131.9,1,61986.0,45.3,2024
+360100806204,University Preparatory Charter School For Young Men,University Preparatory Charter School For Young Men,Rochester,,Rest of NYS,43.18936,-77.62919,93,274.0,1,47213.0,30.0,2024
+360102206239,Health Sciences Charter School,Health Sciences Charter School,Buffalo,,Rest of NYS,42.90907,-78.86511,91,317.6,1,50041.0,31.2,2024
+360102706234,Dr Richard Izquierdo Health And Science Charter School,Dr Richard Izquierdo Health And Science Charter School,Bronx,Bronx,NYC,40.8273,-73.9002,97,25.3,1,80483.0,41.6,2024
+360103606225,Innovation Charter High School,Innovation Charter High School,New York,New York (Manhattan),NYC,40.78533,-73.94237,84,27.1,1,80483.0,41.6,2024
+360104106263,United Charter High School For The Humanities,United Charter High School For The Humanities,Bronx,Bronx,NYC,40.87785,-73.91355,79,26.8,1,80483.0,41.6,2024
+360104306268,Broome Street Academy Charter High School,Broome Street Academy Charter High School,New York,New York (Manhattan),NYC,40.72414,-74.00507,107,30.3,1,80483.0,41.6,2024
+360104706254,United Charter High School For Advanced Math And Science,United Charter High School For Advanced Math And Science,Bronx,Bronx,NYC,40.87785,-73.91355,94,26.8,1,80483.0,41.6,2024
+360105706324,Urban Dove Team Charter School Iv,Urban Dove Team Charter School Iv,New York,New York (Manhattan),NYC,40.80149,-73.93512,151,26.8,1,80483.0,41.6,2024
+360106106343,New Dawn Charter High School,New Dawn Charter High School,Brooklyn,Kings (Brooklyn),NYC,40.68304,-73.99044,29,29.9,1,80483.0,41.6,2024
+360106506342,Urban Dove Team Charter School,Urban Dove Team Charter School,Brooklyn,Kings (Brooklyn),NYC,40.62247,-73.95498,124,29.1,1,80483.0,41.6,2024
+360106706319,Urban Dove Team Charter School Iii,Urban Dove Team Charter School Iii,Astoria,Queens,NYC,40.76153,-73.91944,31,25.8,1,80483.0,41.6,2024
+360107206365,United Charter High School For Advanced Math And Science Ii,United Charter High School For Advanced Math And Science Ii,Bronx,Bronx,NYC,40.82185,-73.9029,104,25.3,1,80483.0,41.6,2024
+360107306320,United Charter High School For The Humanities Ii,United Charter High School For The Humanities Ii,Bronx,Bronx,NYC,40.82185,-73.9029,89,25.3,1,80483.0,41.6,2024
+360108006316,Young Women'S College Prep Cs,Young Women'S College Prep Cs,Rochester,,Rest of NYS,43.2031,-77.67116,64,276.3,1,76363.0,29.9,2024
+360108506376,Great Oaks Kathleen Sherry Charter School,Great Oaks Kathleen Sherry Charter School,New York,New York (Manhattan),NYC,40.73078,-74.00296,55,30.2,1,80483.0,41.6,2024
+360108701283,Central Valley Academy,Central Valley Csd At Ilion-Mohawk,Ilion,,Rest of NYS,43.00862,-75.03874,135,176.4,0,67632.0,23.3,2024
+360108806425,United Charter High School For Advanced Math And Science Iii,United Charter High School For Advanced Math And Science Iii,Brooklyn,Kings (Brooklyn),NYC,40.59356,-73.9367,77,28.9,1,80483.0,41.6,2024
+360109306429,Math Engineering And Science Academy Charter High School,Math Engineering And Science Academy Charter High School,Brooklyn,Kings (Brooklyn),NYC,40.69553,-73.91541,140,25.9,1,80483.0,41.6,2024
+360109406404,Unity Preparatory Charter School Of Brooklyn,Unity Preparatory Charter School Of Brooklyn,Brooklyn,Kings (Brooklyn),NYC,40.6863,-73.941,64,27.3,1,80483.0,41.6,2024
+360110703789,Oppenheim-Ephratah-St Johnsville Junior/Senior High School,Oppenheim-Ephratah-St. Johnsville Csd,St Johnsville,,Rest of NYS,43.00122,-74.67615,49,167.9,0,58813.0,17.5,2024
+360111106493,Brooklyn Laboratory Charter School,Brooklyn Laboratory Charter School,Brooklyn,Kings (Brooklyn),NYC,40.70045,-73.98742,143,29.6,1,80483.0,41.6,2024
+360111706470,Vertus Charter School,Vertus Charter School,Rochester,,Rest of NYS,43.15451,-77.56851,68,270.1,1,47213.0,30.0,2024
+360111906495,American Dream Charter School,American Dream Charter School,Bronx,Bronx,NYC,40.80931,-73.90978,66,25.5,1,80483.0,41.6,2024
+360113006565,New Ventures Charter School,New Ventures Charter School,Staten Island,Richmond (Staten Island),NYC,40.60548,-74.17962,74,40.8,1,80483.0,41.6,2024
+360113306569,Charter High School For Law And Social Justice,Charter High School For Law And Social Justice,Bronx,Bronx,NYC,40.85362,-73.91178,117,26.3,1,80483.0,41.6,2024
+360113606549,United Charter High School For Advanced Math And Science Iv,United Charter High School For Advanced Math And Science Iv,Jamaica,Queens,NYC,40.67493,-73.78308,106,19.4,1,80483.0,41.6,2024
+360113806563,Atmosphere Academy Public Charter School,Atmosphere Academy Public Charter School,Bronx,New York (Manhattan),NYC,40.8751,-73.9102,65,26.6,1,80483.0,41.6,2024
+360114406597,Capital Preparatory (Cp) Harlem Charter School,Capital Preparatory (Cp) Harlem Charter School,New York,New York (Manhattan),NYC,40.8084,-73.93837,27,27.0,1,80483.0,41.6,2024
+360114706595,South Bronx Community Charter High School,South Bronx Community Charter High School,Bronx,Bronx,NYC,40.82887,-73.90799,121,25.7,1,80483.0,41.6,2024
+360115806600,Legacy College Preparatory Charter School,Legacy College Preparatory Charter School,Bronx,Bronx,NYC,40.81313,-73.91949,100,26.1,1,80483.0,41.6,2024
+360116006622,Brooklyn Emerging Leaders Academy Charter School,Brooklyn Emerging Leaders Academy Charter School,Brooklyn,Kings (Brooklyn),NYC,40.69127,-73.93345,65,26.9,1,80483.0,41.6,2024
+360116206621,United Charter High School For The Humanities Iv,United Charter High School For The Humanities Iv,Rockaway Park,Queens,NYC,40.58661,-73.82346,55,23.8,1,80483.0,41.6,2024
+360117406658,Ontech Charter High School,Ontech Charter High School,Syracuse,,Rest of NYS,43.054,-76.19281,75,213.4,1,47819.0,31.2,2024
+360117906664,Early College Charter School,Early College Charter School,Staten Island,Richmond (Staten Island),NYC,40.60448,-74.18074,41,40.9,1,80483.0,41.6,2024
+360118206634,Urban Assembly Charter School For Computer Science,Urban Assembly Charter School For Computer Science,Bronx,Bronx,NYC,40.81049,-73.90839,107,25.5,1,80483.0,41.6,2024
+360118706628,Urban Dove Team Charter School Ii,Urban Dove Team Charter School Ii,Bronx,Bronx,NYC,40.81571,-73.90358,103,25.3,1,80483.0,41.6,2024
+360118900804,Mountain View Campus,Boquet Valley Csd,Elizabethtown,,Rest of NYS,44.21307,-73.59604,23,239.0,0,70000.0,32.7,2024
+360119506687,Aeci Ii:  Nyc Charter Hs,Aeci Ii:  Nyc Charter Hs,Bronx,Bronx,NYC,40.83679,-73.91749,111,26.3,1,80483.0,41.6,2024
+360121106692,New Dawn Charter High School Ii,New Dawn Charter High School Ii,Jamaica,Queens,NYC,40.70597,-73.79939,72,19.8,1,80483.0,41.6,2024
+360122906737,E Monroe New Renaissance Basketball,E Monroe New Renaissance Basketball,Bronx,Bronx,NYC,40.84537,-73.82722,91,21.8,1,80483.0,41.6,2024
+360234000006,South Jefferson High School,South Jefferson Central School District,Adams,,Rest of NYS,43.8284,-76.0169,143,250.3,0,77284.0,25.0,2024
+360237000007,Addison Middle/High School,Addison Central School District,Addison,,Rest of NYS,42.1054,-77.2323,73,218.5,0,61799.0,13.6,2024
+360240000011,Afton Junior/Senior High School,Afton Central School District,Afton,,Rest of NYS,42.2301,-75.5284,37,149.2,0,60758.0,13.9,2024
+360243000013,Akron High School,Akron Central School District,Akron,,Rest of NYS,43.0245,-78.4897,112,304.4,0,73929.0,28.8,2024
+360246000014,Albany High School,Albany City School District,Albany,,Rest of NYS,42.6665,-73.7824,701,133.3,0,61986.0,45.3,2024
+360252000033,Charles D'Amico High School,Albion Central School District,Albion,,Rest of NYS,43.23972,-78.1838,122,298.9,0,59188.0,15.3,2024
+360255000039,Alden Senior High School,Alden Central School District,Alden,,Rest of NYS,42.90408,-78.49688,127,300.8,0,92675.0,22.2,2024
+360258000043,Alexander Middle School-High School,Alexander Central School District,Alexander,,Rest of NYS,42.9011,-78.2606,45,290.1,0,92176.0,19.8,2024
+360267004333,Alexandria Central High School,Alexandria Central School District,Alexandria Bay,,Rest of NYS,44.33607,-75.90974,41,277.9,0,85000.0,31.9,2024
+360270000046,Alfred-Almond Junior-Senior High School,Alfred-Almond Central School District,Almond,,Rest of NYS,42.29518,-77.75049,40,248.1,0,56500.0,45.0,2024
+360273004430,Windsor Central High School,Windsor Central School District,Windsor,,Rest of NYS,42.06617,-75.643,112,146.4,0,64864.0,21.6,2024
+360282000055,Altmar-Parish-Williamstown Jr/Sr High School,Altmar-Parish-Williamstown Central School District,Parish,,Rest of NYS,43.44368,-76.05332,76,229.5,0,63517.0,14.6,2024
+360292000061,Amherst Central High School,Amherst Central School District,Amherst,,Rest of NYS,42.9624,-78.7904,232,315.8,0,98247.0,63.1,2024
+360294000063,Amityville Memorial High School,Amityville Union Free School District,Amityville,Suffolk,Long Island,40.67045,-73.41163,298,5.8,0,109239.0,38.3,2024
+360297000068,Amsterdam High School,Amsterdam City School District,Amsterdam,,Rest of NYS,42.9642,-74.1765,264,157.4,0,62002.0,24.5,2024
+360318000080,Ardsley High School,Ardsley Union Free School District,Ardsley,,Rest of NYS,41.0215,-73.8324,195,28.1,0,238750.0,77.1,2024
+360321000083,Argyle Junior/Senior High School,Argyle Central School District,Argyle,,Rest of NYS,43.2412,-73.4848,35,171.7,0,85273.0,27.5,2024
+360327000088,Arlington High School,Arlington Central School District,Lagrangeville,,Rest of NYS,41.6738,-73.79622,636,66.3,0,110860.0,40.8,2024
+360342000099,Attica Senior High School,Attica Central School District,Attica,,Rest of NYS,42.8608,-78.2615,87,288.8,0,78011.0,13.9,2024
+360348000101,Auburn High School,Auburn City School District,Auburn,,Rest of NYS,42.9102,-76.5499,251,219.3,0,57473.0,25.5,2024
+360366000119,Avon High School,Avon Central School District,Avon,,Rest of NYS,42.90502,-77.73798,78,267.4,0,74743.0,34.9,2024
+360372000121,Babylon Junior-Senior High School,Babylon Union Free School District,Babylon,Suffolk,Long Island,40.699,-73.3252,110,6.6,0,138142.0,52.6,2024
+360381000123,Bainbridge-Guilford High School,Bainbridge-Guilford Central School District,Bainbridge,,Rest of NYS,42.2941,-75.4845,62,150.6,0,62468.0,21.2,2024
+360384000128,Baldwin Senior High School,Baldwin Union Free School District,Baldwin,Nassau,Long Island,40.6674,-73.6052,344,11.1,0,145167.0,44.6,2024
+360387000140,Charles W Baker High School,Baldwinsville Central School District,Baldwinsville,,Rest of NYS,43.16359,-76.33312,416,223.7,0,89763.0,44.7,2024
+360393000149,Ballston Spa Senior High School,Ballston Spa Central School District,Ballston Spa,,Rest of NYS,42.9908,-73.8561,333,156.0,0,104545.0,43.6,2024
+360399000156,Batavia High School,Batavia City School District,Batavia,,Rest of NYS,43.0126,-78.1798,181,290.4,0,61215.0,24.0,2024
+360405000163,Haverling Senior High School,Bath Central School District,Bath,,Rest of NYS,42.3402,-77.3235,103,229.7,0,49512.0,17.4,2024
+360408000166,Bay Shore Senior High School,Bay Shore Union Free School District,Bay Shore,Suffolk,Long Island,40.7315,-73.2544,426,9.3,0,117895.0,35.0,2024
+360411000173,Bayport-Blue Point High School,Bayport-Blue Point Union Free School District,Bayport,Suffolk,Long Island,40.7429,-73.0552,160,19.6,0,150709.0,54.9,2024
+360414000177,Beacon High School,Beacon City School District,Beacon,,Rest of NYS,41.5145,-73.9635,200,59.4,0,94958.0,45.2,2024
+360420004504,Beaver River Senior High School,Beaver River Central School District,Beaver Falls,,Rest of NYS,43.8806,-75.437,59,239.2,0,65908.0,20.6,2024
+360429000185,Beekmantown High School,Beekmantown Central School District,West Chazy,,Rest of NYS,44.77292,-73.49076,125,277.6,0,77908.0,22.3,2024
+360453000201,Maple Grove Junior/Senior High School,Bemus Point Central School District,Bemus Point,,Rest of NYS,42.1611,-79.3232,45,321.0,0,86681.0,44.8,2024
+360462000203,Berlin Middle School/High School,Berlin Central School District,Cherry Plain,,Rest of NYS,42.63784,-73.35785,45,130.1,0,87758.0,28.4,2024
+360465000208,Berne-Knox-Westerlo Junior-Senior High School,Berne-Knox-Westerlo Central School District,Berne,,Rest of NYS,42.6257,-74.143,53,134.4,0,108226.0,35.3,2024
+360471000211,Bethlehem Central Senior High School,Bethlehem Central School District,Delmar,,Rest of NYS,42.61235,-73.85672,332,130.2,0,131545.0,67.8,2024
+360474000217,Bethpage Senior High School,Bethpage Union Free School District,Bethpage,Nassau,Long Island,40.75501,-73.483,254,2.9,0,135313.0,46.0,2024
+360475704757,Gilbertsville-Mount Upton Junior-Senior High School,Gilbertsville-Mount Upton Central School District,Gilbertsville,,Rest of NYS,42.445,-75.3471,19,153.3,0,68309.0,32.3,2024
+360487004380,Binghamton High School,Binghamton City School District,Binghamton,,Rest of NYS,42.0984,-75.9192,293,159.2,0,46467.0,31.6,2024
+360492000237,Bloomfield High School,East Bloomfield Central School District,Bloomfield,,Rest of NYS,42.8975,-77.4274,68,254.0,0,74293.0,30.5,2024
+360504000241,Adirondack High School,Adirondack Central School District,Boonville,,Rest of NYS,43.4794,-75.3505,92,212.5,0,75360.0,18.9,2024
+360528004433,Brentwood High School,Brentwood Union Free School District,Brentwood,Suffolk,Long Island,40.77436,-73.2543,1601,9.2,0,121421.0,17.3,2024
+360531000264,Brewster High School,Brewster Central School District,Brewster,,Rest of NYS,41.44239,-73.60349,296,48.4,0,107293.0,41.0,2024
+360534000268,Briarcliff High School,Briarcliff Manor Union Free School District,Briarcliff Manor,,Rest of NYS,41.1344,-73.812,127,33.0,0,250001.0,77.5,2024
+360546000272,Brighton High School,Brighton Central School District,Rochester,,Rest of NYS,43.1236,-77.5663,273,268.7,0,99020.0,73.5,2024
+360558000285,Brockport High School,Brockport Central School District,Brockport,,Rest of NYS,43.20462,-77.95403,269,288.0,0,75725.0,33.0,2024
+360561000289,Brocton Middle High School,Brocton Central School District,Brocton,,Rest of NYS,42.3831,-79.4523,46,331.8,0,62644.0,24.3,2024
+360564000291,Bronxville High School,Bronxville Union Free School District,Bronxville,,Rest of NYS,40.9376,-73.8308,130,24.6,0,215815.0,78.0,2024
+360582000294,Brushton-Moira High School,Brushton-Moira Central School District,Brushton,,Rest of NYS,44.8251,-74.5189,66,286.6,0,67000.0,18.9,2024
+360585000297,Buffalo Academy For The Visual & Performing Arts,Buffalo City School District,Buffalo,,Rest of NYS,42.9145,-78.8605,101,317.5,0,50041.0,31.2,2024
+360585000301,Burgard High School,Buffalo City School District,Buffalo,,Rest of NYS,42.9295,-78.8362,99,316.9,0,50041.0,31.2,2024
+360585000307,Emerson School Of Hospitality,Buffalo City School District,Buffalo,,Rest of NYS,42.89042,-78.8759,62,317.5,0,50041.0,31.2,2024
+360585000308,City Honors School,Buffalo City School District,Buffalo,,Rest of NYS,42.903,-78.8606,138,317.2,0,50041.0,31.2,2024
+360585000311,Hutchinson Central Technical High School,Buffalo City School District,Buffalo,,Rest of NYS,42.8918,-78.8788,278,317.7,0,50041.0,31.2,2024
+360585000315,Mckinley Vocational High School,Buffalo City School District,Buffalo,,Rest of NYS,42.9381,-78.8798,233,319.1,0,50041.0,31.2,2024
+360585000348,Frederick Olmsted #156,Buffalo City School District,Buffalo,,Rest of NYS,42.93154,-78.8099,116,315.8,0,50041.0,31.2,2024
+360585000378,South Park High School,Buffalo City School District,Buffalo,,Rest of NYS,42.85296,-78.82436,173,314.0,0,50041.0,31.2,2024
+360585003275,Leonardo Da Vinci High School,Buffalo City School District,Buffalo,,Rest of NYS,42.9109,-78.85895,69,317.3,0,50041.0,31.2,2024
+360585005857,Math Science Technology Preparatory School At 197,Buffalo City School District,Buffalo,,Rest of NYS,42.92243,-78.83243,102,316.5,0,50041.0,31.2,2024
+360585005939,International Preparatory School (The),Buffalo City School District,Buffalo,,Rest of NYS,42.90412,-78.88544,144,318.4,0,50041.0,31.2,2024
+360585006262,Academy School,Buffalo City School District,Buffalo,,Rest of NYS,42.95638,-78.84156,10,318.0,0,50041.0,31.2,2024
+360585006353,Middle Early College High School,Buffalo City School District,Buffalo,,Rest of NYS,42.94398,-78.83268,69,317.2,0,50041.0,31.2,2024
+360585006593,Lafayette International School,Buffalo City School District,Buffalo,,Rest of NYS,42.92086,-78.88473,105,318.8,0,50041.0,31.2,2024
+360585006594,East Community School,Buffalo City School District,Buffalo,,Rest of NYS,42.90748,-78.83623,73,316.2,0,50041.0,31.2,2024
+360585006609,Riverside Academy High School,Buffalo City School District,Buffalo,,Rest of NYS,42.94645,-78.90556,61,320.6,0,50041.0,31.2,2024
+360585006611,Lewis J Bennett High School Of Innovative Technolgy,Buffalo City School District,Buffalo,,Rest of NYS,42.94398,-78.83268,83,317.2,0,50041.0,31.2,2024
+360585006632,Pathways Academy,Buffalo City School District,Buffalo,,Rest of NYS,42.90778,-78.83645,67,316.2,0,50041.0,31.2,2024
+360585006643,Buffalo School Of Culinary Arts And Hospitality Management,Buffalo City School District,Buffalo,,Rest of NYS,42.88947,-78.87625,98,317.5,0,50041.0,31.2,2024
+360585006685,Erie County Detention Facility,Buffalo City School District,Buffalo,,Rest of NYS,42.91539,-78.83574,4,316.4,0,50041.0,31.2,2024
+360585006689,Research Laboratory Hs-Bioinformatic,Buffalo City School District,Buffalo,,Rest of NYS,42.93593,-78.84208,39,317.3,0,50041.0,31.2,2024
+360594000384,Burnt Hills-Ballston Lake Senior High School,Burnt Hills-Ballston Lake Central School District,Burnt Hills,,Rest of NYS,42.91224,-73.89199,227,150.9,0,114053.0,50.6,2024
+360606000389,Byram Hills High School,Byram Hills Central School District,Armonk,,Rest of NYS,41.1346,-73.6898,196,29.6,0,247344.0,81.2,2024
+360609000394,Byron-Bergen Junior/Senior High School,Byron-Bergen Central School District,Bergen,,Rest of NYS,43.0783,-78.0033,67,285.2,0,74643.0,24.1,2024
+360616000396,Cairo-Durham High School,Cairo-Durham Central School District,Cairo,,Rest of NYS,42.34073,-74.06241,81,114.3,0,72201.0,25.5,2024
+360618000399,Caledonia-Mumford Middle/High School,Caledonia-Mumford Central School District,Caledonia,,Rest of NYS,42.9837,-77.8532,51,275.3,0,82996.0,38.5,2024
+360621000401,Cambridge Junior-Senior High School,Cambridge Central School District,Cambridge,,Rest of NYS,43.022,-73.3768,54,156.6,0,80810.0,31.5,2024
+360624000405,Camden Senior High School,Camden Central School District,Camden,,Rest of NYS,43.3464,-75.7557,173,215.3,0,77592.0,20.9,2024
+360630000411,Canajoharie Senior High School,Canajoharie Central School District,Canajoharie,,Rest of NYS,42.8961,-74.5612,65,159.0,0,79524.0,23.2,2024
+360633000414,Canandaigua Academy,Canandaigua City School District,Canandaigua,,Rest of NYS,42.9092,-77.2747,257,248.1,0,85007.0,41.8,2024
+360639000419,Canastota High School,Canastota Central School District,Canastota,,Rest of NYS,43.08372,-75.7468,107,200.4,0,80506.0,21.1,2024
+360642000424,Candor Junior-Senior High School,Candor Central School District,Candor,,Rest of NYS,42.2291,-76.3371,52,182.0,0,51739.0,21.8,2024
+360647000428,H C Williams Senior High School,Canton Central School District,Canton,,Rest of NYS,44.6065,-75.1693,79,280.5,0,73482.0,41.7,2024
+360650000434,Spackenkill High School,Spackenkill Union Free School District,Poughkeepsie,,Rest of NYS,41.6586,-73.912,137,67.3,0,112835.0,53.4,2024
+360654000435,Carle Place Middle Senior High School,Carle Place Union Free School District,Carle Place,Nassau,Long Island,40.7553,-73.6059,98,9.3,0,147045.0,48.4,2024
+360657000438,Carmel High School,Carmel Central School District,Carmel,,Rest of NYS,41.42733,-73.67642,339,48.2,0,115117.0,41.8,2024
+360663000446,Carthage Senior High School,Carthage Central School District,Carthage,,Rest of NYS,43.98701,-75.64549,201,250.4,0,67317.0,25.3,2024
+360666000451,Cassadaga Valley Middle/High School,Cassadaga Valley Central School District,Sinclairville,,Rest of NYS,42.25459,-79.28402,49,320.9,0,61890.0,22.9,2024
+360669000455,Cato-Meridian Junior-Senior High School,Cato-Meridian Central School District,Cato,,Rest of NYS,43.17099,-76.54748,66,231.6,0,90368.0,20.8,2024
+360672000459,Catskill Senior High School,Catskill Central School District,Catskill,,Rest of NYS,42.21889,-73.87004,94,103.7,0,70524.0,32.4,2024
+360678000466,Cazenovia High School,Cazenovia Central School District,Cazenovia,,Rest of NYS,42.9342,-75.8585,109,195.9,0,96492.0,50.6,2024
+360684000470,Center Moriches High School,Center Moriches Union Free School District,Center Moriches,Suffolk,Long Island,40.8055,-72.8053,131,32.9,0,165063.0,42.3,2024
+360687000473,Central Islip Senior High School,Central Islip Union Free School District,Central Islip,Suffolk,Long Island,40.7982,-73.2059,739,12.1,0,114283.0,20.5,2024
+360690000485,Paul V Moore High School,Central Square Central School District,Central Square,,Rest of NYS,43.2818,-76.15021,254,223.8,0,87684.0,25.5,2024
+360699000488,Horace Greeley High School,Chappaqua Central School District,Chappaqua,,Rest of NYS,41.1754,-73.7573,271,33.8,0,250001.0,85.5,2024
+360702000494,Grand Island Senior High School,Grand Island Central School District,Grand Island,,Rest of NYS,43.0372,-78.9334,209,324.6,0,115991.0,46.5,2024
+360708000498,Chateaugay High School,Chateaugay Central School District,Chateaugay,,Rest of NYS,44.92923,-74.07832,39,290.3,0,76968.0,22.7,2024
+360711000500,Chatham High School,Chatham Central School District,Chatham,,Rest of NYS,42.3607,-73.6097,70,111.3,0,96744.0,50.8,2024
+360717000507,Chazy Central Rural Junior-Senior High School,Chazy Union Free School District,Chazy,,Rest of NYS,44.8864,-73.4331,35,285.5,0,90875.0,27.8,2024
+360723000509,Cheektowaga High School,Cheektowaga Central School District,Cheektowaga,,Rest of NYS,42.9114,-78.7566,174,312.7,0,60348.0,30.1,2024
+360726000513,Chenango Forks High School,Chenango Forks Central School District,Binghamton,,Rest of NYS,42.193,-75.8552,115,160.4,0,79587.0,28.8,2024
+360729000517,Chenango Valley High School,Chenango Valley Central School District,Binghamton,,Rest of NYS,42.1626,-75.87249,128,159.8,0,78078.0,28.7,2024
+360732000524,Westhill High School,Westhill Central School District,Syracuse,,Rest of NYS,43.0301,-76.2023,136,212.5,0,98848.0,48.7,2024
+360738000527,Chester Academy-Middle/High School,Chester Union Free School District,Chester,,Rest of NYS,41.369,-74.2771,72,61.4,0,105509.0,40.3,2024
+360747000531,Chittenango High School,Chittenango Central School District,Chittenango,,Rest of NYS,43.04469,-75.87311,155,202.2,0,79519.0,31.0,2024
+360753000536,Churchville-Chili Senior High School,Churchville-Chili Central School District,Churchville,,Rest of NYS,43.1186,-77.8336,287,279.6,0,87383.0,40.1,2024
+360756000540,Cincinnatus High School,Cincinnatus Central School District,Cincinnatus,,Rest of NYS,42.5436,-75.8967,41,177.7,0,67785.0,16.6,2024
+360759000543,Clarence Senior High School,Clarence Central School District,Clarence,,Rest of NYS,42.9718,-78.6317,302,309.0,0,113569.0,53.3,2024
+360765000548,Thousand Islands High School,Thousand Islands Central School District,Clayton,,Rest of NYS,44.19298,-76.2003,59,276.5,0,78503.0,32.0,2024
+360768000549,Cleveland Hill High School,Cleveland Hill Union Free School District,Cheektowaga,,Rest of NYS,42.9411,-78.7816,99,314.8,0,61091.0,35.7,2024
+360771000553,Clifton-Fine Junior-Senior High School,Clifton-Fine Central School District,Star Lake,,Rest of NYS,44.1637,-75.0463,18,249.6,0,53542.0,20.3,2024
+360777000557,Clinton Senior High School,Clinton Central School District,Clinton,,Rest of NYS,43.05051,-75.3818,84,187.8,0,74781.0,45.1,2024
+360786000559,Clyde-Savannah High School,Clyde-Savannah Central School District,Clyde,,Rest of NYS,43.0887,-76.8654,40,239.5,0,65194.0,14.1,2024
+360798000569,Cohoes High School,Cohoes City School District,Cohoes,,Rest of NYS,42.7754,-73.719,110,140.3,0,61145.0,27.6,2024
+360801000573,Cold Spring Harbor High School,Cold Spring Harbor Central School District,Cold Spring Harbor,Suffolk,Long Island,40.8665,-73.4567,135,7.9,0,250001.0,75.3,2024
+360813000580,Commack High School,Commack Union Free School District,Commack,Suffolk,Long Island,40.8602,-73.2889,406,10.3,0,175051.0,61.1,2024
+360816000597,Connetquot High School,Connetquot Central School District,Bohemia,Suffolk,Long Island,40.7827,-73.1391,460,15.3,0,124277.0,38.4,2024
+360825000606,Cooperstown Junior/Senior High School,Cooperstown Central School District,Cooperstown,,Rest of NYS,42.688,-74.9324,58,154.5,0,80598.0,48.9,2024
+360831000609,Walter G O'Connell Copiague High School,Copiague Union Free School District,Copiague,Suffolk,Long Island,40.6898,-73.3971,413,4.7,0,126712.0,26.4,2024
+360834000616,Pembroke Junior-Senior High School,Pembroke Central School District,Corfu,,Rest of NYS,42.9909,-78.4042,66,299.5,0,80196.0,17.4,2024
+360837000618,Corinth High School,Corinth Central School District,Corinth,,Rest of NYS,43.243,-73.8276,73,173.0,0,81926.0,14.9,2024
+360840000628,Corning-Painted Post High School,Corning City School District,Corning,,Rest of NYS,42.1463,-77.0481,387,211.1,0,77462.0,38.4,2024
+360840005574,Corning Painted Post High School Learning Center,Corning City School District,Corning,,Rest of NYS,42.1173,-77.0734,15,211.4,0,77462.0,38.4,2024
+360843000642,Cornwall Central High School,Cornwall Central School District,New Windsor,,Rest of NYS,41.4442,-74.0727,241,58.3,0,124403.0,50.2,2024
+360846000646,Cortland High School,Cortland City School District,Cortland,,Rest of NYS,42.58856,-76.17456,131,190.3,0,61413.0,28.8,2024
+360847000653,Edenwald School,Mount Pleasant-Cottage Union Free School District,Pleasantville,,Rest of NYS,41.12697,-73.77286,9,31.4,0,158327.0,54.9,2024
+360849000656,Coxsackie-Athens High School,Coxsackie-Athens Central School District,Coxsackie,,Rest of NYS,42.3518,-73.81,96,112.0,0,98245.0,27.8,2024
+360858000659,Croton-Harmon High School,Croton-Harmon Union Free School District,Croton On Hudson,,Rest of NYS,41.20697,-73.88185,130,39.2,0,194527.0,72.7,2024
+360879000667,Dansville High School,Dansville Central School District,Dansville,,Rest of NYS,42.5707,-77.7032,110,254.3,0,66511.0,21.2,2024
+360885000670,Deruyter High School,Deruyter Central School District,Deruyter,,Rest of NYS,42.7576,-75.8915,28,187.9,0,73542.0,23.1,2024
+360888004714,Deer Park High School,Deer Park Union Free School District,Deer Park,Suffolk,Long Island,40.7635,-73.3341,332,5.0,0,136770.0,37.6,2024
+360891000681,Delaware Academy High School,Delaware Academy Central School District At Delhi,Delhi,,Rest of NYS,42.2719,-74.9138,50,130.0,0,64255.0,36.7,2024
+360897000686,Pioneer Senior High School,Yorkshire-Pioneer Central School District,Yorkshire,,Rest of NYS,42.5265,-78.4673,147,288.1,0,63401.0,18.0,2024
+360903000689,Depew High School,Depew Union Free School District,Depew,,Rest of NYS,42.89646,-78.69576,134,309.5,0,79279.0,29.2,2024
+360906000694,Deposit Middle-Senior High School,Deposit Central School District,Deposit,,Rest of NYS,42.0663,-75.4198,34,137.5,0,53713.0,15.8,2024
+360909000697,Jamesville-Dewitt High School,Jamesville-Dewitt Central School District,Dewitt,,Rest of NYS,43.0197,-76.0455,207,206.6,0,119519.0,59.5,2024
+360912000702,Dobbs Ferry High School,Dobbs Ferry Union Free School District,Dobbs Ferry,,Rest of NYS,41.0176,-73.8709,125,29.5,0,142228.0,69.1,2024
+360921000707,Dover High School,Dover Union Free School District,Dover Plains,,Rest of NYS,41.6863,-73.57402,110,64.8,0,84144.0,26.6,2024
+360933000713,Dryden High School,Dryden Central School District,Dryden,,Rest of NYS,42.5009,-76.3111,80,191.9,0,77570.0,37.6,2024
+360936000715,Duanesburg High School,Duanesburg Central School District,Delanson,,Rest of NYS,42.7489,-74.18805,50,143.2,0,101550.0,32.7,2024
+360939000717,Dundee Junior-Senior High School,Dundee Central School District,Dundee,,Rest of NYS,42.52628,-76.9732,37,220.5,0,63523.0,17.7,2024
+360942000719,Dunkirk Senior High School,Dunkirk City School District,Dunkirk,,Rest of NYS,42.4774,-79.3398,125,328.4,0,54037.0,16.9,2024
+360954000726,East Aurora High School,East Aurora Union Free School District,East Aurora,,Rest of NYS,42.7359,-78.6244,127,301.4,0,99981.0,51.4,2024
+360963000731,Columbia High School,East Greenbush Central School District,East Greenbush,,Rest of NYS,42.6254,-73.6906,306,129.9,0,109407.0,46.4,2024
+360966000736,East Hampton High School,East Hampton Union Free School District,East Hampton,Suffolk,Long Island,40.97019,-72.20001,285,66.1,0,124409.0,51.6,2024
+360969000741,Eastridge Senior High School,East Irondequoit Central School District,Rochester,,Rest of NYS,43.2051,-77.5542,185,271.6,0,74243.0,35.6,2024
+360972000747,East Islip High School,East Islip Union Free School District,Islip Terrace,Suffolk,Long Island,40.7496,-73.1819,287,12.9,0,148212.0,39.5,2024
+360984000756,East Meadow High School,East Meadow Union Free School District,East Meadow,Nassau,Long Island,40.7289,-73.5568,420,7.0,0,140634.0,48.2,2024
+360984000761,W Tresper Clarke High School,East Meadow Union Free School District,Westbury,Nassau,Long Island,40.7472,-73.5647,213,7.2,0,140634.0,48.2,2024
+360993000767,East Rochester Junior-Senior High School,East Rochester Union Free School District,East Rochester,,Rest of NYS,43.1073,-77.4929,56,265.1,0,75243.0,41.1,2024
+360996000769,East Rockaway Junior-Senior High School,East Rockaway Union Free School District,East Rockaway,Nassau,Long Island,40.64616,-73.6575,94,14.2,0,104320.0,41.4,2024
+360999000772,East Syracuse Minoa Central High School,East Syracuse Minoa Central School District,East Syracuse,,Rest of NYS,43.0819,-76.027,313,209.2,0,83579.0,34.7,2024
+361005000781,Wheatley School,East Williston Union Free School District,Old Westbury,Nassau,Long Island,40.76217,-73.61613,134,9.9,0,215417.0,74.5,2024
+361008000785,Eastchester Senior High School,Eastchester Union Free School District,Eastchester,,Rest of NYS,40.9615,-73.8093,216,24.6,0,137323.0,66.6,2024
+361014000387,Greenburgh Eleven High School,Greenburgh Eleven Union Free School District,Dobbs Ferry,,Rest of NYS,41.0034,-73.86235,5,28.5,0,142228.0,69.1,2024
+361017000791,Eden Middle & High School,Eden Central School District,Eden,,Rest of NYS,42.66172,-78.8762,78,310.9,0,91329.0,33.7,2024
+361020004509,Edgemont Junior-Senior High School,Edgemont Union Free School District,Scarsdale,,Rest of NYS,41.0016,-73.8082,156,26.2,0,250001.0,84.0,2024
+361038000802,Elba Junior-Senior High School,Elba Central School District,Elba,,Rest of NYS,43.0749,-78.1895,24,293.1,0,106563.0,28.6,2024
+361041000803,Eldred Junior-Senior High School,Eldred Central School District,Eldred,,Rest of NYS,41.52973,-74.88049,30,92.8,0,79539.0,36.5,2024
+361050004338,Ellenville Junior/Senior High School,Ellenville Central School District,Ellenville,,Rest of NYS,41.7178,-74.3875,118,83.2,0,64889.0,20.5,2024
+361053004318,Ellicottville Middle School High School,Ellicottville Central School District,Ellicottville,,Rest of NYS,42.25292,-78.65145,39,290.0,0,71513.0,29.7,2024
+361056000824,Elmira High School,Elmira City School District,Elmira,,Rest of NYS,42.0689,-76.7968,432,197.1,0,55578.0,21.6,2024
+361059000830,Thomas A Edison High School,Elmira Heights Central School District,Elmira Heights,,Rest of NYS,42.123,-76.825,81,200.1,0,65884.0,21.2,2024
+361065000837,Alexander Hamilton High School,Elmsford Union Free School District,Elmsford,,Rest of NYS,41.04941,-73.8172,88,28.8,0,129006.0,51.1,2024
+361068000843,Elwood/John Glenn High School,Elwood Union Free School District,Elwood,Suffolk,Long Island,40.8551,-73.3361,173,8.5,0,178839.0,53.0,2024
+361071000854,Union-Endicott High School,Union-Endicott Central School District,Endicott,,Rest of NYS,42.09779,-76.04848,261,164.7,0,62027.0,32.3,2024
+361071006576,Linnaeus W West School,Union-Endicott Central School District,Endicott,,Rest of NYS,42.11303,-76.07145,12,166.2,0,62027.0,32.3,2024
+361086004440,Fabius-Pompey Middle School High School,Fabius-Pompey Central School District,Fabius,,Rest of NYS,42.8291,-75.9859,58,194.8,0,100250.0,27.7,2024
+361089000860,Fairport Senior High School,Fairport Central School District,Fairport,,Rest of NYS,43.0814,-77.4153,422,260.8,0,107205.0,60.8,2024
+361092000869,Falconer Middle/High School,Falconer Central School District,Falconer,,Rest of NYS,42.12364,-79.19447,76,313.9,0,60991.0,17.2,2024
+361095000874,Fallsburg Junior Senior High School,Fallsburg Central School District,Fallsburg,,Rest of NYS,41.7328,-74.6144,111,91.5,0,60736.0,21.5,2024
+361098000877,Farmingdale Senior High School,Farmingdale Union Free School District,Farmingdale,Nassau,Long Island,40.7081,-73.4444,426,3.3,0,136311.0,46.4,2024
+361119000887,Fonda-Fultonville Senior High School,Fonda-Fultonville Central School District,Fonda,,Rest of NYS,42.9592,-74.3668,90,159.7,0,82213.0,22.6,2024
+361125000889,Forestville Central High School,Forestville Central School District,Forestville,,Rest of NYS,42.466,-79.1771,32,320.3,0,82727.0,14.3,2024
+361128000891,Fort Ann Middle/High School,Fort Ann Central School District,Fort Ann,,Rest of NYS,43.4106,-73.4919,39,183.4,0,82857.0,11.5,2024
+361137000895,Fort Plain Junior-Senior High School,Fort Plain Central School District,Fort Plain,,Rest of NYS,42.9319,-74.63,51,162.6,0,45296.0,16.8,2024
+361140000896,Frankfort-Schuyler Central High School,Frankfort-Schuyler Central School District,Frankfort,,Rest of NYS,43.03,-75.0725,60,178.5,0,65761.0,21.4,2024
+361149000905,Franklinville Junior-Senior High School,Franklinville Central School District,Franklinville,,Rest of NYS,42.3402,-78.4561,49,282.7,0,59081.0,13.9,2024
+361152000907,Fredonia High School,Fredonia Central School District,Fredonia,,Rest of NYS,42.44694,-79.30892,110,326.2,0,59366.0,41.9,2024
+361155000914,Freeport High School,Freeport Union Free School District,Freeport,Nassau,Long Island,40.6547,-73.6024,514,11.4,0,120069.0,26.8,2024
+361161000917,Frewsburg Junior-Senior High School,Frewsburg Central School District,Frewsburg,,Rest of NYS,42.05534,-79.16076,66,311.0,0,80583.0,19.8,2024
+361167000925,Frontier Senior High School,Frontier Central School District,Hamburg,,Rest of NYS,42.7665,-78.8319,338,311.8,0,86135.0,36.5,2024
+361170000931,G Ray Bodley High School,Fulton City School District,Fulton,,Rest of NYS,43.308,-76.4217,249,234.1,0,62353.0,19.2,2024
+361173000938,Galway Junior/Senior High School,Galway Central School District,Galway,,Rest of NYS,43.02312,-74.03405,59,159.7,0,100179.0,35.8,2024
+361174000940,Ruben A Cirillo High School,Gananda Central School District,Walworth,,Rest of NYS,43.1199,-77.3077,57,258.1,0,96625.0,40.7,2024
+361176000942,Garden City High School,Garden City Union Free School District,Garden City,Nassau,Long Island,40.7331,-73.653,279,11.9,0,244152.0,75.9,2024
+361188000950,Gates Chili High School,Gates Chili Central School District,Rochester,,Rest of NYS,43.1549,-77.7057,272,275.7,0,84201.0,31.1,2024
+361191000960,General Brown Junior-Senior High School,General Brown Central School District,Dexter,,Rest of NYS,44.01464,-76.01952,108,261.3,0,81250.0,27.4,2024
+361194000961,Geneseo Middle School High School,Geneseo Central School District,Geneseo,,Rest of NYS,42.8126,-77.80921,60,267.2,0,73365.0,49.3,2024
+361197000964,Geneva High School,Geneva City School District,Geneva,,Rest of NYS,42.8786,-76.992,151,235.3,0,84461.0,39.4,2024
+361203006337,Germantown Junior-Senior High School,Germantown Central School District,Germantown,,Rest of NYS,42.1327,-73.8899,27,98.1,0,79034.0,41.6,2024
+361218000974,Glen Cove High School,Glen Cove City School District,Glen Cove,Nassau,Long Island,40.87997,-73.62724,292,13.6,0,92064.0,42.2,2024
+361224000981,Glens Falls Senior High School,Glens Falls City School District,Glens Falls,,Rest of NYS,43.31019,-73.6605,158,176.9,0,72923.0,35.9,2024
+361227000987,Gloversville High School,Gloversville City School District,Gloversville,,Rest of NYS,43.0537,-74.3615,142,165.9,0,53219.0,17.9,2024
+361230000993,Marcus Whitman High School,Gorham-Middlesex Central School District (Marcus Whitman),Rushville,,Rest of NYS,42.77943,-77.22354,80,240.8,0,70857.0,22.5,2024
+361233000995,Goshen Central High School,Goshen Central School District,Goshen,,Rest of NYS,41.418,-74.3212,251,65.4,0,116029.0,40.4,2024
+361236001002,Gouverneur High School,Gouverneur Central School District,Gouverneur,,Rest of NYS,44.3412,-75.4653,94,268.7,0,47917.0,18.9,2024
+361239001007,Gowanda High School,Gowanda Central School District,Gowanda,,Rest of NYS,42.46525,-78.94747,69,309.3,0,59101.0,16.1,2024
+361245001011,Granville Junior-Senior High School,Granville Central School District,Granville,,Rest of NYS,43.4012,-73.264,61,182.9,0,71434.0,16.1,2024
+361251001016,Great Neck North High School,Great Neck Union Free School District,Great Neck,Nassau,Long Island,40.80008,-73.7403,332,16.7,0,142294.0,64.5,2024
+361251001018,Great Neck South High School,Great Neck Union Free School District,Great Neck,Nassau,Long Island,40.7665,-73.7009,303,14.3,0,142294.0,64.5,2024
+361251002027,Village School,Great Neck Union Free School District,Great Neck,Nassau,Long Island,40.8031,-73.7365,23,16.5,0,142294.0,64.5,2024
+361263001031,Arcadia High School,Greece Central School District,Rochester,,Rest of NYS,43.2547,-77.6629,249,278.0,0,76363.0,29.9,2024
+361263001032,Athena High School,Greece Central School District,Rochester,,Rest of NYS,43.2443,-77.6926,260,278.8,0,76363.0,29.9,2024
+361263001035,Odyssey Academy,Greece Central School District,Rochester,,Rest of NYS,43.22548,-77.66293,168,276.8,0,76363.0,29.9,2024
+361263001039,Olympia High School,Greece Central School District,Rochester,,Rest of NYS,43.2218,-77.6725,177,277.1,0,76363.0,29.9,2024
+361272001050,Woodlands Middle/High School,Greenburgh Central School District,Hartsdale,,Rest of NYS,41.03075,-73.7998,126,27.2,0,119733.0,55.8,2024
+361275001052,Greene High School,Greene Central School District,Greene,,Rest of NYS,42.3255,-75.7767,74,163.1,0,72698.0,26.7,2024
+361284001054,Greenport High School,Greenport Union Free School District,Greenport,Suffolk,Long Island,41.1013,-72.3694,75,60.4,0,85565.0,42.8,2024
+361287001056,Greenville High School,Greenville Central School District,Greenville,,Rest of NYS,42.4186,-74.0264,90,119.0,0,82564.0,33.6,2024
+361290001058,Greenwich Junior-Senior High School,Greenwich Central School District,Greenwich,,Rest of NYS,43.0966,-73.4975,70,161.7,0,80335.0,38.6,2024
+361299001064,Griffith Institute High School,Springville-Griffith Institute Central School District,Springville,,Rest of NYS,42.5161,-78.6667,140,297.2,0,82391.0,33.6,2024
+361302001068,Groton Junior/Senior High School,Groton Central School District,Groton,,Rest of NYS,42.58069,-76.37036,44,197.7,0,71411.0,21.9,2024
+361308001070,Guilderland High School,Guilderland Central School District,Guilderland Center,,Rest of NYS,42.6977,-73.9657,363,137.0,0,112927.0,57.2,2024
+361311001075,Hadley-Luzerne Junior-Senior High School,Hadley-Luzerne Central School District,Lake Luzerne,,Rest of NYS,43.3225,-73.8395,41,178.6,0,54472.0,24.3,2024
+361323001079,Haldane High School,Haldane Central School District,Cold Spring,,Rest of NYS,41.42277,-73.95512,74,53.7,0,140225.0,63.0,2024
+361329001084,Half Hollow Hills High School East,Half Hollow Hills Central School District,Dix Hills,Suffolk,Long Island,40.8024,-73.359,389,4.9,0,183119.0,58.5,2024
+361329001085,Half Hollow Hills High School West,Half Hollow Hills Central School District,Dix Hills,Suffolk,Long Island,40.8107,-73.3737,253,4.8,0,183119.0,58.5,2024
+361335001099,Hamburg High School,Hamburg Central School District,Hamburg,,Rest of NYS,42.7271,-78.8301,247,310.6,0,92449.0,44.6,2024
+361338001102,Hamilton Junior-Senior High School,Hamilton Central School District,Hamilton,,Rest of NYS,42.8211,-75.5473,44,179.8,0,60686.0,41.2,2024
+361347001105,Hammondsport Junior-Senior High School,Hammondsport Central School District,Hammondsport,,Rest of NYS,42.4025,-77.221,29,227.1,0,81037.0,39.2,2024
+361353001108,Hampton Bays High School,Hampton Bays Union Free School District,Hampton Bays,Suffolk,Long Island,40.874,-72.5083,187,48.9,0,132705.0,45.3,2024
+361356001110,Hancock Junior-Senior High School,Hancock Central School District,Hancock,,Rest of NYS,41.9569,-75.2812,21,127.2,0,58542.0,20.4,2024
+361359001113,Hannibal High School,Hannibal Central School District,Hannibal,,Rest of NYS,43.3177,-76.57826,69,240.0,0,72203.0,14.6,2024
+361362001114,Harborfields High School,Harborfields Central School District,Greenlawn,Suffolk,Long Island,40.8679,-73.3586,249,8.7,0,179914.0,63.5,2024
+361371001119,Harpursville Junior-Senior High School,Harpursville Central School District,Harpursville,,Rest of NYS,42.182,-75.6218,31,150.6,0,60260.0,8.4,2024
+361374001122,Harrison High School,Harrison Central School District,Harrison,,Rest of NYS,40.9814,-73.7371,268,22.5,0,164250.0,60.4,2024
+361377001128,Harrisville Junior-Senior High School,Harrisville Central School District,Harrisville,,Rest of NYS,44.1606,-75.3215,33,254.4,0,58289.0,16.2,2024
+361383001129,Hartford Middle/High School,Hartford Central School District,Hartford,,Rest of NYS,43.36058,-73.3963,28,179.9,0,70338.0,19.4,2024
+361395001131,Hastings High School,Hastings-On-Hudson Union Free School District,Hastings On Hudson,,Rest of NYS,40.9935,-73.8751,132,28.6,0,194353.0,73.2,2024
+361398001135,Hauppauge High School,Hauppauge Union Free School District,Hauppauge,Suffolk,Long Island,40.8223,-73.2013,251,12.8,0,140450.0,49.5,2024
+361401001145,North Rockland High School,Haverstraw-Stony Point Csd (North Rockland),Thiells,,Rest of NYS,41.21487,-74.01516,682,44.2,0,98546.0,34.2,2024
+361407001517,Linden Hill High School,Hawthorne-Cedar Knolls Union Free School District,Hawthorne,,Rest of NYS,41.10405,-73.78562,25,30.5,0,158327.0,54.9,2024
+361413001152,Hempstead High School,Hempstead Union Free School District,Hempstead,Nassau,Long Island,40.6966,-73.6325,471,11.4,0,72368.0,19.3,2024
+361419001165,Hendrick Hudson High School,Hendrick Hudson Central School District,Montrose,,Rest of NYS,41.2542,-73.9354,175,43.5,0,120389.0,51.4,2024
+361422001168,Herkimer High School,Herkimer Central School District,Herkimer,,Rest of NYS,43.0234,-75.0,82,176.4,0,56214.0,18.2,2024
+361428001177,Herricks High School,Herricks Union Free School District,New Hyde Park,Nassau,Long Island,40.7645,-73.6628,363,12.3,0,171822.0,65.5,2024
+361434001185,Hicksville High School,Hicksville Union Free School District,Hicksville,Nassau,Long Island,40.7585,-73.5257,498,5.1,0,142226.0,44.2,2024
+361440001192,Highland High School,Highland Central School District,Highland,,Rest of NYS,41.7246,-74.012,129,73.5,0,91682.0,44.3,2024
+361443001196,James I O'Neill High School,Highland Falls Central School District,Fort Montgomery,,Rest of NYS,41.35108,-73.97565,103,50.1,0,116545.0,48.5,2024
+361446001198,Hilton High School,Hilton Central School District,Hilton,,Rest of NYS,43.2937,-77.7789,353,284.3,0,102787.0,36.1,2024
+361455001205,Holland High School,Holland Central School District,Holland,,Rest of NYS,42.64462,-78.54087,56,294.8,0,79262.0,22.6,2024
+361458001209,Holland Patent Central High School,Holland Patent Central School District,Holland Patent,,Rest of NYS,43.2541,-75.2541,110,196.5,0,95000.0,30.4,2024
+361461001213,Holley Junior Senior High School,Holley Central School District,Holley,,Rest of NYS,43.2342,-78.02913,67,292.3,0,63727.0,18.7,2024
+361464001217,Homer Senior High School,Homer Central School District,Homer,,Rest of NYS,42.6304,-76.1905,127,192.8,0,80855.0,36.4,2024
+361467001221,Honeoye Middle/High School,Honeoye Central School District,Honeoye,,Rest of NYS,42.7908,-77.5024,53,253.1,0,78308.0,32.6,2024
+361470001223,Honeoye Falls-Lima Senior High School,Honeoye Falls-Lima Central School District,Honeoye Falls,,Rest of NYS,42.9516,-77.5874,155,262.8,0,109213.0,57.0,2024
+361476001229,Hoosick Falls High School,Hoosick Falls Central School District,Hoosick Falls,,Rest of NYS,42.87379,-73.35682,79,146.4,0,67639.0,24.5,2024
+361482001233,Hornell Junior-Senior High School,Hornell City School District,Hornell,,Rest of NYS,42.3336,-77.6626,83,245.1,0,56002.0,23.3,2024
+361485001241,Horseheads Senior High School,Horseheads Central School District,Horseheads,,Rest of NYS,42.1621,-76.8237,294,201.3,0,76430.0,38.4,2024
+361497001254,Hudson Falls High School,Hudson Falls Central School District,Hudson Falls,,Rest of NYS,43.31338,-73.5734,159,176.8,0,71523.0,17.6,2024
+361503001257,George Junior Republic School,George Junior Republic Union Free School District,Freeville,,Rest of NYS,42.5066,-76.3333,9,193.0,0,77570.0,37.6,2024
+361506001259,Hunter-Tannersville Middle School High School,Hunter-Tannersville Central School District,Tannersville,,Rest of NYS,42.1969,-74.1374,21,106.2,0,67143.0,35.0,2024
+361509001263,Huntington High School,Huntington Union Free School District,Huntington,Suffolk,Long Island,40.8568,-73.4247,316,7.1,0,157886.0,55.3,2024
+361518001269,Franklin D Roosevelt Senior High School,Hyde Park Central School District,Hyde Park,,Rest of NYS,41.8267,-73.9021,291,78.0,0,86595.0,36.1,2024
+361521001279,Ichabod Crane Senior High School,Kinderhook Central School District,Valatie,,Rest of NYS,42.42551,-73.68584,150,116.1,0,86927.0,38.4,2024
+361530001288,Indian River High School,Indian River Central School District,Philadelphia,,Rest of NYS,44.1436,-75.7134,193,261.6,0,61143.0,21.3,2024
+361536001294,Iroquois Senior High School,Iroquois Central School District,Elma,,Rest of NYS,42.83464,-78.60449,158,303.4,0,107750.0,40.4,2024
+361539001302,Irondequoit High School,West Irondequoit Central School District,Rochester,,Rest of NYS,43.2166,-77.5973,287,273.8,0,89208.0,46.4,2024
+361545001313,Irvington High School,Irvington Union Free School District,Irvington,,Rest of NYS,41.0403,-73.8605,145,30.0,0,175774.0,73.8,2024
+361551001320,Island Trees High School,Island Trees Union Free School District,Levittown,Nassau,Long Island,40.72227,-73.49336,191,4.1,0,127933.0,36.2,2024
+361554001324,Islip High School,Islip Union Free School District,Islip,Suffolk,Long Island,40.7312,-73.22085,212,11.0,0,120625.0,35.8,2024
+361557001328,Lehman Alternative Community School,Ithaca City School District,Ithaca,,Rest of NYS,42.4396,-76.5184,32,197.9,0,71623.0,69.7,2024
+361557001340,Ithaca Senior High School,Ithaca City School District,Ithaca,,Rest of NYS,42.4553,-76.498,338,197.6,0,71623.0,69.7,2024
+361563001350,Jamestown High School,Jamestown City School District,Jamestown,,Rest of NYS,42.0962,-79.2354,296,315.5,0,44719.0,21.9,2024
+361578001363,Comsewogue High School,Brookhaven-Comsewogue Union Free School District,Port Jefferson Sta,Suffolk,Long Island,40.9087,-73.0356,293,23.2,0,121194.0,36.4,2024
+361581001370,Jericho Senior High School,Jericho Union Free School District,Jericho,Nassau,Long Island,40.7986,-73.5427,304,6.7,0,175000.0,73.8,2024
+361590001375,Johnson City Senior High School,Johnson City Central School District,Johnson City,,Rest of NYS,42.1345,-75.9686,176,162.7,0,59221.0,29.1,2024
+361598001381,Johnstown High School,Johnstown City School District,Johnstown,,Rest of NYS,43.01024,-74.38394,104,163.3,0,69314.0,22.0,2024
+361599001386,Jordan-Elbridge High School,Jordan-Elbridge Central School District,Jordan,,Rest of NYS,43.047,-76.4725,81,222.9,0,79434.0,25.0,2024
+361608001390,John Jay High School,Katonah-Lewisboro Union Free School District,Cross River,,Rest of NYS,41.2736,-73.6113,232,37.1,0,235245.0,74.8,2024
+361617001396,Ausable Valley High School,Ausable Valley Central School District,Clintonville,,Rest of NYS,44.46628,-73.59545,75,256.5,0,71198.0,27.2,2024
+361620001399,Kendall Junior-Senior High School,Kendall Central School District,Kendall,,Rest of NYS,43.3192,-78.0244,50,295.4,0,88911.0,25.9,2024
+361623001410,Kenmore East Senior High School,Kenmore-Tonawanda Union Free School District,Tonawanda,,Rest of NYS,42.9903,-78.8341,192,318.7,0,77542.0,41.1,2024
+361623001412,Kenmore West Senior High School,Kenmore-Tonawanda Union Free School District,Buffalo,,Rest of NYS,42.9736,-78.8639,218,319.5,0,77542.0,41.1,2024
+361623006767,Kenmore Junior-Senior High School,Kenmore-Tonawanda Union Free School District,Kenmore,,Rest of NYS,42.96641,-78.86702,28,319.4,0,77542.0,41.1,2024
+361626001451,Kings Park High School,Kings Park Central School District,Kings Park,Suffolk,Long Island,40.88311,-73.24154,219,13.2,0,143452.0,52.2,2024
+361629001436,Kingston High School,Kingston City School District,Kingston,,Rest of NYS,41.92612,-73.99689,439,86.1,0,78520.0,32.9,2024
+361641001448,La Fayette Junior-Senior High School,Lafayette Central School District,Lafayette,,Rest of NYS,42.92255,-76.11716,52,204.1,0,106583.0,41.3,2024
+361644001452,Lackawanna High School,Lackawanna City School District,Lackawanna,,Rest of NYS,42.8177,-78.8039,178,312.0,0,52110.0,20.0,2024
+361647001458,Lake George Junior-Senior High School,Lake George Central School District,Lake George,,Rest of NYS,43.42866,-73.71234,57,185.2,0,104625.0,41.9,2024
+361650001460,Lake Placid Junior-Senior High School,Lake Placid Central School District,Lake Placid,,Rest of NYS,44.28217,-73.98471,38,245.3,0,77929.0,44.6,2024
+361656001469,Lake Shore Senior High School,Evans-Brant Central School District (Lake Shore),Angola,,Rest of NYS,42.64917,-79.03765,165,318.2,0,71118.0,22.6,2024
+361662001475,Lakeland High School,Lakeland Central School District,Shrub Oak,,Rest of NYS,41.3248,-73.8376,223,44.8,0,136142.0,48.7,2024
+361662001479,Walter Panas High School,Lakeland Central School District,Cortlandt Manor,,Rest of NYS,41.2794,-73.8589,239,42.7,0,136142.0,48.7,2024
+361668001488,Lancaster High School,Lancaster Central School District,Lancaster,,Rest of NYS,42.9306,-78.6707,406,309.4,0,89331.0,38.8,2024
+361671001490,Lansing High School,Lansing Central School District,Lansing,,Rest of NYS,42.5441,-76.5339,102,202.7,0,100603.0,58.3,2024
+361674001494,Lansingburgh Senior High School,Lansingburgh Central School District,Troy,,Rest of NYS,42.7636,-73.6751,134,139.3,0,61307.0,26.7,2024
+361683001505,Lawrence Senior High School,Lawrence Union Free School District,Cedarhurst,Nassau,Long Island,40.63101,-73.73445,194,18.2,0,131102.0,50.9,2024
+361695001506,Le Roy Junior-Senior High School,Le Roy Central School District,Le Roy,,Rest of NYS,42.9618,-77.9809,83,280.0,0,78150.0,29.5,2024
+361698001513,North Rose-Wolcott High School,North Rose-Wolcott Central School District,Wolcott,,Rest of NYS,43.1933,-76.8333,64,243.1,0,60461.0,16.8,2024
+361713001516,Letchworth Senior High School,Letchworth Central School District,Gainesville,,Rest of NYS,42.6289,-78.1155,59,274.8,0,65391.0,16.1,2024
+361716001520,Division Avenue Senior High School,Levittown Union Free School District,Levittown,Nassau,Long Island,40.729,-73.5255,245,5.4,0,156012.0,41.8,2024
+361716001523,Gen Douglas Macarthur Senior High School,Levittown Union Free School District,Levittown,Nassau,Long Island,40.7034,-73.5062,340,5.4,0,156012.0,41.8,2024
+361719001534,Lewiston Porter Senior High School,Lewiston-Porter Central School District,Youngstown,,Rest of NYS,43.214,-79.014,145,334.0,0,78424.0,40.3,2024
+361722001539,Liberty High School,Liberty Central School District,Liberty,,Rest of NYS,41.80683,-74.75444,129,100.2,0,64610.0,24.9,2024
+361738001548,Lindenhurst Senior High School,Lindenhurst Union Free School District,Lindenhurst,Suffolk,Long Island,40.6976,-73.3654,458,5.1,0,128210.0,30.3,2024
+361746001555,Little Falls High School,Little Falls City School District,Little Falls,,Rest of NYS,43.0588,-74.8709,86,175.6,0,56470.0,20.7,2024
+361752001565,Liverpool High School,Liverpool Central School District,Liverpool,,Rest of NYS,43.14835,-76.21501,498,218.9,0,79851.0,38.7,2024
+361758001575,Livingston Manor High School,Livingston Manor Central School District,Livingston Manor,,Rest of NYS,41.90292,-74.82687,29,107.6,0,48977.0,30.2,2024
+361764001578,Livonia Middle/High School,Livonia Central School District,Livonia,,Rest of NYS,42.8114,-77.666,103,260.9,0,87042.0,31.4,2024
+361767001586,Lockport High School,Lockport City School District,Lockport,,Rest of NYS,43.1529,-78.6872,332,317.5,0,68318.0,26.5,2024
+361770001592,Locust Valley High School,Locust Valley Central School District,Locust Valley,Nassau,Long Island,40.8872,-73.5918,161,12.6,0,176500.0,61.6,2024
+361773001599,Long Beach High School,Long Beach City School District,Long Beach,Nassau,Long Island,40.5948,-73.6343,324,15.4,0,141027.0,56.7,2024
+361782001603,Lowville High School,Lowville Academy & Central School District,Lowville,,Rest of NYS,43.7901,-75.49209,97,234.8,0,71538.0,22.0,2024
+361791001606,Lynbrook Senior High School,Lynbrook Union Free School District,Lynbrook,Nassau,Long Island,40.6539,-73.6727,219,14.6,0,142272.0,49.4,2024
+361797001612,L A Webber Middle-High School,Lyndonville Central School District,Lyndonville,,Rest of NYS,43.32314,-78.39146,29,310.9,0,83710.0,18.0,2024
+361803001615,Lyons Senior High School,Lyons Central School District,Lyons,,Rest of NYS,43.06454,-76.98357,66,243.0,0,68132.0,19.2,2024
+361809001618,Madrid-Waddington Junior-Senior High School,Madrid-Waddington Central School District,Madrid,,Rest of NYS,44.7887,-75.15329,37,292.2,0,66655.0,26.8,2024
+361812001624,Mahopac High School,Mahopac Central School District,Mahopac,,Rest of NYS,41.3656,-73.7571,284,45.6,0,136283.0,44.1,2024
+361815001630,Maine-Endwell Senior High School,Maine-Endwell Central School District,Endwell,,Rest of NYS,42.1279,-76.0226,143,164.7,0,80659.0,40.5,2024
+361818001635,Franklin Academy High School,Malone Central School District,Malone,,Rest of NYS,44.8414,-74.2791,172,285.6,0,66415.0,19.8,2024
+361821001643,Malverne Senior High School,Malverne Union Free School District,Malverne,Nassau,Long Island,40.67,-73.6607,185,13.5,0,142792.0,44.1,2024
+361824001648,Mamaroneck High School,Mamaroneck Union Free School District,Mamaroneck,,Rest of NYS,40.941,-73.7438,412,21.0,0,155844.0,69.9,2024
+361827001650,Manhasset Secondary School,Manhasset Union Free School District,Manhasset,Nassau,Long Island,40.79328,-73.70422,264,14.7,0,232905.0,80.0,2024
+361833001656,Fayetteville-Manlius Senior High School,Fayetteville-Manlius Central School District,Manlius,,Rest of NYS,43.0096,-75.9605,352,203.2,0,129605.0,66.0,2024
+361845001661,Marathon High School,Marathon Central School District,Marathon,,Rest of NYS,42.4411,-76.03479,51,178.3,0,65151.0,17.2,2024
+361848001665,Marcellus High School,Marcellus Central School District,Marcellus,,Rest of NYS,42.9928,-76.343,116,215.6,0,100814.0,47.0,2024
+361854001669,Marion Junior-Senior High School,Marion Central School District,Marion,,Rest of NYS,43.1729,-77.1887,29,255.7,0,82256.0,20.3,2024
+361857001670,Marlboro Central High School,Marlboro Central School District,Marlboro,,Rest of NYS,41.60406,-73.98712,163,65.5,0,108806.0,36.6,2024
+361860001678,Maryvale High School,Cheektowaga-Maryvale Union Free School District,Cheektowaga,,Rest of NYS,42.9367,-78.7502,178,313.2,0,73286.0,28.5,2024
+361863001688,Massapequa High School,Massapequa Union Free School District,Massapequa,Nassau,Long Island,40.66825,-73.45338,465,6.1,0,179602.0,52.9,2024
+361866001695,Massena Senior High School,Massena Central School District,Massena,,Rest of NYS,44.9205,-74.9023,181,297.4,0,58696.0,24.5,2024
+361869004672,William Floyd High School,William Floyd Union Free School District,Mastic Beach,Suffolk,Long Island,40.7806,-72.8502,816,30.4,0,101188.0,21.1,2024
+361875001707,Mayfield Jr/Sr High School,Mayfield Central School District,Mayfield,,Rest of NYS,43.1035,-74.2622,59,167.8,0,79726.0,18.5,2024
+361884001711,Mcgraw Secondary School,Mcgraw Central School District,Mcgraw,,Rest of NYS,42.591,-76.0957,34,187.4,0,63500.0,19.9,2024
+361890001714,Mechanicville Junior/Senior High School,Mechanicville City School District,Mechanicville,,Rest of NYS,42.9027,-73.6998,94,149.0,0,69309.0,32.2,2024
+361896001716,Medina Junior-Senior High School,Medina Central School District,Medina,,Rest of NYS,43.2096,-78.3962,92,306.9,0,68855.0,19.1,2024
+361902001721,Sanford H Calhoun High School,Bellmore-Merrick Central High School District,Merrick,Nassau,Long Island,40.6741,-73.5644,299,9.0,0,,,2024
+361902001724,John F Kennedy High School,Bellmore-Merrick Central High School District,Bellmore,Nassau,Long Island,40.6513,-73.5248,269,8.7,0,,,2024
+361902001725,Wellington C Mepham High School,Bellmore-Merrick Central High School District,Bellmore,Nassau,Long Island,40.6755,-73.5428,342,8.1,0,,,2024
+361917001732,Mexico High School,Mexico Central School District,Mexico,,Rest of NYS,43.4604,-76.2351,150,236.0,0,74219.0,19.2,2024
+361920001736,Centereach High School,Middle Country Central School District,Centereach,Suffolk,Long Island,40.8751,-73.0873,385,19.7,0,114694.0,31.5,2024
+361920001742,Newfield High School,Middle Country Central School District,Selden,Suffolk,Long Island,40.8725,-73.06,406,21.0,0,114694.0,31.5,2024
+361923001753,Longwood High School,Longwood Central School District,Middle Island,Suffolk,Long Island,40.86398,-72.92641,749,27.4,0,97098.0,30.1,2024
+361926001758,Middleburgh Junior/Senior High School,Middleburgh Central School District,Middleburgh,,Rest of NYS,42.5968,-74.3338,50,135.5,0,65223.0,24.7,2024
+361932001766,Middletown High School,Middletown City School District,Middletown,,Rest of NYS,41.4518,-74.39591,561,69.8,0,82486.0,22.2,2024
+361938005859,Millbrook High School,Millbrook Central School District,Millbrook,,Rest of NYS,41.7811,-73.6886,70,72.2,0,99063.0,48.9,2024
+361941001773,Miller Place High School,Miller Place Union Free School District,Miller Place,Suffolk,Long Island,40.9341,-72.9902,193,26.1,0,146089.0,47.0,2024
+361950001780,Mineola High School,Mineola Union Free School District,Garden City Park,Nassau,Long Island,40.742,-73.6577,236,12.1,0,141631.0,55.2,2024
+361956001784,Minisink Valley High School,Minisink Valley Central School District,Middletown,,Rest of NYS,41.38402,-74.51162,298,71.3,0,120662.0,30.2,2024
+361965001795,Monroe-Woodbury High School,Monroe-Woodbury Central School District,Central Valley,,Rest of NYS,41.32272,-74.13424,560,53.8,0,116315.0,44.5,2024
+361968001803,Valley Central High School,Valley Central School District (Montgomery),Montgomery,,Rest of NYS,41.52423,-74.21652,353,67.2,0,98562.0,31.1,2024
+361974001810,Monticello High School,Monticello Central School District,Monticello,,Rest of NYS,41.6439,-74.7015,191,90.4,0,69608.0,27.0,2024
+361980001813,Moravia Junior-Senior High School,Moravia Central School District,Moravia,,Rest of NYS,42.7076,-76.4201,62,205.2,0,69209.0,20.5,2024
+361983001815,Moriah Junior-Senior High School,Moriah Central School District,Port Henry,,Rest of NYS,44.0447,-73.4784,54,227.2,0,63000.0,24.7,2024
+361992001819,Morrisville Middle School High School,Morrisville-Eaton Central School District,Morrisville,,Rest of NYS,42.944,-75.6594,49,190.0,0,66563.0,19.5,2024
+361995001822,Fox Lane High School,Bedford Central School District,Bedford,,Rest of NYS,41.19194,-73.67875,300,32.9,0,151198.0,63.2,2024
+362001004344,Mount Morris Middle/Senior High School,Mount Morris Central School District,Mount Morris,,Rest of NYS,42.7128,-77.8744,47,266.6,0,53750.0,11.4,2024
+362004004827,Robert M Grable Jr Mount Sinai High School,Mount Sinai Union Free School District,Mount Sinai,Suffolk,Long Island,40.94011,-73.0272,193,24.6,0,152892.0,49.8,2024
+362010001839,Mount Vernon High School,Mount Vernon School District,Mount Vernon,,Rest of NYS,40.9258,-73.8151,254,23.5,0,78779.0,35.9,2024
+362010005949,Denzel Washington School-Arts,Mount Vernon School District,Mount Vernon,,Rest of NYS,40.9085,-73.8373,48,23.9,0,78779.0,35.9,2024
+362010006668,Mount Vernon Steam Academy,Mount Vernon School District,Mount Vernon,,Rest of NYS,40.9195,-73.83812,168,24.3,0,78779.0,35.9,2024
+362016001849,Westlake High School,Mount Pleasant Central School District,Thornwood,,Rest of NYS,41.111,-73.7672,134,30.3,0,158327.0,54.9,2024
+362019001854,Nanuet Senior High School,Nanuet Union Free School District,Nanuet,,Rest of NYS,41.08762,-74.00151,202,37.8,0,125000.0,49.2,2024
+362022001856,Naples High School,Naples Central School District,Naples,,Rest of NYS,42.6185,-77.4011,44,242.5,0,78561.0,32.4,2024
+362034001863,Clarkstown North Senior High School,Clarkstown Central School District,New City,,Rest of NYS,41.1507,-73.97,337,39.4,0,165554.0,58.2,2024
+362034001865,Clarkstown South Senior High School,Clarkstown Central School District,West Nyack,,Rest of NYS,41.1032,-73.98,304,37.6,0,165554.0,58.2,2024
+362034006499,Rockland County Sheriffs Department,Clarkstown Central School District,New City,,Rest of NYS,41.14726,-73.99451,5,40.2,0,165554.0,58.2,2024
+362037001879,New Hartford Senior High School,New Hartford Central School District,New Hartford,,Rest of NYS,43.0702,-75.2842,198,186.3,0,94849.0,48.4,2024
+362043001886,New Lebanon Junior-Senior High School,New Lebanon Central School District,New Lebanon,,Rest of NYS,42.47539,-73.38059,24,118.8,0,83214.0,33.9,2024
+362046001891,New Paltz Senior High School,New Paltz Central School District,New Paltz,,Rest of NYS,41.72447,-74.07624,145,75.0,0,96573.0,57.4,2024
+362049001900,New Rochelle High School,New Rochelle City School District,New Rochelle,,Rest of NYS,40.9293,-73.7952,697,22.7,0,109167.0,51.6,2024
+362064002895,Newark Senior High School,Newark Central School District,Newark,,Rest of NYS,43.0381,-77.1097,139,246.8,0,63415.0,20.3,2024
+362067002900,Newark Valley Senior High School,Newark Valley Central School District,Newark Valley,,Rest of NYS,42.2403,-76.1751,66,175.6,0,74569.0,25.3,2024
+362070002910,Newburgh Free Academy,Newburgh City School District,Newburgh,,Rest of NYS,41.50918,-74.02718,867,60.7,0,81328.0,29.1,2024
+362076002922,Newfane Senior High School,Newfane Central School District,Newfane,,Rest of NYS,43.2873,-78.6945,105,322.5,0,76868.0,26.9,2024
+362079002925,Newfield Senior High School,Newfield Central School District,Newfield,,Rest of NYS,42.35901,-76.59565,38,198.0,0,74917.0,33.1,2024
+362082004834,Niagara Falls High School,Niagara Falls City School District,Niagara Falls,,Rest of NYS,43.1046,-79.0113,495,330.3,0,49101.0,22.7,2024
+362085002953,Niagara-Wheatfield Senior High School,Niagara-Wheatfield Central School District,Sanborn,,Rest of NYS,43.141,-78.9225,277,327.5,0,77315.0,28.3,2024
+362088002959,Niskayuna High School,Niskayuna Central School District,Schenectady,,Rest of NYS,42.818,-73.89,344,144.4,0,137756.0,69.1,2024
+362091004740,North Babylon High School,North Babylon Union Free School District,North Babylon,Suffolk,Long Island,40.7254,-73.3234,417,5.9,0,143938.0,33.5,2024
+362097002978,North Collins Junior-Senior High School,North Collins Central School District,North Collins,,Rest of NYS,42.5979,-78.9395,37,312.2,0,99036.0,24.5,2024
+362100002985,Shaker High School,North Colonie Csd,Latham,,Rest of NYS,42.7358,-73.748,504,137.8,0,116646.0,53.0,2024
+362118002991,North Salem Middle School/High School,North Salem Central School District,North Salem,,Rest of NYS,41.3554,-73.5953,60,42.4,0,181804.0,66.6,2024
+362121002997,Cicero-North Syracuse High School,North Syracuse Central School District,Cicero,,Rest of NYS,43.1744,-76.104,567,216.6,0,92893.0,33.6,2024
+362124003013,North Tonawanda High School,North Tonawanda City School District,North Tonawanda,,Rest of NYS,43.0511,-78.8711,225,322.3,0,66961.0,27.1,2024
+362126003024,Northern Adirondack Middle/High School,Northern Adirondack Central School District,Ellenburg Depot,,Rest of NYS,44.89419,-73.84328,53,286.8,0,59836.0,11.8,2024
+362127003033,Northport Senior High School,Northport-East Northport Union Free School District,Northport,Suffolk,Long Island,40.8796,-73.3408,413,9.8,0,159021.0,56.3,2024
+362130003038,Northville High School,Northville Central School District,Northville,,Rest of NYS,43.2244,-74.1759,34,174.8,0,70625.0,29.2,2024
+362133003039,Norwich High School,Norwich City School District,Norwich,,Rest of NYS,42.52681,-75.51484,130,163.2,0,60143.0,22.3,2024
+362136003045,Norwood-Norfolk School,Norwood-Norfolk Central School District,Norwood,,Rest of NYS,44.775,-74.9884,74,288.9,0,62672.0,17.2,2024
+362145003047,Dalton-Nunda Secondary School,Dalton-Nunda Central School District (Keshequa),Nunda,,Rest of NYS,42.57844,-77.94077,48,265.3,0,64244.0,21.1,2024
+362148003051,Nyack Senior High School,Nyack Union Free School District,Nyack,,Rest of NYS,41.1072,-73.9313,198,35.9,0,127383.0,62.4,2024
+362151003055,Oakfield-Alabama Middle School High School,Oakfield-Alabama Central School District,Oakfield,,Rest of NYS,43.0737,-78.2787,66,296.9,0,74336.0,26.2,2024
+362157003059,School 7-Oceanside Senior High School,Oceanside Union Free School District,Oceanside,Nassau,Long Island,40.6371,-73.63,439,13.3,0,150485.0,49.3,2024
+362157006053,Castleton Academy High School Of Oceanside,Oceanside Union Free School District,Oceanside,Nassau,Long Island,40.64403,-73.63601,18,13.3,0,150485.0,49.3,2024
+362163003068,Odessa-Montour Junior/Senior High School,Odessa-Montour Central School District,Odessa,,Rest of NYS,42.3349,-76.7928,42,205.7,0,68708.0,26.3,2024
+362166004325,Ogdensburg Free Academy,Ogdensburg City School District,Ogdensburg,,Rest of NYS,44.6892,-75.4846,112,291.3,0,64423.0,17.9,2024
+362172003082,Olean Senior High School,Olean City School District,Olean,,Rest of NYS,42.0823,-78.4345,113,275.7,0,52426.0,29.4,2024
+362178003095,Oneonta Senior High School,Oneonta City School District,Oneonta,,Rest of NYS,42.46981,-75.05108,125,145.2,0,65564.0,43.4,2024
+362181003098,Onondaga Senior High School,Onondaga Central School District,Nedrow,,Rest of NYS,42.9314,-76.2051,59,207.7,0,88037.0,33.0,2024
+362184003101,Onteora High School,Onteora Central School District,Boiceville,,Rest of NYS,42.00946,-74.26672,109,97.0,0,86117.0,56.0,2024
+362190003110,Orchard Park High School,Orchard Park Central School District,Orchard Park,,Rest of NYS,42.7735,-78.7302,362,307.3,0,112341.0,50.6,2024
+362196003116,Oriskany Junior-Senior High School,Oriskany Central School District,Oriskany,,Rest of NYS,43.162,-75.3398,44,193.2,0,97313.0,28.7,2024
+362202003121,Ossining High School,Ossining Union Free School District,Ossining,,Rest of NYS,41.16,-73.8601,464,36.0,0,118700.0,44.7,2024
+362205003130,Oswego High School,Oswego City School District,Oswego,,Rest of NYS,43.4504,-76.5245,243,244.9,0,64752.0,28.6,2024
+362214003134,South Seneca Middle/High School,South Seneca Central School District,Ovid,,Rest of NYS,42.67243,-76.82141,49,219.8,0,70185.0,26.6,2024
+362217003138,Owego Free Academy,Owego-Apalachin Central School District,Owego,,Rest of NYS,42.11725,-76.2729,164,175.1,0,72900.0,28.8,2024
+362226003143,Oxford Academy High School,Oxford Academy And Central School District,Oxford,,Rest of NYS,42.4408,-75.6054,40,162.1,0,66250.0,15.7,2024
+362229003147,Oyster Bay High School,Oyster Bay-East Norwich Central School District,Oyster Bay,Nassau,Long Island,40.8707,-73.52574,96,9.5,0,149003.0,59.2,2024
+362238003153,Palmyra-Macedon Senior High School,Palmyra-Macedon Central School District,Palmyra,,Rest of NYS,43.0585,-77.2459,126,253.1,0,75524.0,27.1,2024
+362241003156,Panama High School,Panama Central School District,Panama,,Rest of NYS,42.0781,-79.48521,45,327.6,0,68343.0,21.9,2024
+362244003158,Parishville-Hopkinton Junior-Senior High School,Parishville-Hopkinton Central School District,Parishville,,Rest of NYS,44.6306,-74.81168,26,276.9,0,72366.0,25.1,2024
+362247003165,Patchogue-Medford High School,Patchogue-Medford Union Free School District,Medford,Suffolk,Long Island,40.80921,-72.98834,663,23.4,0,113420.0,30.7,2024
+362250003171,Pavilion Junior-Senior High School,Pavilion Central School District,Pavilion,,Rest of NYS,42.87195,-78.0184,49,278.4,0,80690.0,23.0,2024
+362253003173,Pawling High School,Pawling Central School District,Pawling,,Rest of NYS,41.5783,-73.5849,81,57.5,0,125475.0,44.4,2024
+362256003178,Pearl River High School,Pearl River Union Free School District,Pearl River,,Rest of NYS,41.0612,-74.0093,192,37.1,0,145714.0,51.1,2024
+362265003181,Peekskill High School,Peekskill City School District,Peekskill,,Rest of NYS,41.2883,-73.9178,307,44.9,0,86096.0,38.5,2024
+362268003188,Pelham Memorial High School,Pelham Union Free School District,Pelham,,Rest of NYS,40.90286,-73.81179,222,22.6,0,210813.0,75.1,2024
+362271003196,Penfield Senior High School,Penfield Central School District,Penfield,,Rest of NYS,43.1362,-77.471,343,265.4,0,106347.0,61.0,2024
+362274003200,Penn Yan Academy,Penn Yan Central School District,Penn Yan,,Rest of NYS,42.6647,-77.0617,101,229.5,0,71770.0,30.5,2024
+362277003204,Perry Junior-Senior High School,Perry Central School District,Perry,,Rest of NYS,42.7253,-78.0027,62,272.8,0,64120.0,20.5,2024
+362283003209,Peru High School,Peru Central School District,Peru,,Rest of NYS,44.58284,-73.53436,133,264.5,0,95886.0,30.5,2024
+362289003214,Midlakes Middle/High School,Phelps-Clifton Springs Central School District,Clifton Springs,,Rest of NYS,42.95699,-77.09752,119,242.8,0,71069.0,25.3,2024
+362292003219,John C Birdlebough High School,Phoenix Central School District,Phoenix,,Rest of NYS,43.2351,-76.3046,117,226.4,0,71473.0,26.3,2024
+362301003228,Pine Bush Senior High School,Pine Bush Central School District,Pine Bush,,Rest of NYS,41.6024,-74.30754,398,74.3,0,107766.0,24.9,2024
+362304003231,Stissing Mountain Junior/Senior High School,Pine Plains Central School District,Pine Plains,,Rest of NYS,41.98405,-73.6628,63,85.7,0,92353.0,41.4,2024
+362307003232,Pine Valley Central Junior-Senior High School,Pine Valley Central School District (South Dayton),South Dayton,,Rest of NYS,42.3399,-79.09149,37,313.3,0,57574.0,17.7,2024
+362316003241,Pittsford-Mendon High School,Pittsford Central School District,Pittsford,,Rest of NYS,43.0601,-77.5177,241,264.2,0,153694.0,75.7,2024
+362316003242,Pittsford Sutherland High School,Pittsford Central School District,Pittsford,,Rest of NYS,43.0885,-77.5237,220,265.6,0,153694.0,75.7,2024
+362319003248,Plainedge Senior High School,Plainedge Union Free School District,Massapequa,Nassau,Long Island,40.70001,-73.47476,204,4.5,0,162138.0,47.8,2024
+362322003256,Plainview-Old Bethpage/Jfk High School,Plainview-Old Bethpage Central School District,Plainview,Nassau,Long Island,40.7818,-73.4584,440,2.5,0,185405.0,67.2,2024
+362328003263,Plattsburgh Senior High School,Plattsburgh City School District,Plattsburgh,,Rest of NYS,44.687,-73.4707,150,271.7,0,57630.0,40.4,2024
+362331003265,Pleasantville High School,Pleasantville Union Free School District,Pleasantville,,Rest of NYS,41.13276,-73.78505,138,32.1,0,182722.0,74.0,2024
+362337003269,Poland Junior-Senior High School,Poland Central School District,Poland,,Rest of NYS,43.2288,-75.0569,42,190.3,0,86201.0,23.4,2024
+362343003272,Port Byron Senior High School,Port Byron Central School District,Port Byron,,Rest of NYS,43.0416,-76.6169,58,228.0,0,66786.0,14.1,2024
+362346003278,Port Chester Senior High School,Port Chester-Rye Union Free School District,Port Chester,,Rest of NYS,41.0117,-73.6789,388,22.1,0,94685.0,38.5,2024
+362349003280,Earl L Vandermeulen High School,Port Jefferson Union Free School District,Port Jefferson,Suffolk,Long Island,40.93991,-73.0702,78,22.7,0,165458.0,68.8,2024
+362352003286,Port Jervis Senior High School,Port Jervis City School District,Port Jervis,,Rest of NYS,41.38012,-74.67322,199,78.1,0,61332.0,18.6,2024
+362358003295,Paul D Schreiber Senior High School,Port Washington Union Free School District,Port Washington,Nassau,Long Island,40.8303,-73.6796,443,14.2,0,154729.0,69.1,2024
+362364003298,Portville Junior-Senior High School,Portville Central School District,Portville,,Rest of NYS,42.033,-78.3311,84,269.6,0,71985.0,24.7,2024
+362367003301,Potsdam Senior High School,Potsdam Central School District,Potsdam,,Rest of NYS,44.67499,-74.98042,96,282.1,0,55714.0,41.8,2024
+362376003307,Poughkeepsie High School,Poughkeepsie City School District,Poughkeepsie,,Rest of NYS,41.6948,-73.9138,283,69.7,0,60741.0,31.9,2024
+362388003312,Pulaski Middle-High School,Pulaski Central School District,Pulaski,,Rest of NYS,43.5522,-76.1244,80,237.7,0,66563.0,18.8,2024
+362400004837,Putnam Valley High School,Putnam Valley Central School District,Putnam Valley,,Rest of NYS,41.3366,-73.8581,137,46.0,0,132534.0,48.5,2024
+362403003318,Queensbury Senior High School,Queensbury Union Free School District,Queensbury,,Rest of NYS,43.33043,-73.6929,208,178.4,0,86375.0,42.0,2024
+362409003321,Randolph Senior High School,Randolph Central School District,Randolph,,Rest of NYS,42.16569,-78.96612,65,303.5,0,75372.0,21.2,2024
+362415003327,Ravena-Coeymans-Selkirk Senior High School,Ravena-Coeymans-Selkirk Central School District,Ravena,,Rest of NYS,42.49824,-73.823,120,122.1,0,93346.0,34.4,2024
+362421003330,Red Creek High School,Red Creek Central School District,Red Creek,,Rest of NYS,43.2391,-76.7176,53,241.0,0,63723.0,21.2,2024
+362424003334,Red Hook Senior High School,Red Hook Central School District,Red Hook,,Rest of NYS,41.9997,-73.8842,129,89.2,0,108598.0,53.1,2024
+362427003336,Red Jacket High School,Manchester-Shortsville Central School District (Red Jacket),Shortsville,,Rest of NYS,42.95975,-77.2322,58,248.4,0,82008.0,19.3,2024
+362436003338,Remsen Junior-Senior High School,Remsen Central School District,Remsen,,Rest of NYS,43.3326,-75.18942,36,199.7,0,64688.0,28.9,2024
+362445003341,Rensselaer Junior/Senior High School,Rensselaer City School District,Rensselaer,,Rest of NYS,42.65411,-73.72112,53,132.0,0,70080.0,26.1,2024
+362448003345,Rhinebeck Senior High School,Rhinebeck Central School District,Rhinebeck,,Rest of NYS,41.9256,-73.9004,78,84.5,0,97785.0,55.2,2024
+362463003350,Blind Brook High School,Blind Brook-Rye Union Free School District,Rye Brook,,Rest of NYS,41.0318,-73.6746,100,23.1,0,250001.0,88.0,2024
+362469003359,Riverhead Senior High School,Riverhead Central School District,Riverhead,Suffolk,Long Island,40.928,-72.6769,520,41.2,0,85671.0,26.3,2024
+362475003363,East Upper High School,Rochester City School District,Rochester,,Rest of NYS,43.1589,-77.5646,217,270.1,0,47213.0,30.0,2024
+362475003371,James Monroe Upper School,Rochester City School District,Rochester,,Rest of NYS,43.14705,-77.59823,227,271.0,0,47213.0,30.0,2024
+362475003420,School Without Walls,Rochester City School District,Rochester,,Rest of NYS,43.1476,-77.6001,58,271.1,0,47213.0,30.0,2024
+362475003422,Joseph C Wilson Magnet High School,Rochester City School District,Rochester,,Rest of NYS,43.1403,-77.6372,277,272.3,0,47213.0,30.0,2024
+362475004787,School Of The Arts,Rochester City School District,Rochester,,Rest of NYS,43.1587,-77.5905,178,271.1,0,47213.0,30.0,2024
+362475006177,Rochester Early College International High School,Rochester City School District,Rochester,,Rest of NYS,43.1483,-77.6156,100,271.7,0,47213.0,30.0,2024
+362475006216,Edison Career And Technology High School,Rochester City School District,Rochester,,Rest of NYS,43.1776,-77.6706,348,275.2,0,47213.0,30.0,2024
+362475006532,Monroe Correctional Facility,Rochester City School District,Rochester,,Rest of NYS,43.10658,-77.6124,10,269.9,0,84376.0,44.8,2024
+362475006784,Padilla High School,Rochester City School District,Rochester,,Rest of NYS,43.18817,-77.59796,433,272.7,0,47213.0,30.0,2024
+362478003431,South Side High School,Rockville Centre Union Free School District,Rockville Centre,Nassau,Long Island,40.6674,-73.6209,231,11.8,0,148622.0,63.5,2024
+362484003437,Rocky Point High School,Rocky Point Union Free School District,Rocky Point,Suffolk,Long Island,40.94053,-72.94209,251,28.5,0,125575.0,38.3,2024
+362490003449,Rome Free Academy,Rome City School District,Rome,,Rest of NYS,43.2112,-75.4158,378,198.1,0,61548.0,22.8,2024
+362496003458,Rondout Valley High School,Rondout Valley Central School District,Accord,,Rest of NYS,41.8144,-74.1884,133,83.2,0,89432.0,49.5,2024
+362499003463,Roosevelt High School,Roosevelt Union Free School District,Roosevelt,Nassau,Long Island,40.6886,-73.5807,296,9.2,0,123810.0,28.5,2024
+362505003470,Roslyn High School,Roslyn Union Free School District,Roslyn Heights,Nassau,Long Island,40.7925,-73.6397,262,11.4,0,184034.0,71.8,2024
+362514003476,Royalton-Hartland High School,Royalton-Hartland Central School District,Middleport,,Rest of NYS,43.21174,-78.46842,77,310.0,0,90614.0,22.1,2024
+362517003485,Rush-Henrietta Senior High School,Rush-Henrietta Central School District,Henrietta,,Rest of NYS,43.058,-77.6066,450,267.7,0,84376.0,44.8,2024
+362526003492,Rye High School,Rye City School District,Rye,,Rest of NYS,40.973,-73.687,229,20.3,0,230729.0,80.2,2024
+362529003496,Rye Neck Senior High School,Rye Neck Union Free School District,Mamaroneck,,Rest of NYS,40.9582,-73.7155,151,20.6,0,160511.0,67.4,2024
+362532003497,S S Seward Institute,Florida Union Free School District,Florida,,Rest of NYS,41.3338,-74.3562,54,62.8,0,120119.0,30.0,2024
+362535004567,Sachem High School North,Sachem Central School District,Lake Ronkonkoma,Suffolk,Long Island,40.8383,-73.1015,509,18.1,0,131186.0,34.4,2024
+362535005740,Sachem High School East,Sachem Central School District,Farmingville,Suffolk,Long Island,40.8444,-73.0122,520,22.7,0,131186.0,34.4,2024
+362538003514,Pierson Middle/High School,Sag Harbor Union Free School District,Sag Harbor,Suffolk,Long Island,40.9943,-72.2888,76,61.9,0,127902.0,53.6,2024
+362544003519,Salamanca High School,Salamanca City School District,Salamanca,,Rest of NYS,42.16048,-78.73903,85,292.3,0,44408.0,15.2,2024
+362547003521,Salem High School,Salem Central School District,Salem,,Rest of NYS,43.1738,-73.3241,37,167.1,0,75972.0,32.6,2024
+362550003524,Salmon River High School,Salmon River Central School District,Fort Covington,,Rest of NYS,44.96181,-74.51896,84,295.9,0,51107.0,18.2,2024
+362565003527,Sandy Creek High School,Sandy Creek Central School District,Sandy Creek,,Rest of NYS,43.64676,-76.07637,45,241.6,0,68750.0,19.6,2024
+362574003535,Saranac Lake Senior High School,Saranac Lake Central School District,Saranac Lake,,Rest of NYS,44.32772,-74.14378,88,249.5,0,69873.0,38.3,2024
+362577003543,Saratoga Springs High School,Saratoga Springs City Sd,Saratoga Springs,,Rest of NYS,43.07364,-73.79891,427,161.3,0,103526.0,55.6,2024
+362580003549,Saugerties Senior High School,Saugerties Central School District,Saugerties,,Rest of NYS,42.0861,-73.9476,210,95.8,0,79804.0,34.9,2024
+362592003557,Sayville High School,Sayville Union Free School District,West Sayville,Suffolk,Long Island,40.7349,-73.094,212,17.6,0,151146.0,53.9,2024
+362595003566,Scarsdale Senior High School,Scarsdale Union Free School District,Scarsdale,,Rest of NYS,40.995,-73.793,356,25.3,0,250001.0,91.1,2024
+362598003571,Schalmont High School,Schalmont Central School District,Schenectady,,Rest of NYS,42.7822,-74.0166,121,143.2,0,87871.0,31.6,2024
+362601003583,Schenectady High School,Schenectady City School District,Schenectady,,Rest of NYS,42.8147,-73.9108,657,144.4,0,58399.0,25.4,2024
+362607003596,Maple Hill Junior/Senior High School,Schodack Central School District,Castleton,,Rest of NYS,42.5237,-73.7113,59,123.0,0,102123.0,35.2,2024
+362610003598,Schoharie High School,Schoharie Central School District,Schoharie,,Rest of NYS,42.66731,-74.30806,60,139.7,0,80089.0,26.0,2024
+362616003602,Schuylerville High School,Schuylerville Central School District,Schuylerville,,Rest of NYS,43.1059,-73.5814,117,162.5,0,99418.0,39.8,2024
+362631003609,Scotia-Glenville Senior High School,Scotia-Glenville Central School District,Scotia,,Rest of NYS,42.8362,-73.9737,161,146.4,0,95076.0,39.5,2024
+362637003614,North Shore Senior High School,North Shore Central School District,Glen Head,Nassau,Long Island,40.8383,-73.6315,193,12.1,0,156458.0,65.6,2024
+362640003620,Seaford Senior High School,Seaford Union Free School District,Seaford,Nassau,Long Island,40.6856,-73.4936,156,5.8,0,170341.0,45.9,2024
+362643003624,Mynderse Academy,Seneca Falls Central School District,Seneca Falls,,Rest of NYS,42.9219,-76.798,90,229.4,0,69038.0,28.7,2024
+362652003626,Elmont Memorial High School,Sewanhaka Central High School District,Elmont,Nassau,Long Island,40.6967,-73.7184,259,15.7,0,,,2024
+362652003627,Floral Park Memorial High School,Sewanhaka Central High School District,Floral Park,Nassau,Long Island,40.71461,-73.7062,210,14.8,0,,,2024
+362652003628,H Frank Carey High School,Sewanhaka Central High School District,Franklin Square,Nassau,Long Island,40.714,-73.6679,311,12.9,0,,,2024
+362652003629,New Hyde Park Memorial High School,Sewanhaka Central High School District,New Hyde Park,Nassau,Long Island,40.7418,-73.6763,298,13.0,0,,,2024
+362652003630,Sewanhaka High School,Sewanhaka Central High School District,Floral Park,Nassau,Long Island,40.7177,-73.6899,319,14.0,0,,,2024
+362667003640,Shenendehowa High School,Shenendehowa Central School District,Clifton Park,,Rest of NYS,42.86252,-73.80143,715,146.8,0,115844.0,53.2,2024
+362670003645,Sherburne-Earlville Senior High School,Sherburne-Earlville Central School District,Sherburne,,Rest of NYS,42.6912,-75.4967,84,171.2,0,65912.0,20.0,2024
+362673003650,Sherman High School,Sherman Central School District,Sherman,,Rest of NYS,42.1614,-79.5936,26,334.4,0,53472.0,15.7,2024
+362676003653,Vernon-Verona-Sherrill Senior High School,Sherrill City School District,Verona,,Rest of NYS,43.11588,-75.56877,147,196.8,0,78657.0,24.9,2024
+362684003657,Shoreham-Wading River High School,Shoreham-Wading River Central School District,Shoreham,Suffolk,Long Island,40.94226,-72.86746,163,32.1,0,146105.0,46.2,2024
+362685003663,Sidney High School,Sidney Central School District,Sidney,,Rest of NYS,42.304,-75.3862,93,147.5,0,55041.0,22.5,2024
+362688003666,Silver Creek High School,Silver Creek Central School District,Silver Creek,,Rest of NYS,42.5324,-79.1633,75,321.2,0,69567.0,26.4,2024
+362694003668,Skaneateles Senior High School,Skaneateles Central School District,Skaneateles,,Rest of NYS,42.9516,-76.4217,110,216.5,0,104013.0,55.7,2024
+362700003672,John F Kennedy Senior High School,Cheektowaga-Sloan Union Free School District,Cheektowaga,,Rest of NYS,42.8763,-78.7749,76,312.5,0,69921.0,20.5,2024
+362706000327,Smithtown High School-West,Smithtown Central School District,Smithtown,Suffolk,Long Island,40.86319,-73.24266,294,12.3,0,149513.0,52.9,2024
+362706005839,Smithtown High School East,Smithtown Central School District,Saint James,Suffolk,Long Island,40.87098,-73.16574,375,16.0,0,149513.0,52.9,2024
+362712003694,Sodus Jr/Sr High School,Sodus Central School District,Sodus,,Rest of NYS,43.22923,-77.06238,66,253.4,0,71188.0,20.9,2024
+362715003699,Solvay High School,Solvay Union Free School District,Solvay,,Rest of NYS,43.058,-76.2155,107,214.3,0,66882.0,24.6,2024
+362718003703,Somers Senior High School,Somers Central School District,Lincolndale,,Rest of NYS,41.312,-73.71431,237,41.3,0,168856.0,66.7,2024
+362721003704,Colonie Central High School,South Colonie Central School District,Albany,,Rest of NYS,42.7089,-73.8083,397,136.3,0,100103.0,39.0,2024
+362724003718,South Glens Falls Senior High School,South Glens Falls Central School District,South Glens Falls,,Rest of NYS,43.2797,-73.6549,226,174.7,0,83030.0,30.6,2024
+362730003729,Walt Whitman High School,South Huntington Union Free School District,Huntington Station,Suffolk,Long Island,40.8277,-73.4251,488,5.1,0,154054.0,47.1,2024
+362736003735,South Lewis High School,South Lewis Central School District,Turin,,Rest of NYS,43.6362,-75.39442,42,223.1,0,64234.0,16.9,2024
+362745003741,Tappan Zee High School,South Orangetown Central School District,Orangeburg,,Rest of NYS,41.0491,-73.9542,241,34.2,0,149020.0,59.8,2024
+362754003745,Southampton High School,Southampton Union Free School District,Southampton,Suffolk,Long Island,40.8905,-72.3751,183,56.0,0,161912.0,61.3,2024
+362757003749,Southern Cayuga  7-12 Secondary School,Southern Cayuga Central School District,Aurora,,Rest of NYS,42.73427,-76.61557,46,214.0,0,86250.0,33.3,2024
+362762003751,Southold Junior-Senior High School,Southold Union Free School District,Southold,Suffolk,Long Island,41.0605,-72.4322,75,56.3,0,128101.0,54.3,2024
+362766003756,Southwestern Senior High School,Southwestern Central School District At Jamestown,Jamestown,,Rest of NYS,42.09131,-79.29168,90,318.2,0,62895.0,27.9,2024
+362775003759,Spencer-Van Etten High School,Spencer-Van Etten Central School District,Spencer,,Rest of NYS,42.2041,-76.5221,59,189.2,0,64609.0,23.6,2024
+362778003762,Spencerport High School,Spencerport Central School District,Spencerport,,Rest of NYS,43.18579,-77.7823,259,280.1,0,89483.0,37.6,2024
+362781003779,Ramapo High School,East Ramapo Central School District (Spring Valley),Spring Valley,,Rest of NYS,41.1357,-74.06293,381,42.4,0,79627.0,27.7,2024
+362781003782,Spring Valley High School,East Ramapo Central School District (Spring Valley),Spring Valley,,Rest of NYS,41.10717,-74.05589,414,40.9,0,79627.0,27.7,2024
+362796003791,Saint Lawrence High School,Brasher Falls Central School District,Brasher Falls,,Rest of NYS,44.803,-74.7646,62,287.8,0,65377.0,17.3,2024
+362798003792,Greenburgh Academy,Greenburgh-North Castle Union Free School District,Yonkers,,Rest of NYS,40.9505,-73.8862,61,27.5,0,83549.0,35.7,2024
+362798004904,Reach Academy (The),Greenburgh-North Castle Union Free School District,West Harrison,,Rest of NYS,41.03838,-73.74883,2,25.8,0,164250.0,60.4,2024
+362798005843,Clark Academy,Greenburgh-North Castle Union Free School District,Dobbs Ferry,,Rest of NYS,41.00604,-73.88035,33,29.4,0,142228.0,69.1,2024
+362798006356,Kaplan Career Academy,Greenburgh-North Castle Union Free School District,New Windsor,,Rest of NYS,41.46009,-74.0443,12,58.4,0,81328.0,29.1,2024
+362805003798,Starpoint High School,Starpoint Central School District,Lockport,,Rest of NYS,43.12434,-78.80742,255,321.8,0,95420.0,37.4,2024
+362811003800,Stillwater Middle School High School,Stillwater Central School District,Stillwater,,Rest of NYS,42.9486,-73.6414,72,151.9,0,100385.0,31.1,2024
+362820003809,Ward Melville Senior High School,Three Village Central School District,East Setauket,Suffolk,Long Island,40.9161,-73.0753,522,21.6,0,162868.0,62.9,2024
+362832003818,Suffern Senior High School,Suffern Central School District,Suffern,,Rest of NYS,41.13406,-74.11039,382,44.3,0,103105.0,43.7,2024
+362838003825,Susquehanna Valley Senior High School,Susquehanna Valley Central School District,Conklin,,Rest of NYS,42.0765,-75.8231,90,154.3,0,68652.0,26.6,2024
+362850003832,Sweet Home Senior High School,Sweet Home Central School District,Amherst,,Rest of NYS,43.0102,-78.7973,285,317.7,0,68114.0,46.3,2024
+362856003843,Syosset Senior High School,Syosset Central School District,Syosset,Nassau,Long Island,40.8291,-73.4837,602,5.9,0,194955.0,69.1,2024
+362859003850,Corcoran High School,Syracuse City School District,Syracuse,,Rest of NYS,43.0175,-76.1735,372,210.8,0,47819.0,31.2,2024
+362859003864,Henninger High School,Syracuse City School District,Syracuse,,Rest of NYS,43.0578,-76.1191,420,211.0,0,47819.0,31.2,2024
+362859003871,Nottingham High School,Syracuse City School District,Syracuse,,Rest of NYS,43.0411,-76.0979,364,209.5,0,47819.0,31.2,2024
+362859005977,Institute Of Technology At Syracuse Central,Syracuse City School District,Syracuse,,Rest of NYS,43.04214,-76.14925,146,211.3,0,47819.0,31.2,2024
+362859006467,Onondaga Cnty Sheriff'S Dept,Syracuse City School District,Syracuse,,Rest of NYS,43.04618,-76.14655,8,211.4,0,47819.0,31.2,2024
+362859006480,Public Service Leadership Academy At Fowler,Syracuse City School District,Syracuse,,Rest of NYS,43.04385,-76.17342,258,212.2,0,47819.0,31.2,2024
+362862003886,Taconic Hillsjunior/Senior High School,Taconic Hills Central School District,Craryville,,Rest of NYS,42.1704,-73.6004,68,98.1,0,81225.0,36.5,2024
+362865003889,Sleepy Hollow High School,Union Free School District Of The Tarrytowns,Sleepy Hollow,,Rest of NYS,41.08406,-73.85697,217,32.0,0,104500.0,54.1,2024
+362868003895,Ticonderoga Junior-Senior High School,Ticonderoga Central School District,Ticonderoga,,Rest of NYS,43.8421,-73.4275,50,213.2,0,70737.0,32.4,2024
+362871003899,Tioga Senior High School,Tioga Central School District,Tioga Center,,Rest of NYS,42.05784,-76.35116,64,176.5,0,70781.0,14.4,2024
+362874003907,Tonawanda Middle/High School,Tonawanda City School District,Tonawanda,,Rest of NYS,43.01007,-78.89768,130,322.2,0,58326.0,28.5,2024
+362889003910,Tri-Valley Secondary School,Tri-Valley Central School District,Grahamsville,,Rest of NYS,41.84835,-74.5391,70,95.1,0,76328.0,37.2,2024
+362895003918,Troy High School,Troy City School District,Troy,,Rest of NYS,42.7266,-73.6711,296,136.7,0,67725.0,42.4,2024
+362898003921,Charles O Dickerson High School,Trumansburg Central School District,Trumansburg,,Rest of NYS,42.53679,-76.65218,62,207.3,0,80433.0,47.0,2024
+362904003923,Tuckahoe High School,Tuckahoe Union Free School District,Eastchester,,Rest of NYS,40.94294,-73.81246,82,24.0,0,155000.0,64.3,2024
+362913003927,Tully Junior-Senior High School,Tully Central School District,Tully,,Rest of NYS,42.7959,-76.1142,51,197.8,0,94125.0,43.6,2024
+362916003929,Tupper Lake Middle-High School,Tupper Lake Central School District,Tupper Lake,,Rest of NYS,44.2231,-74.4609,65,245.3,0,67019.0,21.4,2024
+362919003930,George F Baker High School,Tuxedo Union Free School District,Tuxedo Park,,Rest of NYS,41.18852,-74.18528,11,49.7,0,150625.0,49.8,2024
+362924003934,Unatego Junior-Senior High School,Otego-Unadilla Central School District,Otego,,Rest of NYS,42.37059,-75.22563,46,145.3,0,65042.0,23.5,2024
+362925003937,Union Springs High School,Union Springs Central School District,Union Springs,,Rest of NYS,42.85033,-76.69184,41,222.1,0,92167.0,27.3,2024
+362928003944,Uniondale High School,Uniondale Union Free School District,Uniondale,Nassau,Long Island,40.7057,-73.5814,510,8.7,0,133083.0,28.2,2024
+362937003963,Thomas R Proctor High School,Utica City School District,Utica,,Rest of NYS,43.0822,-75.2149,692,185.2,0,52484.0,22.4,2024
+362940004537,Valhalla High School,Valhalla Union Free School District,Valhalla,,Rest of NYS,41.09135,-73.77598,111,29.5,0,150223.0,55.2,2024
+362952003980,Valley Stream Central High School,Valley Stream Central High School District,Valley Stream,Nassau,Long Island,40.6705,-73.7003,361,15.4,0,,,2024
+362952003982,Valley Stream North High School,Valley Stream Central High School District,Franklin Square,Nassau,Long Island,40.68728,-73.67448,237,13.7,0,,,2024
+362952003983,Valley Stream South High School,Valley Stream Central High School District,Valley Stream,Nassau,Long Island,40.6542,-73.714,192,16.5,0,,,2024
+362961003992,Vestal Senior High School,Vestal Central School District,Vestal,,Rest of NYS,42.0857,-76.046,249,164.1,0,86826.0,44.0,2024
+362964003996,Victor Senior High School,Victor Central School District,Victor,,Rest of NYS,42.9928,-77.41645,327,257.3,0,100570.0,50.4,2024
+362967003997,Clayton A Bouton High School,Voorheesville Central School District,Voorheesville,,Rest of NYS,42.64145,-73.96428,96,133.2,0,121216.0,55.4,2024
+362979004004,Wallkill Senior High School,Wallkill Central School District,Wallkill,,Rest of NYS,41.61027,-74.16808,206,70.5,0,110791.0,27.8,2024
+362985004011,Wantagh Senior High School,Wantagh Union Free School District,Wantagh,Nassau,Long Island,40.68962,-73.51353,209,6.3,0,180443.0,54.5,2024
+362988004018,John Jay Senior High School,Wappingers Central School District,Hopewell Junction,,Rest of NYS,41.54041,-73.83324,482,58.2,0,113992.0,42.8,2024
+362988004022,Roy C Ketcham Senior High School,Wappingers Central School District,Wappingers Falls,,Rest of NYS,41.59703,-73.89229,434,63.0,0,113992.0,42.8,2024
+362988005598,Orchard View Alternative High School,Wappingers Central School District,Hopewell Junction,,Rest of NYS,41.53682,-73.84101,19,58.1,0,113992.0,42.8,2024
+362991004028,Warrensburg Junior-Senior High School,Warrensburg Central School District,Warrensburg,,Rest of NYS,43.4983,-73.763,47,190.2,0,62214.0,19.7,2024
+362994004030,Warsaw Senior High School,Warsaw Central School District,Warsaw,,Rest of NYS,42.74408,-78.13609,68,279.4,0,58051.0,17.2,2024
+362997004034,Warwick Valley High School,Warwick Valley Central School District,Warwick,,Rest of NYS,41.2532,-74.3883,326,60.9,0,132581.0,47.5,2024
+363003004040,Washingtonville Senior High School,Washingtonville Central School District,Washingtonville,,Rest of NYS,41.42454,-74.1731,342,60.4,0,104512.0,34.8,2024
+363006004042,Waterford-Halfmoon Junior-Senior High School,Waterford-Halfmoon Union Free School District,Waterford,,Rest of NYS,42.81301,-73.68347,41,142.7,0,80962.0,24.0,2024
+363012004057,Watertown Senior High School,Watertown City School District,Watertown,,Rest of NYS,43.9578,-75.9127,275,255.2,0,56155.0,27.2,2024
+363016004538,Waterville Jr/Sr High School,Waterville Central School District,Waterville,,Rest of NYS,42.924,-75.3926,56,180.9,0,79648.0,22.6,2024
+363021004061,Watervliet Junior-Senior High School,Watervliet City School District,Watervliet,,Rest of NYS,42.7311,-73.7159,94,137.3,0,59194.0,18.8,2024
+363024004062,Watkins Glen Central High School,Watkins Glen Central School District,Watkins Glen,,Rest of NYS,42.3741,-76.8646,65,210.3,0,66438.0,28.4,2024
+363027004069,Waverly High School,Waverly Central School District,Waverly,,Rest of NYS,42.0138,-76.5312,100,183.2,0,56616.0,17.2,2024
+363033004078,Wayne Senior High School,Wayne Central School District,Ontario Center,,Rest of NYS,43.22388,-77.3045,170,262.5,0,83081.0,32.2,2024
+363036004087,Webster-Schroeder High School,Webster Central School District,Webster,,Rest of NYS,43.2039,-77.4701,287,268.2,0,101912.0,47.7,2024
+363036004865,Thomas High School,Webster Central School District,Webster,,Rest of NYS,43.2202,-77.4735,299,269.0,0,101912.0,47.7,2024
+363039004093,Webutuck High School,Northeast Central School District,Amenia,,Rest of NYS,41.88636,-73.53592,45,78.3,0,83452.0,38.6,2024
+363042004095,Weedsport Junior-Senior High School,Weedsport Central School District,Weedsport,,Rest of NYS,43.0495,-76.5534,51,226.0,0,79088.0,24.3,2024
+363048004099,Wellsville Secondary School,Wellsville Central School District,Wellsville,,Rest of NYS,42.1194,-77.9489,90,252.9,0,63564.0,24.4,2024
+363054004106,West Babylon Senior High School,West Babylon Union Free School District,West Babylon,Suffolk,Long Island,40.7027,-73.3449,329,5.6,0,126155.0,34.4,2024
+363060004109,West Canada Valley Junior-Senior High School,West Canada Valley Central School District,Newport,,Rest of NYS,43.16265,-75.00006,57,184.9,0,84894.0,15.9,2024
+363063004119,West Genesee Senior High School,West Genesee Central School District,Camillus,,Rest of NYS,43.0402,-76.266,357,215.2,0,87911.0,44.9,2024
+363066004124,West Hempstead Secondary School,West Hempstead Union Free School District,West Hempstead,Nassau,Long Island,40.6943,-73.6612,152,12.9,0,163099.0,51.1,2024
+363069004135,West Islip Senior High School,West Islip Union Free School District,West Islip,Suffolk,Long Island,40.7015,-73.3022,313,7.6,0,176775.0,49.8,2024
+363078004149,West Seneca East Senior High School,West Seneca Central School District,West Seneca,,Rest of NYS,42.8342,-78.7292,198,309.1,0,78202.0,32.7,2024
+363078004151,West Seneca West Senior High School,West Seneca Central School District,West Seneca,,Rest of NYS,42.8324,-78.7743,265,311.1,0,78202.0,32.7,2024
+363093004156,Mount Markham Senior High School,Mount Markham Central School District,West Winfield,,Rest of NYS,42.8907,-75.1841,70,173.1,0,68309.0,19.2,2024
+363096004162,Westbury High School,Westbury Union Free School District,Old Westbury,Nassau,Long Island,40.7688,-73.5876,405,8.4,0,151456.0,32.2,2024
+363099003239,Westfield Middle School,Westfield Central School District,Westfield,,Rest of NYS,42.3296,-79.56877,0,336.4,0,52075.0,25.5,2024
+363099004164,Westfield High School,Westfield Central School District,Westfield,,Rest of NYS,42.3296,-79.56877,43,336.4,0,52075.0,25.5,2024
+363102004166,Westhampton Beach Senior High School,Westhampton Beach Union Free School District,Westhampton Beach,Suffolk,Long Island,40.8195,-72.6494,232,41.1,0,131167.0,56.7,2024
+363105004169,Donald H Crane Junior/Senior High School,Westmoreland Central School District,Westmoreland,,Rest of NYS,43.11317,-75.4019,64,192.0,0,116392.0,30.9,2024
+363117004172,Wheatland-Chili High School,Wheatland-Chili Central School District,Scottsville,,Rest of NYS,43.0265,-77.7642,52,273.1,0,80246.0,39.3,2024
+363126004188,White Plains Senior High School,White Plains City School District,White Plains,,Rest of NYS,41.02,-73.7378,554,24.5,0,110763.0,53.9,2024
+363129004190,Whitehall Junior-Senior High School,Whitehall Central School District,Whitehall,,Rest of NYS,43.552,-73.3753,46,193.2,0,56938.0,14.0,2024
+363132004197,Whitesboro High School,Whitesboro Central School District,Marcy,,Rest of NYS,43.15166,-75.2887,210,191.3,0,84273.0,32.3,2024
+363138004202,Whitney Point Senior High School,Whitney Point Central School District,Whitney Point,,Rest of NYS,42.33882,-75.97427,88,171.4,0,69353.0,18.7,2024
+363144004206,Williamson Senior High School,Williamson Central School District,Williamson,,Rest of NYS,43.21301,-77.19307,56,257.7,0,93963.0,31.7,2024
+363147004217,Williamsville East High School,Williamsville Central School District,East Amherst,,Rest of NYS,43.0039,-78.7081,239,313.5,0,111221.0,59.3,2024
+363147004218,Williamsville North High School,Williamsville Central School District,Williamsville,,Rest of NYS,43.0236,-78.7358,327,315.3,0,111221.0,59.3,2024
+363147004219,Williamsville South High School,Williamsville Central School District,Williamsville,,Rest of NYS,42.9664,-78.7317,211,313.3,0,111221.0,59.3,2024
+363156004223,Wilson Middle/High School,Wilson Central School District,Wilson,,Rest of NYS,43.30715,-78.8245,76,328.8,0,93517.0,28.7,2024
+363171004227,George W Hewlett High School,Hewlett-Woodmere Union Free School District,Hewlett,Nassau,Long Island,40.6398,-73.6974,272,16.2,0,153669.0,63.8,2024
+363180004237,Wyandanch Memorial High School,Wyandanch Union Free School District,Wyandanch,Suffolk,Long Island,40.7461,-73.3756,171,2.8,0,,,2024
+363192000448,Riverside High School,Yonkers City School District,Yonkers,,Rest of NYS,40.9558,-73.8962,302,28.2,0,83549.0,35.7,2024
+363192004243,Gorton High School,Yonkers City School District,Yonkers,,Rest of NYS,40.95,-73.8889,288,27.7,0,83549.0,35.7,2024
+363192004245,Lincoln High School,Yonkers City School District,Yonkers,,Rest of NYS,40.9221,-73.8742,305,26.1,0,83549.0,35.7,2024
+363192004250,Roosevelt High School - Early College Studies,Yonkers City School District,Yonkers,,Rest of NYS,40.9549,-73.8439,291,25.8,0,83549.0,35.7,2024
+363192004251,Saunders Trades & Technical High School,Yonkers City School District,Yonkers,,Rest of NYS,40.9435,-73.8704,243,26.6,0,83549.0,35.7,2024
+363192004574,Yonkers High School,Yonkers City School District,Yonkers,,Rest of NYS,40.9266,-73.8858,297,26.8,0,83549.0,35.7,2024
+363192006001,Barack Obama School For Social Justice,Yonkers City School District,Yonkers,,Rest of NYS,40.94085,-73.89356,153,27.6,0,83549.0,35.7,2024
+363195004279,York Middle/High School,York Central School District,Retsof,,Rest of NYS,42.83018,-77.89361,47,271.5,0,80115.0,26.9,2024
+363198004284,Yorktown High School,Yorktown Central School District,Yorktown Heights,,Rest of NYS,41.2927,-73.8036,289,42.0,0,194107.0,60.1,2024
+363201000050,Cuba-Rushford High School,Cuba-Rushford Central School District,Cuba,,Rest of NYS,42.23673,-78.27016,48,271.2,0,70278.0,22.3,2024

@@ -1,0 +1,43 @@
+college,institution,unitid,year,retention_pct,returned,cohort
+Alfred,SUNY College of Technology at Alfred,196006,2019,78,268,345
+Alfred,SUNY College of Technology at Alfred,196006,2020,78,230,296
+Alfred,SUNY College of Technology at Alfred,196006,2021,72,181,252
+Alfred,SUNY College of Technology at Alfred,196006,2022,73,228,313
+Alfred,SUNY College of Technology at Alfred,196006,2023,76,199,261
+Alfred,SUNY College of Technology at Alfred,196006,2024,65,290,443
+Canton,SUNY College of Technology at Canton,196015,2019,70,193,276
+Canton,SUNY College of Technology at Canton,196015,2020,70,215,306
+Canton,SUNY College of Technology at Canton,196015,2021,71,189,268
+Canton,SUNY College of Technology at Canton,196015,2022,69,143,207
+Canton,SUNY College of Technology at Canton,196015,2023,67,151,226
+Canton,SUNY College of Technology at Canton,196015,2024,69,164,236
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2019,77,127,164
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2020,76,149,196
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2021,60,191,320
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2022,69,207,301
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2023,72,224,311
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2024,69,235,342
+Delhi,SUNY College of Technology at Delhi,196024,2019,73,69,95
+Delhi,SUNY College of Technology at Delhi,196024,2020,76,102,134
+Delhi,SUNY College of Technology at Delhi,196024,2021,66,87,132
+Delhi,SUNY College of Technology at Delhi,196024,2022,67,95,141
+Delhi,SUNY College of Technology at Delhi,196024,2023,68,123,182
+Delhi,SUNY College of Technology at Delhi,196024,2024,57,123,216
+Farmingdale,Farmingdale State College,196042,2019,80,570,712
+Farmingdale,Farmingdale State College,196042,2020,83,647,781
+Farmingdale,Farmingdale State College,196042,2021,80,701,874
+Farmingdale,Farmingdale State College,196042,2022,81,810,1002
+Farmingdale,Farmingdale State College,196042,2023,81,841,1040
+Farmingdale,Farmingdale State College,196042,2024,82,938,1150
+Morrisville,SUNY Morrisville,196051,2019,68,57,84
+Morrisville,SUNY Morrisville,196051,2020,73,77,106
+Morrisville,SUNY Morrisville,196051,2021,55,85,154
+Morrisville,SUNY Morrisville,196051,2022,61,84,138
+Morrisville,SUNY Morrisville,196051,2023,62,97,156
+Morrisville,SUNY Morrisville,196051,2024,57,142,247
+SUNY Poly,SUNY Polytechnic Institute,196112,2019,74,313,423
+SUNY Poly,SUNY Polytechnic Institute,196112,2020,82,333,404
+SUNY Poly,SUNY Polytechnic Institute,196112,2021,75,261,347
+SUNY Poly,SUNY Polytechnic Institute,196112,2022,79,240,304
+SUNY Poly,SUNY Polytechnic Institute,196112,2023,68,259,379
+SUNY Poly,SUNY Polytechnic Institute,196112,2024,69,269,389

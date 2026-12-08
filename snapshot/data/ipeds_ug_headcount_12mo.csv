@@ -1,0 +1,43 @@
+college,institution,unitid,year,headcount_12mo
+Alfred,SUNY College of Technology at Alfred,196006,2019,4225
+Alfred,SUNY College of Technology at Alfred,196006,2020,3977
+Alfred,SUNY College of Technology at Alfred,196006,2021,3796
+Alfred,SUNY College of Technology at Alfred,196006,2022,3629
+Alfred,SUNY College of Technology at Alfred,196006,2023,4281
+Alfred,SUNY College of Technology at Alfred,196006,2024,4330
+Canton,SUNY College of Technology at Canton,196015,2019,4756
+Canton,SUNY College of Technology at Canton,196015,2020,4611
+Canton,SUNY College of Technology at Canton,196015,2021,4151
+Canton,SUNY College of Technology at Canton,196015,2022,4140
+Canton,SUNY College of Technology at Canton,196015,2023,4269
+Canton,SUNY College of Technology at Canton,196015,2024,5312
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2019,2544
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2020,2372
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2021,2067
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2022,2881
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2023,2837
+Cobleskill,SUNY College of Agriculture and Technology at Cobleskill,196033,2024,3043
+Delhi,SUNY College of Technology at Delhi,196024,2019,3398
+Delhi,SUNY College of Technology at Delhi,196024,2020,3314
+Delhi,SUNY College of Technology at Delhi,196024,2021,2823
+Delhi,SUNY College of Technology at Delhi,196024,2022,2629
+Delhi,SUNY College of Technology at Delhi,196024,2023,2906
+Delhi,SUNY College of Technology at Delhi,196024,2024,3095
+Farmingdale,Farmingdale State College,196042,2019,12774
+Farmingdale,Farmingdale State College,196042,2020,12338
+Farmingdale,Farmingdale State College,196042,2021,11183
+Farmingdale,Farmingdale State College,196042,2022,18589
+Farmingdale,Farmingdale State College,196042,2023,18458
+Farmingdale,Farmingdale State College,196042,2024,19316
+Morrisville,SUNY Morrisville,196051,2019,3127
+Morrisville,SUNY Morrisville,196051,2020,2859
+Morrisville,SUNY Morrisville,196051,2021,2159
+Morrisville,SUNY Morrisville,196051,2022,1983
+Morrisville,SUNY Morrisville,196051,2023,2440
+Morrisville,SUNY Morrisville,196051,2024,2596
+SUNY Poly,SUNY Polytechnic Institute,196112,2019,2433
+SUNY Poly,SUNY Polytechnic Institute,196112,2020,2493
+SUNY Poly,SUNY Polytechnic Institute,196112,2021,2256
+SUNY Poly,SUNY Polytechnic Institute,196112,2022,2215
+SUNY Poly,SUNY Polytechnic Institute,196112,2023,2080
+SUNY Poly,SUNY Polytechnic Institute,196112,2024,2239
