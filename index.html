@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FSC Institutional Snapshot</title>
+<meta name="description" content="Independent snapshot of Farmingdale State College retention, graduation, enrollment, accreditation and high school market area, built from public data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz@8..60&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--color-bg:light-dark(#ffffff,#15181c);--color-fg:light-dark(#16181b,#eceef0);--color-fg-muted:light-dark(#5c6168,#a3a9b0);
+--color-panel:light-dark(#f6f7f8,#1d2126);--color-border-line:light-dark(#dfe2e5,#2e343a);--color-ok:light-dark(#137a3e,#4cc27a);--color-bad:light-dark(#b42318,#f07167);
+--accent:light-dark(#1f5fbf,#6aa5ff);
+--font-anthropic-sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--font-anthropic-serif:"Source Serif 4",Georgia,serif;
+--cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:20px;--cds-font-weight-medium:600;
+--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:24px;--cds-gap-xl:40px;--cds-pad-lg:18px;--cds-radius:10px;
+--cds-chart-grid:light-dark(#e7e9ec,#2a3036);--cds-chart-axis:light-dark(#b9bec4,#4a525a);--cds-chart-muted:light-dark(#a8aeb5,#5d666f);--cds-chart-reference:light-dark(#8a9199,#7d868f);
+--cds-text-secondary:light-dark(#5c6168,#a3a9b0);--cds-surface-popover:light-dark(#ffffff,#22272d);--cds-border:light-dark(#d5d9dd,#353c43);--cds-shadow-popover:0 4px 14px rgba(0,0,0,.14)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:15px/1.55 var(--font-anthropic-sans);overflow-x:clip}
+.page{max-width:1200px;margin:0 auto;padding-block:36px 60px;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.dash-select{font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--color-border-line);border-radius:8px;background:var(--color-panel);color:var(--color-fg)}
+.fs-src{font-size:12px;color:var(--color-fg-muted);margin:0}
+.fs-src a,.fs-sources a{color:inherit}
+.fs-sources{display:grid;gap:10px}
+.fs-sources h2{font-size:var(--cds-font-size-heading);margin:0}
+.fs-sources h3{font-size:15px;margin:10px 0 0}
+.fs-sources ul{margin:0;padding-left:20px;display:grid;gap:5px;font-size:14px}
+code{font-size:12.5px;overflow-wrap:anywhere}
+
+.fs{display:grid;gap:var(--cds-gap-xl)}
+.fs-head{display:grid;gap:var(--cds-gap-sm);max-width:72ch}
+.fs-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.08;letter-spacing:-.01em;margin:0}
+.fs-lead{font-size:17px;line-height:1.5;margin:0}
+.fs-lead b{font-weight:600;font-variant-numeric:tabular-nums}
+.fs-note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0}
+.fs-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--cds-gap-md)}
+.fs-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:grid;gap:6px;align-content:start}
+.fs-card h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0}
+.fs-big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:40px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fs-sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0}
+.fs-up{color:var(--color-ok)}.fs-down{color:var(--color-bad)}
+.fs-sec{display:grid;gap:var(--cds-gap-md);align-content:start}
+.fs-sec h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.fs-sec>p{margin:0;max-width:72ch}
+.fs-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:var(--cds-gap-lg)}
+.fs-two>section{min-width:0}
+.fs-fig{position:relative;min-height:300px}
+.fs-fig svg{display:block;width:100%;overflow:visible}
+.fs-fig text{font-size:12px;fill:var(--cds-text-secondary)}
+.fs-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 9px;font-size:12px;line-height:1.4;max-width:240px;z-index:2}
+.fs-db{display:grid;gap:10px;min-height:220px}
+.fs-dbrow{display:grid;grid-template-columns:96px minmax(0,1fr) 42px;gap:10px;align-items:center;font-size:13px}
+.fs-track{position:relative;height:18px;border-bottom:1px solid var(--cds-chart-grid)}
+.fs-track i{position:absolute;top:9px;height:2px;background:var(--cds-chart-muted)}
+.fs-track b{position:absolute;top:4px;width:10px;height:10px;margin-left:-5px;border-radius:50%}
+.fs-val{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.fs-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);align-items:center}
+.fs-key span{display:inline-flex;gap:6px;align-items:center}
+.fs-sw{display:inline-block;width:10px;height:10px;border-radius:50%}
+.fs-tl{list-style:none;margin:0;padding:0;display:grid;gap:0;min-height:200px}
+.fs-tl li{display:grid;grid-template-columns:92px 14px minmax(0,1fr);gap:10px;padding-bottom:12px}
+.fs-tl .d{font-variant-numeric:tabular-nums;color:var(--color-fg-muted);font-size:13px;text-align:right;white-space:nowrap}
+.fs-tl .r{position:relative}
+.fs-tl .r::before{content:"";position:absolute;left:6px;top:0;bottom:-12px;width:2px;background:var(--cds-chart-grid)}
+.fs-tl li:last-child .r::before{bottom:auto;height:10px}
+.fs-tl .dot{position:absolute;left:1px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--fs-acc)}
+.fs-tl .up .dot{background:var(--color-bg);border:2px solid var(--fs-acc)}
+.fs-tl .prog .dot{background:var(--cds-chart-muted)}
+.fs-tl .t{font-size:14px}
+.fs-tl .t small{color:var(--color-fg-muted);font-size:12px}
+.fs-tl a{color:inherit}
+.fs-ctl{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm) var(--cds-gap-lg);align-items:center;justify-content:space-between}
+.fs-map{min-height:460px}
+.fs-map svg{overflow:hidden}
+.fs-wrap{overflow-x:auto}
+.fs-table{width:100%;border-collapse:collapse;font-size:13px}
+.fs-table th,.fs-table td{padding:6px 8px;border-bottom:1px solid var(--color-border-line);text-align:left;vertical-align:top}
+.fs-table th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted)}
+.fs-table .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fs-notes summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.fs-notes ul{margin:8px 0 0;padding-left:20px;display:grid;gap:6px;max-width:80ch;font-size:14px}
+@media (max-width:600px){.fs-map{min-height:360px}.fs-big{font-size:34px}.fs-dbrow{grid-template-columns:80px minmax(0,1fr) 38px}.fs-tl li{grid-template-columns:70px 14px minmax(0,1fr)}}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+/* Minimal stand-in for the dashboard runtime: loads the CSVs, runs the calculations and drawings. */
+window.dash = (() => {
+  const files = { ret: 'data/ipeds_retention_ft.csv', grad: 'data/ipeds_bachelors_grad_rate.csv', head: 'data/ipeds_ug_headcount_12mo.csv', hs: 'data/ny_public_high_schools.csv', acc: 'data/fsc_accreditation_events.csv' };
+  const store = {}, calcs = [], draws = {};
+  const runDraw = (n) => document.querySelectorAll('[data-draw="' + n + '"]').forEach((el) => { try { draws[n](el); } catch (e) { console.error(n, e); } });
+  const api = {
+    colors: ['var(--accent)'],
+    data: (id) => store[id] || { status: 'loading', data: [] },
+    calc: (id, o) => calcs.push([id, o]),
+    draw: (n, fn) => { if (fn) draws[n] = fn; else runDraw(n); },
+    params: () => ({}), setParams: () => {}, onData: () => {},
+  };
+  const all = () => Object.keys(draws).forEach(runDraw);
+  window.addEventListener('DOMContentLoaded', () => {
+    all();
+    Promise.all(Object.entries(files).map(([id, url]) => d3.csv(url).then((d) => { store[id] = { status: 'ok', data: d }; }, () => { store[id] = { status: 'error', data: [] }; })))
+      .then(() => {
+        calcs.forEach(([id, o]) => { try { store[id] = { status: 'ok', data: o.fn(...o.inputs.map((i) => store[i].data)) }; } catch (e) { console.error(id, e); store[id] = { status: 'error', data: null }; } });
+        all();
+        let w = window.innerWidth; window.addEventListener('resize', () => { if (window.innerWidth !== w) { w = window.innerWidth; all(); } });
+      });
+  });
+  return api;
+})();
+</script>
+</head>
+<body>
+<main class="page">
+
+
+<div class="fs">
+  <header class="fs-head" id="top">
+    <h1 class="fs-title">Farmingdale State College institutional snapshot</h1>
+    <p class="fs-lead">Farmingdale kept <b data-draw="k" data-f="ret_now" data-fmt="pct" data-source="kpi" data-field="ret_now" data-row="0">—</b> of its full-time first-year students in fall <span data-draw="k" data-f="ret_year" data-source="kpi" data-field="ret_year" data-row="0">—</span>, the highest retention of the <span data-draw="k" data-f="ret_n" data-source="kpi" data-field="ret_n" data-row="0">—</span> SUNY colleges of technology in every year shown since <span data-draw="k" data-f="streak_from" data-source="kpi" data-field="streak_from" data-row="0">—</span>.</p>
+    <p class="fs-note">An independent portfolio project built only from public data (IPEDS, NCES, U.S. Census Bureau, and published accreditation records). It is not an official Farmingdale State College report.</p>
+  </header>
+
+  <div class="fs-kpis" id="kpis">
+    <div class="fs-card" id="kpi-retention">
+      <h3>Full-time first-year retention</h3>
+      <div class="fs-big" data-draw="k" data-f="ret_now" data-fmt="pct" data-source="kpi" data-field="ret_now" data-row="0">—</div>
+      <p class="fs-sub"><span data-draw="kd" data-f="ret_delta" data-source="kpi" data-field="ret_delta" data-row="0">—</span> pts vs fall <span data-draw="k" data-f="ret_prev_year" data-source="kpi" data-field="ret_prev_year" data-row="0">—</span> · peer median <span data-draw="k" data-f="ret_peer_median" data-fmt="pct" data-source="kpi" data-field="ret_peer_median" data-row="0">—</span></p>
+    </div>
+    <div class="fs-card" id="kpi-grad">
+      <h3>Bachelor's graduation rate within six years</h3>
+      <div class="fs-big" data-draw="k" data-f="grad_now" data-fmt="pct" data-source="kpi" data-field="grad_now" data-row="0">—</div>
+      <p class="fs-sub">Fall <span data-draw="k" data-f="grad_cohort" data-source="kpi" data-field="grad_cohort" data-row="0">—</span> entrants · <span data-draw="kd" data-f="grad_delta" data-source="kpi" data-field="grad_delta" data-row="0">—</span> pts vs prior cohort · rank <span data-draw="k" data-f="grad_rank" data-source="kpi" data-field="grad_rank" data-row="0">—</span> of <span data-draw="k" data-f="grad_n" data-source="kpi" data-field="grad_n" data-row="0">—</span></p>
+    </div>
+    <div class="fs-card" id="kpi-headcount">
+      <h3>Undergraduates enrolled during the year</h3>
+      <div class="fs-big" data-draw="k" data-f="head_now" data-fmt="int" data-source="kpi" data-field="head_now" data-row="0">—</div>
+      <p class="fs-sub">12-month unduplicated headcount, <span data-draw="k" data-f="head_year" data-source="kpi" data-field="head_year" data-row="0">—</span>, all undergraduates including non-degree students</p>
+    </div>
+    <div class="fs-card" id="kpi-market">
+      <h3>Public high schools within 20 miles</h3>
+      <div class="fs-big" data-draw="k" data-f="hs20" data-fmt="int" data-source="kpi" data-field="hs20" data-row="0">—</div>
+      <p class="fs-sub"><span data-draw="k" data-f="seniors20" data-fmt="int" data-source="kpi" data-field="seniors20" data-row="0">—</span> students enrolled in grade 12, straight-line distance from campus</p>
+    </div>
+  </div>
+
+  <div class="fs-two">
+    <section class="fs-sec" id="retention">
+      <h2>Farmingdale leads its SUNY peers on first-year retention</h2>
+      <p class="fs-note">Share of the previous fall's full-time first-time students who returned. Farmingdale in color; other SUNY colleges of technology in gray.</p>
+      <div class="fs-fig" data-draw="ret" data-source="ret"></div>
+      <p class="fs-src">Source: IPEDS Fall Enrollment retention, via the Urban Institute Education Data API (<a href="data/ipeds_retention_ft.csv">data</a>). See <a href="#sources">Sources</a>.</p>
+    </section>
+    <section class="fs-sec" id="graduation">
+      <h2>Six-year bachelor's graduation rate by entering cohort</h2>
+      <p class="fs-note">Bachelor's-seeking first-time full-time students who finished within 150% of normal time. Hollow dot: prior cohort. Filled dot: latest cohort.</p>
+      <div class="fs-db" data-draw="grad" data-source="grad"></div>
+      <div class="fs-key"><span><i class="fs-sw" style="background:var(--color-bg);border:2px solid var(--cds-chart-muted)"></i>Prior cohort</span><span><i class="fs-sw" style="background:var(--cds-chart-muted)"></i>Latest cohort</span><span><i class="fs-sw" style="background:var(--fs-acc)"></i>Farmingdale</span></div>
+      <p class="fs-src">Source: IPEDS Graduation Rates, via the Urban Institute Education Data API (<a href="data/ipeds_bachelors_grad_rate.csv">data</a>).</p>
+    </section>
+  </div>
+
+  <div class="fs-two">
+    <section class="fs-sec" id="headcount">
+      <h2>Farmingdale's 12-month undergraduate headcount</h2>
+      <p>The largest one-year change is <b data-draw="k" data-f="jump_pct" data-fmt="spct" data-source="kpi" data-field="jump_pct" data-row="0">—</b>, from <span data-draw="k" data-f="jump_from" data-source="kpi" data-field="jump_from" data-row="0">—</span> to <span data-draw="k" data-f="jump_to" data-source="kpi" data-field="jump_to" data-row="0">—</span>. This count includes non-degree students, such as high school students taking college courses, so a change in who was counted should be ruled out before reading a jump as growth.</p>
+      <div class="fs-fig" data-draw="head" data-source="head" style="min-height:240px"></div>
+      <p class="fs-src">Source: IPEDS 12-Month Enrollment, via the Urban Institute Education Data API (<a href="data/ipeds_ug_headcount_12mo.csv">data</a>).</p>
+    </section>
+    <section class="fs-sec" id="accreditation">
+      <h2>Accreditation record and what comes next</h2>
+      <p class="fs-note">Middle States (MSCHE) reviews the whole institution; the others accredit individual programs. Each entry links to its public source.</p>
+      <ol class="fs-tl" data-draw="acc" data-source="acc"></ol>
+      <p class="fs-src">Compiled from Farmingdale State College public documents (<a href="data/fsc_accreditation_events.csv">data</a>).</p>
+    </section>
+  </div>
+
+  <section class="fs-sec" id="market">
+    <h2>High school market area around the Farmingdale campus</h2>
+    <p>Public high schools sized by grade 12 enrollment and shaded by the share of adults in their school district with a bachelor's degree or higher. Rings mark 10, 20 and 30 miles in a straight line. This shows the recruitment market, not where Farmingdale students actually come from: that requires student records.</p>
+    <div class="fs-ctl">
+      <label>View <select class="dash-select" id="fs-view" aria-label="Map view">
+        <option value="li">Long Island and New York City</option>
+        <option value="ny">All of New York State</option>
+      </select></label>
+      <div class="fs-key" data-draw="mapkey"></div>
+    </div>
+    <div class="fs-fig fs-map" data-draw="map" data-source="hs"></div>
+      <p class="fs-src">Sources: NCES Common Core of Data 2024 school directory and grade 12 enrollment, via the Urban Institute Education Data API; U.S. Census Bureau ACS 5-year school-district estimates (B15003, B19013); campus location from the IPEDS directory (<a href="data/ny_public_high_schools.csv">data</a>).</p>
+  </section>
+
+  <div class="fs-two">
+    <section class="fs-sec" id="rings">
+      <h2>Schools and seniors by distance</h2>
+      <div class="fs-wrap">
+        <table class="fs-table" data-source="rings" data-row-key="within_miles">
+          <thead><tr><th data-field="within_miles">Within</th><th class="n" data-field="schools">High schools</th><th class="n" data-field="seniors">Grade 12 students</th><th class="n" data-field="long_island">On Long Island</th><th class="n" data-field="nyc">In NYC</th></tr></thead>
+          <tbody data-draw="rings"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="fs-sec" id="nearest">
+      <h2>High schools within 10 miles</h2>
+      <div class="fs-wrap">
+        <table class="fs-table" data-source="hs" data-row-key="ncessch">
+          <thead><tr><th data-field="school">School</th><th class="n" data-field="miles_to_fsc">Miles</th><th class="n" data-field="grade12">Grade 12</th><th class="n" data-field="district_pct_bach_plus">District bachelor's+</th></tr></thead>
+          <tbody data-draw="near"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <details class="fs-notes" id="notes">
+    <summary>How these figures are defined</summary>
+    <ul>
+      <li>Peers are the SUNY colleges of technology in IPEDS: Alfred, Canton, Cobleskill, Delhi, Farmingdale, Morrisville and SUNY Polytechnic Institute. SUNY Poly has no bachelor's graduation-rate rows in this pull, so it is absent from that chart.</li>
+      <li>Retention is the IPEDS full-time first-time rate as reported for the fall shown. Graduation rates are IPEDS 150%-of-normal-time rates for bachelor's-seeking students, by the fall the cohort entered.</li>
+      <li>The 12-month headcount is unduplicated over a full year and counts every undergraduate, degree-seeking or not, so it runs well above a fall census count.</li>
+      <li>High schools are NCES Common Core of Data schools classed as high schools, with grade 12 enrollment from the same file. District education and income are U.S. Census Bureau ACS 5-year estimates for unified school districts. New York City is one district in the ACS, so every NYC school carries the citywide value. Schools in Long Island's separate high school districts have no unified-district match and show as gray.</li>
+      <li>Distances are straight-line miles from the campus point in the IPEDS directory, not drive times.</li>
+    </ul>
+  </details>
+
+  <section class="fs-sources" id="sources">
+    <h2>Sources</h2>
+    <p class="fs-note">Every figure on this page is computed in the browser from the CSV files in <a href="data/">data/</a>. The scripts that pulled and cleaned them are in <a href="scripts/">scripts/</a>.</p>
+    <h3>Federal data (pulled December 2026)</h3>
+    <ul>
+      <li>IPEDS retention, graduation rates, 12-month enrollment and institution directory: <a href="https://educationdata.urban.org/documentation/">Urban Institute Education Data Portal API</a>, endpoints <code>college-university/ipeds/fall-retention</code>, <code>grad-rates</code>, <code>enrollment-headcount</code> and <code>directory</code>. Original source: <a href="https://nces.ed.gov/ipeds/">NCES IPEDS</a>.</li>
+      <li>Check Farmingdale's figures in <a href="https://nces.ed.gov/collegenavigator/?id=196042">College Navigator (IPEDS unit ID 196042)</a>.</li>
+      <li>High schools and grade 12 enrollment: NCES <a href="https://nces.ed.gov/ccd/">Common Core of Data</a>, via the Urban Institute API endpoints <code>schools/ccd/directory/2024</code> and <code>schools/ccd/enrollment/2024/grade-12</code>.</li>
+      <li>District education and income: U.S. Census Bureau <a href="https://www.census.gov/data/developers/data-sets/acs-5year.html">American Community Survey 5-year estimates</a> for unified school districts (tables B15003 and B19013), joined to <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html">TIGER/Line school district boundaries</a>.</li>
+    </ul>
+    <h3>Farmingdale State College public documents</h3>
+    <ul>
+      <li><a href="https://www.farmingdale.edu/accreditation/index.shtml">Accreditation and Professional Licensure Disclosures</a> (MSCHE status; ABET)</li>
+      <li><a href="https://farmingdale.edu/institutional-research/studentoutcomes/student_right_to_know_act.shtml">Student Right to Know Act page</a>: reaffirmed December 2, 2021; next self-study 2028-29</li>
+      <li><a href="https://www.farmingdale.edu/provost/pdf/statement_of_accreditation_old.pdf">MSCHE Statement of Accreditation Status (2012 printing)</a>: June 23, 2011 action</li>
+      <li><a href="https://www.farmingdale.edu/provost/pdf/middle_states_old.pdf">MSCHE action letter and Statement of Accreditation Status, November 2016</a></li>
+      <li><a href="https://www.farmingdale.edu/college-council/pdf/ccminutes9.30.20.docx.pdf">College Council minutes, September 30, 2020</a>: evaluation team visit April 18-21, 2021</li>
+      <li><a href="https://www.farmingdale.edu/college-council/pdf/ccminutes4-13-22.pdf">College Council minutes, April 13, 2022</a>: full accreditation with no recommendations</li>
+      <li><a href="https://www.farmingdale.edu/president/presidents-reports-and-convocation/pdf/fsc-annual-report-2020-21.pdf">Annual Report to SUNY, 2020-21</a>: completion of the 2021 reaccreditation</li>
+      <li><a href="https://www.farmingdale.edu/emails/sean-lane/2026/2026-08-18-msche-accred-self-study-draft.shtml">Campus email, August 18, 2026</a>: site review scheduled for spring 2029</li>
+      <li><a href="https://www.farmingdale.edu/emails/sean-lane/2026/2026-04-13_msche-group-volunteers.shtml">Campus email, April 13, 2026</a>: self-study timeline through December 2028</li>
+      <li><a href="https://www.farmingdale.edu/business/accreditations/aacsb-accreditation.shtml">AACSB accreditation announcement, April 22, 2025</a></li>
+      <li><a href="https://www.farmingdale.edu/accreditation/pdf/nacep-certification.pdf">NACEP certificate for University in the High School, April 15, 2020</a></li>
+    </ul>
+  </section>
+</div>
+
+<script>
+{
+  const num = (v) => (v === null || v === undefined || v === '' ? null : +v);
+  const rows = (id) => { const d = dash.data(id); return d.status === 'ok' ? d.data : null; };
+  window.fsNum = num;
+  document.querySelectorAll('.fs').forEach((e) => e.style.setProperty('--fs-acc', dash.colors[0]));
+
+  dash.calc('kpi', {
+    title: 'Headline figures',
+    description: 'Farmingdale values, changes and ranks worked out from the IPEDS files and the high school file.',
+    inputs: ['ret', 'grad', 'head', 'hs'],
+    fn: (ret, grad, head, hs) => {
+      const n = (v) => +v;
+      const years = [...new Set(ret.map((r) => n(r.year)))].sort((a, b) => a - b);
+      const y1 = years[years.length - 1], y0 = years[years.length - 2];
+      const rAt = (y) => ret.filter((r) => n(r.year) === y);
+      const fsc = (arr) => arr.find((r) => r.college === 'Farmingdale');
+      const latest = rAt(y1);
+      const peers = latest.filter((r) => r.college !== 'Farmingdale').map((r) => n(r.retention_pct)).sort((a, b) => a - b);
+      const med = peers.length % 2 ? peers[(peers.length - 1) / 2] : (peers[peers.length / 2 - 1] + peers[peers.length / 2]) / 2;
+      let streakFrom = null;
+      for (let i = years.length - 1; i >= 0; i--) {
+        const at = rAt(years[i]); const f = fsc(at);
+        if (!f || at.some((r) => r.college !== 'Farmingdale' && n(r.retention_pct) >= n(f.retention_pct))) break;
+        streakFrom = years[i];
+      }
+      const cohorts = [...new Set(grad.map((r) => n(r.cohort_year)))].sort((a, b) => a - b);
+      const c1 = cohorts[cohorts.length - 1], c0 = cohorts[cohorts.length - 2];
+      const gAt = (c) => grad.filter((r) => n(r.cohort_year) === c);
+      const g1 = gAt(c1).map((r) => ({ c: r.college, v: n(r.grad_rate_150_pct) })).sort((a, b) => b.v - a.v);
+      const gf1 = fsc(gAt(c1)), gf0 = fsc(gAt(c0));
+      const hf = head.filter((r) => r.college === 'Farmingdale').map((r) => ({ y: n(r.year), v: n(r.headcount_12mo) })).sort((a, b) => a.y - b.y);
+      let jump = null;
+      for (let i = 1; i < hf.length; i++) {
+        const p = (hf[i].v / hf[i - 1].v - 1) * 100;
+        if (!jump || Math.abs(p) > Math.abs(jump.p)) jump = { p, from: hf[i - 1].y, to: hf[i].y };
+      }
+      const within = (m) => hs.filter((r) => n(r.miles_to_fsc) <= m);
+      return [{
+        ret_year: y1, ret_prev_year: y0,
+        ret_now: n(fsc(latest).retention_pct),
+        ret_delta: n(fsc(latest).retention_pct) - n(fsc(rAt(y0)).retention_pct),
+        ret_n: latest.length, ret_peer_median: med, streak_from: streakFrom,
+        grad_cohort: c1, grad_now: n(gf1.grad_rate_150_pct),
+        grad_delta: n(gf1.grad_rate_150_pct) - n(gf0.grad_rate_150_pct),
+        grad_rank: g1.findIndex((g) => g.c === 'Farmingdale') + 1, grad_n: g1.length,
+        head_year: hf[hf.length - 1].y, head_now: hf[hf.length - 1].v,
+        jump_pct: Math.round(jump.p), jump_from: jump.from, jump_to: jump.to,
+        hs20: within(20).length,
+        seniors20: within(20).reduce((s, r) => s + Math.max(0, n(r.grade12) || 0), 0),
+      }];
+    },
+  });
+
+  dash.calc('rings', {
+    title: 'High schools by distance from campus',
+    description: 'Counts of public high schools and grade 12 students within 10, 20 and 30 straight-line miles of the campus.',
+    inputs: ['hs'],
+    fn: (hs) => [10, 20, 30].map((m) => {
+      const s = hs.filter((r) => +r.miles_to_fsc <= m);
+      return {
+        within_miles: m,
+        schools: s.length,
+        seniors: s.reduce((t, r) => t + Math.max(0, +r.grade12 || 0), 0),
+        long_island: s.filter((r) => r.region === 'Long Island').length,
+        nyc: s.filter((r) => r.region === 'NYC').length,
+      };
+    }),
+  });
+
+  const fmt = { pct: (v) => Math.round(v) + '%', int: d3.format(','), spct: (v) => (v > 0 ? '+' : '') + v + '%' };
+  dash.draw('k', (el) => {
+    const d = dash.data('kpi');
+    if (d.status !== 'ok' || !d.data || !d.data[0]) { el.textContent = '—'; return; }
+    const v = d.data[0][el.dataset.f];
+    el.textContent = v === null || v === undefined ? '—' : (fmt[el.dataset.fmt] || String)(v);
+  });
+  dash.draw('kd', (el) => {
+    const d = dash.data('kpi');
+    el.classList.remove('fs-up', 'fs-down');
+    if (d.status !== 'ok' || !d.data || !d.data[0]) { el.textContent = '—'; return; }
+    const v = d.data[0][el.dataset.f];
+    el.textContent = (v > 0 ? '+' : v < 0 ? '−' : '±') + Math.abs(v);
+    if (v) el.classList.add(v > 0 ? 'fs-up' : 'fs-down');
+  });
+
+  const tipIn = (el) => { const t = document.createElement('div'); t.className = 'fs-tip'; t.hidden = true; el.appendChild(t); return t; };
+  const place = (tip, el, x, y) => {
+    const w = el.clientWidth; tip.hidden = false;
+    const tw = tip.offsetWidth, th = tip.offsetHeight;
+    tip.style.left = Math.max(0, Math.min(w - tw, x + 12)) + 'px';
+    tip.style.top = Math.max(0, y - th - 10) + 'px';
+  };
+  const failMsg = (el, d) => { if (d.status === 'error') { el.textContent = 'This chart could not load its data.'; return true; } if (d.status !== 'ok') { el.textContent = '—'; return true; } return false; };
+
+  dash.draw('ret', (el) => {
+    const d = dash.data('ret'); el.replaceChildren();
+    if (failMsg(el, d)) return;
+    const data = d.data.map((r) => ({ c: r.college, y: +r.year, v: +r.retention_pct, ret: +r.returned, co: +r.cohort }));
+    const W = el.clientWidth, H = 300, m = { t: 14, r: 92, b: 26, l: 34 };
+    const years = [...new Set(data.map((r) => r.y))].sort();
+    const x = d3.scalePoint().domain(years).range([m.l, W - m.r]);
+    const lo = Math.floor((d3.min(data, (r) => r.v) - 3) / 10) * 10, hi = Math.ceil((d3.max(data, (r) => r.v) + 2) / 10) * 10;
+    const y = d3.scaleLinear().domain([lo, hi]).range([H - m.b, m.t]);
+    const svg = d3.select(el).append('svg').attr('height', H).attr('role', 'img').attr('aria-label', 'Line chart of full-time first-year retention by year for SUNY colleges of technology, Farmingdale highlighted');
+    svg.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(y.ticks(4)).join('text').attr('x', m.l - 6).attr('y', (t) => y(t) + 4).attr('text-anchor', 'end').text((t) => t + '%');
+    const step = W < 420 ? 2 : 1;
+    svg.append('g').selectAll('text').data(years.filter((_, i) => (years.length - 1 - i) % step === 0)).join('text').attr('x', x).attr('y', H - 6).attr('text-anchor', 'middle').text((t) => t);
+    const groups = d3.groups(data, (r) => r.c).map(([c, a]) => [c, a.sort((p, q) => p.y - q.y)]).sort((a) => (a[0] === 'Farmingdale' ? 1 : -1));
+    const line = d3.line().x((r) => x(r.y)).y((r) => y(r.v));
+    groups.forEach(([c, a]) => {
+      const f = c === 'Farmingdale';
+      svg.append('path').attr('d', line(a)).style('fill', 'none').style('stroke', f ? dash.colors[0] : 'var(--cds-chart-muted)').style('stroke-width', f ? 3 : 1.5);
+    });
+    const ends = groups.map(([c, a]) => ({ c, v: a[a.length - 1].v, yy: y(a[a.length - 1].v) })).sort((a, b) => a.yy - b.yy);
+    for (let i = 1; i < ends.length; i++) if (ends[i].yy - ends[i - 1].yy < 13) ends[i].yy = ends[i - 1].yy + 13;
+    svg.append('g').selectAll('text').data(ends).join('text').attr('x', W - m.r + 6).attr('y', (e) => e.yy + 4).text((e) => e.c + ' ' + e.v + '%')
+      .style('font-weight', (e) => (e.c === 'Farmingdale' ? 600 : 400)).style('fill', (e) => (e.c === 'Farmingdale' ? 'var(--color-fg)' : null));
+    const tip = tipIn(el);
+    svg.append('g').selectAll('circle').data(data).join('circle').attr('cx', (r) => x(r.y)).attr('cy', (r) => y(r.v)).attr('r', (r) => (r.c === 'Farmingdale' ? 4 : 3))
+      .style('fill', (r) => (r.c === 'Farmingdale' ? dash.colors[0] : 'var(--cds-chart-muted)'))
+      .on('pointerenter', (ev, r) => { tip.textContent = r.c + ', fall ' + r.y + ': ' + r.v + '% (' + d3.format(',')(r.ret) + ' of ' + d3.format(',')(r.co) + ' returned)'; const [px, py] = d3.pointer(ev, el); place(tip, el, px, py); })
+      .on('pointerleave', () => { tip.hidden = true; });
+  });
+
+  dash.draw('grad', (el) => {
+    const d = dash.data('grad'); el.replaceChildren();
+    if (failMsg(el, d)) return;
+    const cs = [...new Set(d.data.map((r) => +r.cohort_year))].sort();
+    const c1 = cs[cs.length - 1], c0 = cs[cs.length - 2];
+    const by = d3.group(d.data, (r) => r.college);
+    const items = [...by].map(([c, a]) => ({ c, now: a.find((r) => +r.cohort_year === c1), prev: a.find((r) => +r.cohort_year === c0) }))
+      .filter((r) => r.now).sort((a, b) => +b.now.grad_rate_150_pct - +a.now.grad_rate_150_pct);
+    const vals = items.flatMap((r) => [+r.now.grad_rate_150_pct, r.prev ? +r.prev.grad_rate_150_pct : null]).filter((v) => v !== null);
+    const lo = Math.floor((d3.min(vals) - 5) / 10) * 10, hi = Math.ceil((d3.max(vals) + 5) / 10) * 10;
+    const pos = (v) => ((v - lo) / (hi - lo)) * 100;
+    const head = document.createElement('div'); head.className = 'fs-dbrow fs-note';
+    head.innerHTML = '<span></span><span></span><span></span>';
+    head.children[0].textContent = 'Cohort'; head.children[1].textContent = 'Fall ' + c0 + ' → fall ' + c1 + ' entrants (' + lo + '–' + hi + '%)'; head.children[2].textContent = '';
+    el.appendChild(head);
+    items.forEach((it) => {
+      const f = it.c === 'Farmingdale', col = f ? dash.colors[0] : 'var(--cds-chart-muted)';
+      const row = document.createElement('div'); row.className = 'fs-dbrow';
+      const name = document.createElement('span'); name.textContent = it.c; if (f) name.style.fontWeight = 600;
+      const tr = document.createElement('div'); tr.className = 'fs-track';
+      const a = pos(+it.now.grad_rate_150_pct), b = it.prev ? pos(+it.prev.grad_rate_150_pct) : a;
+      const seg = document.createElement('i'); seg.style.left = Math.min(a, b) + '%'; seg.style.width = Math.abs(a - b) + '%'; tr.appendChild(seg);
+      if (it.prev) { const p = document.createElement('b'); p.style.left = b + '%'; p.style.background = 'var(--color-bg)'; p.style.border = '2px solid ' + col; p.style.boxSizing = 'border-box'; tr.appendChild(p); }
+      const n = document.createElement('b'); n.style.left = a + '%'; n.style.background = col; tr.appendChild(n);
+      const v = document.createElement('span'); v.className = 'fs-val'; v.textContent = it.now.grad_rate_150_pct + '%';
+      v.setAttribute('data-source', 'grad'); v.setAttribute('data-field', 'grad_rate_150_pct');
+      v.setAttribute('data-where', 'college=' + encodeURIComponent(it.c) + '&cohort_year=' + c1);
+      row.append(name, tr, v); el.appendChild(row);
+    });
+  });
+
+  dash.draw('head', (el) => {
+    const d = dash.data('head'); el.replaceChildren();
+    if (failMsg(el, d)) return;
+    const data = d.data.filter((r) => r.college === 'Farmingdale').map((r) => ({ y: +r.year, v: +r.headcount_12mo })).sort((a, b) => a.y - b.y);
+    const W = el.clientWidth, H = 240, m = { t: 22, r: 4, b: 24, l: 4 };
+    const x = d3.scaleBand().domain(data.map((r) => r.y)).range([m.l, W - m.r]).padding(0.28);
+    const y = d3.scaleLinear().domain([0, d3.max(data, (r) => r.v) * 1.08]).range([H - m.b, m.t]);
+    const svg = d3.select(el).append('svg').attr('height', H).attr('role', 'img').attr('aria-label', "Column chart of Farmingdale's 12-month undergraduate headcount by year");
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-axis)');
+    svg.append('g').selectAll('rect').data(data).join('rect').attr('x', (r) => x(r.y)).attr('width', x.bandwidth()).attr('y', (r) => y(r.v)).attr('height', (r) => y(0) - y(r.v)).style('fill', dash.colors[0]);
+    const f = W < 420 ? d3.format('.3~s') : d3.format(',');
+    svg.append('g').selectAll('text').data(data).join('text').attr('x', (r) => x(r.y) + x.bandwidth() / 2).attr('y', (r) => y(r.v) - 6).attr('text-anchor', 'middle').style('fill', 'var(--color-fg)').text((r) => f(r.v));
+    svg.append('g').selectAll('text.yr').data(data).join('text').attr('class', 'yr').attr('x', (r) => x(r.y) + x.bandwidth() / 2).attr('y', H - 6).attr('text-anchor', 'middle').text((r) => r.y);
+  });
+
+  dash.draw('acc', (el) => {
+    const d = dash.data('acc'); el.replaceChildren();
+    if (failMsg(el, d)) return;
+    const today = new Date();
+    const fmtD = d3.utcFormat('%b %Y');
+    d.data.map((r, i) => ({ r, i, dt: d3.utcParse('%Y-%m-%d')(r.date) })).sort((a, b) => a.dt - b.dt).forEach(({ r, i, dt }) => {
+      const li = document.createElement('li');
+      const up = r.kind === 'upcoming' && dt > today;
+      const dd = document.createElement('span'); dd.className = 'd'; dd.textContent = r.kind === 'upcoming' ? 'Spring ' + dt.getUTCFullYear() : fmtD(dt);
+      const rail = document.createElement('span'); rail.className = 'r' + (up ? ' up' : r.kind === 'program' ? ' prog' : '');
+      const dot = document.createElement('span'); dot.className = 'dot'; rail.appendChild(dot);
+      const t = document.createElement('span'); t.className = 't';
+      const ev = document.createElement('span'); ev.textContent = r.event + ' ';
+      ev.setAttribute('data-source', 'acc'); ev.setAttribute('data-field', 'event'); ev.setAttribute('data-row', String(i));
+      const meta = document.createElement('small'); meta.append(r.body + ' · ');
+      if (/^https?:\/\//.test(r.source_url)) { const a = document.createElement('a'); a.href = r.source_url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'source'; meta.appendChild(a); }
+      t.append(ev, document.createElement('br'), meta);
+      li.append(dd, rail, t); el.appendChild(li);
+    });
+  });
+
+  const BINS = [30, 45, 60];
+  const SHADE = [28, 52, 76, 100];
+  const binOf = (v) => (v === null ? -1 : BINS.filter((b) => v >= b).length);
+  const fillOf = (v) => { const b = binOf(v); return b < 0 ? 'var(--cds-chart-muted)' : 'color-mix(in srgb, ' + dash.colors[0] + ' ' + SHADE[b] + '%, var(--color-bg))'; };
+  window.fsView = 'li';
+  document.querySelectorAll('#fs-view').forEach((s) => s.addEventListener('change', () => { window.fsView = s.value; dash.draw('map'); }));
+
+  dash.draw('mapkey', (el) => {
+    el.replaceChildren();
+    const labels = ['Under ' + BINS[0] + '%', BINS[0] + '–' + BINS[1] + '%', BINS[1] + '–' + BINS[2] + '%', BINS[2] + '% or more'];
+    const cap = document.createElement('span'); cap.textContent = "District adults with a bachelor's+:"; el.appendChild(cap);
+    labels.forEach((l, i) => { const s = document.createElement('span'); const sw = document.createElement('i'); sw.className = 'fs-sw'; sw.style.background = 'color-mix(in srgb, ' + dash.colors[0] + ' ' + SHADE[i] + '%, var(--color-bg))'; s.append(sw, l); el.appendChild(s); });
+    const s = document.createElement('span'); const sw = document.createElement('i'); sw.className = 'fs-sw'; sw.style.background = 'var(--cds-chart-muted)'; s.append(sw, 'No district match'); el.appendChild(s);
+  });
+
+  dash.draw('map', (el) => {
+    const d = dash.data('hs'); el.replaceChildren();
+    if (failMsg(el, d)) return;
+    const N = window.fsNum;
+    const all = d.data.map((r) => ({ ...r, la: +r.lat, lo: +r.lon, g: Math.max(0, N(r.grade12) || 0), pb: N(r.district_pct_bach_plus), inc: N(r.district_median_income), mi: +r.miles_to_fsc }));
+    const view = window.fsView;
+    const pts = view === 'li' ? all.filter((r) => r.region !== 'Rest of NYS') : all;
+    const W = el.clientWidth, H = Math.max(340, Math.min(560, Math.round(W * (view === 'li' ? 0.5 : 0.78))));
+    const k = Math.cos((41 * Math.PI) / 180);
+    const box = view === 'li' ? { x0: -74.28 * k, x1: -71.85 * k, y0: -41.12, y1: -40.48 } : { x0: d3.min(all, (r) => r.lo) * k, x1: d3.max(all, (r) => r.lo) * k, y0: -d3.max(all, (r) => r.la), y1: -d3.min(all, (r) => r.la) };
+    const pad = 12, s = Math.min((W - 2 * pad) / (box.x1 - box.x0), (H - 2 * pad) / (box.y1 - box.y0));
+    const ox = (W - s * (box.x1 - box.x0)) / 2, oy = (H - s * (box.y1 - box.y0)) / 2;
+    const px = (lon) => ox + (lon * k - box.x0) * s, py = (lat) => oy + (-lat - box.y0) * s;
+    const campus = { la: 40.752, lo: -73.427 };
+    const svg = d3.select(el).append('svg').attr('height', H).attr('role', 'img').attr('aria-label', 'Map of public high schools around Farmingdale State College, sized by grade 12 enrollment, with 10, 20 and 30 mile rings');
+    const ring = svg.append('g');
+    [10, 20, 30].forEach((m) => {
+      const r = (m / 69.05) * s;
+      ring.append('circle').attr('cx', px(campus.lo)).attr('cy', py(campus.la)).attr('r', r).style('fill', 'none').style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 4');
+      ring.append('text').attr('x', px(campus.lo)).attr('y', py(campus.la) - r - 4).attr('text-anchor', 'middle').text(m + ' mi');
+    });
+    const rr = d3.scaleSqrt().domain([0, 1600]).range(view === 'li' ? [1.6, W < 500 ? 7 : 11] : [1.2, W < 500 ? 4 : 6.5]);
+    const tip = tipIn(el);
+    svg.append('g').selectAll('circle').data(pts.sort((a, b) => b.g - a.g)).join('circle')
+      .attr('cx', (r) => px(r.lo)).attr('cy', (r) => py(r.la)).attr('r', (r) => rr(r.g))
+      .style('fill', (r) => fillOf(r.pb)).style('stroke', 'var(--color-bg)').style('stroke-width', 0.6)
+      .on('pointerenter', (ev, r) => {
+        tip.replaceChildren();
+        const b = document.createElement('b'); b.textContent = r.school; tip.append(b, document.createElement('br'));
+        tip.append(r.district + (r.county ? ', ' + r.county : ''), document.createElement('br'));
+        tip.append(d3.format(',')(r.g) + ' in grade 12 · ' + r.mi + ' mi from campus', document.createElement('br'));
+        tip.append(r.pb === null ? 'No district ACS match' : "District: " + r.pb + "% bachelor's+, median income " + (r.inc >= 250001 ? '$250,000+' : d3.format('$,')(r.inc)));
+        const [x, y] = d3.pointer(ev, el); place(tip, el, x, y);
+      })
+      .on('pointerleave', () => { tip.hidden = true; });
+    const cx = px(campus.lo), cy = py(campus.la);
+    svg.append('path').attr('d', d3.symbol(d3.symbolStar, 180)()).attr('transform', 'translate(' + cx + ',' + cy + ')').style('fill', 'var(--color-fg)').style('stroke', 'var(--color-bg)').style('stroke-width', 1.5);
+    svg.append('text').attr('x', cx + 10).attr('y', cy + 18).style('fill', 'var(--color-fg)').style('font-weight', 600).text('Farmingdale State College');
+  });
+
+  dash.draw('rings', (el) => {
+    const d = dash.data('rings'); el.replaceChildren();
+    if (d.status !== 'ok' || !d.data) return;
+    d.data.forEach((r) => {
+      const tr = document.createElement('tr'); tr.setAttribute('data-key', String(r.within_miles));
+      [[r.within_miles + ' miles', ''], [d3.format(',')(r.schools), 'n'], [d3.format(',')(r.seniors), 'n'], [d3.format(',')(r.long_island), 'n'], [d3.format(',')(r.nyc), 'n']].forEach(([t, c]) => { const td = document.createElement('td'); td.textContent = t; if (c) td.className = c; tr.appendChild(td); });
+      el.appendChild(tr);
+    });
+  });
+
+  dash.draw('near', (el) => {
+    const d = dash.data('hs'); el.replaceChildren();
+    if (d.status !== 'ok') return;
+    d.data.filter((r) => +r.miles_to_fsc <= 10).sort((a, b) => +a.miles_to_fsc - +b.miles_to_fsc).forEach((r) => {
+      const tr = document.createElement('tr'); tr.setAttribute('data-key', r.ncessch);
+      const pb = window.fsNum(r.district_pct_bach_plus);
+      [[r.school, ''], [r.miles_to_fsc, 'n'], [d3.format(',')(+r.grade12 || 0), 'n'], [pb === null ? '—' : pb + '%', 'n']].forEach(([t, c]) => { const td = document.createElement('td'); td.textContent = t; if (c) td.className = c; tr.appendChild(td); });
+      el.appendChild(tr);
+    });
+  });
+}
+</script>
+
+</main>
+</body>
+</html>
